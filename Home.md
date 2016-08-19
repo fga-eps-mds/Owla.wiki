@@ -1,3 +1,7 @@
+##Crab
+<p>O Crab, sigla para <b>creative laboratory</b>, é uma equipe de pessoas determinadas a encontrar soluções criativas para os mais diversos problemas da sociedade. Atualmente a equipe trabalha com uma plataforma para aulas interativas, de maneira que facilite a interação entre professor e aluno em uma sala de aula.</p>
+
+
 ##Equipe de Desenvolvimento
 
 
