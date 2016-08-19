@@ -15,5 +15,6 @@ Thalisson Barreta de Melo Silva | talissonmelo@hotmail.com
 Membros | E-mail
 --------|-------
 Jéssica Cristina de Oliveira | jessica.cris1127@gmail.com
+Luan Guimarães | livreluan@gmail.com
 Vitor Barbosa de Araujo | vitornga15@gmail.com
 Victor Matias Navarro | victor.matias.navarro@gmail.com
