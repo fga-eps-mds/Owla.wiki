@@ -57,7 +57,14 @@ Dessa forma podemos inserir o software Owla como ferramenta para facilitar a com
 
 ### 4. Visão Geral do Produto
 #### 4.1. Perspectiva do produto
+A plataforma tem como objetivo a facilitação da interação entre alunos e professores em uma sala de aula. A interação será feita de maneira que os alunos serão capazes de tirar suas dúvidas em tempo real, sem que exista uma interferência a aula lecionada. Além disso, a plataforma irá proporcionar um ambiente em que o compartilhamento de arquivos e artigos seja facilitada.
 #### 4.2. Resumo dos recursos
+| Beneficio para o cliente | Recursos de Suporte |
+|--------------------------|---------------------|
+|Interação entre alunos e professores ampliada | Feed em tempo real para que o professor possa visualizar as dúvidas presentes nos alunos, de maneira que a aula não seja interrompida. Além disso, existe a possibilidade dos próprios colegas de classe responder tal dúvida. |
+| Salas de livre acesso |  As salas são de livre acesso para qualquer usuário cadastrado, de maneira que a integração e compartilhamento de informações é ampliado. |
+| Prioridade para perguntas relevantes | Os usuários são capazes de dar prioridade para perguntas populares, por meio de um sistema de like. Por meio desse sistema as perguntas mais relevantes são elevadas ao topo do feed, para maior facilidade de visualização. |
+| Sistema de pesquisa | Por meio desse sistema, os alunos serão capazes de pesquisar assuntos de seu interesse por meio de palavras chave. |
 
 ### 5. Recursos do Produto
 
