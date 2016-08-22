@@ -68,6 +68,16 @@ A plataforma tem como objetivo a facilitação da interação entre alunos e pro
 
 ### 5. Recursos do Produto
 
+- Feed com dúvidas postadas por estudantes e outros usuários do sistema
+- Salas abertas para incentivar a colaboração entre alunos
+- Ordenar as perguntas por like
+- Possibilidade de ter um moderador
+- Capacidade de replica em comentários de perguntas
+- Possibilidade de anexar arquivos
+- Sistema de tags em perguntas para maior filtragem
+- Denuncia de perguntas para maior moderação
+- Sistema de busca de perguntas
+
 ### 6. Restrições
 A proposta do serviço ofertado que é abrangida nesse documento, Nowla, envolve a utilização de certos recursos que necessitam de um navegador. De modo que tais recursos implicam em certas limitações do produto, estas limitações seriam:
 - O usuário deve dispor de um provedor de internet;
