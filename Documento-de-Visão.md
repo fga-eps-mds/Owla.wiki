@@ -62,11 +62,26 @@ Dessa forma podemos inserir o software Owla como ferramenta para facilitar a com
 ### 5. Recursos do Produto
 
 ### 6. Restrições
+A proposta do serviço ofertado que é abrangida nesse documento, Nowla, envolve a utilização de certos recursos que necessitam de um navegador. De modo que tais recursos implicam em certas limitações do produto, estas limitações seriam:
+- O usuário deve dispor de um provedor de internet;
+- O usuário deve dispor de um navegador;
+- Pessoas com deficiência visual ficam impossibilitadas de utilizar a ferramenta;
 
 ### 7. Intervalos de Qualidade
 #### 7.1. Restrições de Implementação
+O sistema será desenvolvido na linguagem de programação Ruby, utilizando o framework Rails. Em consequência, o modelo arquitetural a ser utilizado no projeto será o padrão MVC (Model - View – Controller).
+
 #### 7.2. Requisitos do Sistema
+O sistema poderá ser acessado em computadores pessoais - notebook, desktop – utilizando-se  de um serviço de internet. Sendo uma aplicação Web compatível com os principais sistemas operacionais (Linux, Mac, Windows), acessada através do browser ou então através do navegador de um dispositivo móvel.
+
 #### 7.3. Requisitos de Design
+O sistema deverá implementar uma arquitetura que facilite a concepção de um software que irá utilizar recursos em tempo real.
+
 #### 7.4. Requisitos de Portabilidade
+O sistema será disponibilizado em formato de site, não importando o navegador que está sendo utilizado pelo usuário para acessá-lo. Ademais, devido as características flexíveis  apresentadas pela aplicação, nosso sistema será acessível também via browser no celular.
+
 #### 7.5. Requisitos de Confiabilidade
+O sistema deve se comprometer em apresentar informações confiáveis para o usuário do sistema, entretanto dependerá diretamente dos demais usuários, uma vez que o conteúdo apresentado será de autoria destes.
+
 #### 7.6. Requisitos de Privacidade
+Dispondo de um modo anônimo e um modo público, temos que no modo anônimo o conteúdo postado pelo usuário será apresentado sem a identificação de usuário. Já no modo público, se apresentarão o conteúdo postado e o usuário que o fez. Apenas o usuário identificado como professor que iŕa ter acesso a identificação de todos os usuários. O conteúdo postado será totalmente público sendo de exclusiva responsabilidade dos usuários.
