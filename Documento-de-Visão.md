@@ -26,8 +26,25 @@
 
 ### 2. Posicionamento
 #### 2.1. Oportunidade de Negócios
+O ensino funciona de forma similar a algum tempo, temos o princípio do professor que é a fonte de ensino máxima e o aluno recebe esse conhecimento, essa forma de ensino vem sendo questionada e a tecnologia pode auxiliar a criar um ambiente de ensino mais colaborativo e que fomente a inovação.
+
+Dessa forma podemos inserir o software Owla como ferramenta para facilitar a comunicação entre professor e estudante baseado em princípios colaborativos, onde seria criado um espaço aberto para perguntas e resposta em tempo real durante a aula.
 #### 2.2. Descrição do problema
+
+| O problema seria        | como a interação entre os vários envolvidos no processo de ensino é arcaico e não ajuda a colaboração e a inovação.                                                |
+|-------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| que afeta               | os estudantes, professores e outras pessoas envolvidas em ensino                                                                                                   |
+| cujo impacto é          | desinteresse de alunos e uma má formação que não atende a demanda do mercado para inovação.                                                                        |
+| e uma boa solução seria | uma ferramenta capaz de proporcionar uma maior interação entre todos os envolvidos no ensino, onde a comunicação é rápida e interativa com a colaboração de alunos |
+
 #### 2.3. Sentença de Posição do Produto
+| Para |estudantes e professores. |
+|------|---------|
+| Que | querem colaborar e comunicar de forma mais eficiente e clara.  |
+| O | Owla |
+| Que | é uma aplicação Web |
+| Diferente de | outros sites e ferramentas (moodle, professores de plantão, email.) que oferecem meios de comunicação no contexto do ensino. |
+| Nosso Produto | permite uma interação em tempo real entre educador e estudante com foco na agilidade e que fomenta um espaço de colaboração entre alunos e educadores. Nesse espaço as perguntas podem ser classificadas pelo voto dos alunos isso permite que o professor perceba quais tópicos geraram mais dúvidas. Nosso software pode incentivar um debate entre os alunos com a opção para comentar as perguntas, tudo isso contribui para um ensino mais aberto e colaborativo. |
 
 ### 3. Descrição dos Envolvidos e dos Usuários
 #### 3.1. Resumo dos Envolvidos
