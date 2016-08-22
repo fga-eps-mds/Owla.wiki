@@ -45,7 +45,7 @@ O objetivo inicial do Owla consiste em estimular cada vez mais a interação dos
 
 Esta plataforma conterá um sistema de interação em tempo real baseado em salas abertas de disciplinas, onde cada aluno pode realizar uma pergunta ou responder uma dúvida de um colega. O sistema também conta com mecanismos para que essa interação seja muito mais dinâmica, como marcar uma pergunta ou resposta como favorita, e um sistema de moderação, que permite que comentários inadequados sejam retirados. Além disso, há um modo anônimo que permite à pessoas tirarem dúvidas mais simples sem constrangimentos. 
 
-Além destas funcionalidades, a plataforma conterá um sistema de envio de arquivos em perguntas e respostas, para que seja possível exemplificar melhor a pergunta ou respostas. Outros alunos poderão replicar as respostas de outras pessoas, caso esta necessite de uma discussão maior.
+Além destas funcionalidades, a plataforma conterá um sistema de envio de arquivos em perguntas e respostas, para que seja possível exemplificar melhor a pergunta ou resposta. Outros alunos poderão replicar as respostas de outras pessoas, caso esta necessite de uma discussão maior.
 
 ### 6. Equipe e papéis
 
