@@ -4,28 +4,62 @@
 
 | Data | Versão | Descrição | Autor |
 | ---- | :----: | --------- | :---: |
-|  |  |  |
+| 20/08/2016 | 0.1 | Descrição e propósito do projeto e Oportunidade de Negócios | Jéssica Cristina, Luan Guimarães, Victor Navarro e Vítor Barbosa |
+| 21/08/2016 | 0.2 | Introdução e Escopo do Projeto | Victor Navarro e Vítor Barbosa |
 
 ------------------------------------
 
-1. [Introdução]()
-2. [Descrição do Projeto]()
-3. [Propósito do Projeto]()
-4. [Oportunidade de Negoócios]()
-5. [Escopo do Projeto]()
-6. [Equipe e papéis]()
-7. [Prazo]()
-8. [Custo]()
-9. [Referências Bibliogŕaficas]()
+1. [Introdução](#1-introdu%C3%A7%C3%A3o)
+2. [Descrição do Projeto](#2-descri%C3%A7%C3%A3o-do-projeto)
+3. [Propósito do Projeto](#3-propósito-do-projeto)
+4. [Oportunidade de Negoócios](#4-oportunidade-de-neg%C3%B3cios)
+5. [Escopo do Projeto](#5-escopo-do-projeto)
+6. [Equipe e papéis](#6-equipe-e-pap%C3%A9is)
+7. [Prazo](#7-prazo)
+8. [Custo](#8-custo)
+9. [Referências Bibliográficas](#9-refer%C3%AAncias-bibliogr%C3%A1ficas)
 
 ------------------------------------
 
 ### 1. Introdução
 ### 2. Descrição do Projeto
 ### 3. Propósito do Projeto
-### 4. Oportunidade de Negoócios
+### 4. Oportunidade de Negócios
+
+O sistema de ensino é uma área que não tem acompanhado a evolução tecnológica que o mundo tem presenciado, sendo que em muitos casos, esse mesmo sistema se mostra conservador à adoção de tais recursos, optando por uma forma tradicional e defasada. Desta forma, o Owla visa o incremento no método de ensino baseado na utilização de uma plataforma de comunicação em tempo real entre alunos e professores.
+
 ### 5. Escopo do Projeto
+
+O objetivo inicial do Owla consiste em estimular cada vez mais a interação dos alunos por meio de uma plataforma interativa que permite que alunos tirem dúvidas com os professores e outros alunos sem que a aula seja interrompida.
+
+Esta plataforma conterá um sistema de interação em tempo real baseado em salas abertas de disciplinas, onde cada aluno pode realizar uma pergunta ou responder uma dúvida de um colega. O sistema também conta com mecanismos para que essa interação seja muito mais dinâmica, como marcar uma pergunta ou resposta como favorita, e um sistema de moderação, que permite que comentários inadequados sejam retirados. Além disso, há um modo anônimo que permite à pessoas tirarem dúvidas mais simples sem constrangimentos. 
+
+Além destas funcionalidades, a plataforma conterá um sistema de envio de arquivos em perguntas e respostas, para que seja possível exemplificar melhor a pergunta ou respostas. Outros alunos poderão replicar as respostas de outras pessoas, caso esta necessite de uma discussão maior.
+
 ### 6. Equipe e papéis
+
+A equipe que executará o projeto do Owla é composta de dois grandes papéis: desenvolvedores e gerentes de projeto.
+
+| Papel | Responsabilidade |
+| :---: | :--------------: |
+| Desenvolvedor | Elicitar requisitos, desenvolver e testar aplicação para que a mesma atenda ao que foi especificado no projeto. |
+| Gerente de Projeto | Definir os objetivos do projeto e manter a equipe com um objetivo em comum. | 
+
+A equipe é formada por estudantes das disciplinas de Métodos de Desenvolvimento de Software e Gestão de Projeto e Portfólio do curso de Engenharia de Software da Universidade de Brasília, e para cada estudante foi atribuído um papel dentro do projeto.
+
+| Estudante | Papel |
+| :-------: | :---: |
+| Álax de Carvalho Alves  | Desenvolvedor |
+| Jéssica Cristina de Oliveira | Gerente de Projeto |
+| Lucas de Araújo Martins | Desenvolvedor |
+| Luan Guimarães Lacerda | Gerente de Projeto |
+| Matheus de Sousa Bernardo | Desenvolvedor |
+| Matheus Richard Torres Gomes de Melo | Desenvolvedor |
+| Matheus Vitor Costa Joranhezon | Desenvolvedor |
+| Thalisson Barreto de Melo Silva | Desenvolvedor |
+| Victor Matias Navarro | Gerente de Projeto |
+| Vítor Barbosa de Araujo | Gerente de Projeto |
+
 ### 7. Prazo
 ### 8. Custo
-### 9. Referências Bibliogŕaficas
+### 9. Referências Bibliográficas
