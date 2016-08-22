@@ -22,8 +22,19 @@
 ------------------------------------
 
 ### 1. Introdução
+
+Em um contexto de avanço tecnológico constante e inexorável, a sala de aula é um ambiente relativamente defasado. Isso porque, apesar de haver novos mecanismos para serem utilizados na sala de aula, muitas vezes ainda há o desafio de como utilizar tais incrementos de forma efetiva.
+O sistema proposto nesse projeto visa alterar a forma de como ocorre a geração de conhecimento através de questionamentos e respostas entre alunos e professores. Mais além, almeja esse objetivo oferecendo uma forma de fácil implantação nos ambientes educacionais.
+
 ### 2. Descrição do Projeto
+
+O Owla é um projeto criado por estudantes do curso de Engenharia de Software da Universidade de Brasília, que almeja aprimorar a geração de conhecimento por meio de uma abordagem colaborativa e inovadora dentro das salas de aula.
+    O sistema disponibilizará uma interface focada na comunicação em tempo real entre estudantes e professores, e para isso, conterá salas de disciplinas cujos participantes poderão realizar e responder perguntas, de forma a aprimorar a experiência de aprendizado evitando típicas interrupções de aula e outras situações que prejudicam a fluência do ambiente acadêmico.
+
 ### 3. Propósito do Projeto
+
+Este sistema tem como objetivo inovar a forma como ocorre a interação de alunos e professores aprimorando a experiência do ensino no ambiente acadêmico.
+
 ### 4. Oportunidade de Negócios
 
 O sistema de ensino é uma área que não tem acompanhado a evolução tecnológica que o mundo tem presenciado, sendo que em muitos casos, esse mesmo sistema se mostra conservador à adoção de tais recursos, optando por uma forma tradicional e defasada. Desta forma, o Owla visa o incremento no método de ensino baseado na utilização de uma plataforma de comunicação em tempo real entre alunos e professores.
