@@ -6,7 +6,7 @@
 | ---- | :----: | --------- | :---: |
 | 20/08/2016 | 0.1 | Descrição e propósito do projeto e Oportunidade de Negócios | Jéssica Cristina, Luan Guimarães, Victor Navarro e Vítor Barbosa |
 | 21/08/2016 | 0.2 | Introdução e Escopo do Projeto | Victor Navarro e Vítor Barbosa |
-
+| 22/08/2016 | 0.3 | Prazo, Custo, Estratégia de Comunicação e Referências | Luan Guimarães, Victor Navarro, Jéssica Cristina e Vítor Barbosa |
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -72,6 +72,11 @@ A equipe é formada por estudantes das disciplinas de Métodos de Desenvolviment
 | Vítor Barbosa de Araujo | Gerente de Projeto |
 
 ### 7. Estratégia de Comunicação
+
+Todas as decisões foram tomadas a partir de um processo de votação do time. Assim, foi decidido que serão fixadas reuniões presenciais às terças e quintas ao meio-dia e aos sábados às 13h, possuindo estas maior duração.  
+Reuniões auxiliares não presenciais via Hangouts serão flexíveis e poderão ser solicitadas a qualquer momento por qualquer membro da equipe.  
+Além das reuniões, ferramentas de comunicação como Telegram e Rocket.Chat serão utilizadas visando suportar um elevado grau de interação e rastreabilidade dos assuntos relevantes discutidos.  
+
 ### 8. Prazo
 
 O projeto será realizado num prazo de 115 dias, do dia 08 de setembro até o dia 01 de dezembro. A realização do projeto consiste de duas releases, cada uma contemplando uma metodologia de desenvolvimento; a primeira utilizará a metodologia tradicional e a segunda, a metodologia ágil de desenvolvimento de software.
@@ -85,5 +90,9 @@ Guiando-se pelo relatório de gestão da UnB, o custo de um aluno de Engenharia 
 | 10 horas semanais de trabalho para 10 integrantes | 26.010,00 |
 | Notebooks para todos os 10 integrantes | 15.000,00 |
 | Coaches do projeto | 1.040,40 |
-| __Custo Total__ | 42.050,40 |
+| __Custo Total__ | 42.050,40 |  
 ### 10. Referências Bibliográficas
+
+* Desafios da educação. **5 desafios no uso da tecnologia em sala de aula**. Disponível em: <http://www.desafiosdaeducacao.com.br/5-desafios-uso-da-tecnologia-em-sala-de-aula/>. Acesso em 21 de agosto de 2016.  
+* Gazeta do Povo. **O desafio de usar a tecnologia a favor do ensino**. Disponível em: <http://www.gazetadopovo.com.br/educacao/o-desafio-de-usar-a-tecnologia-a-favor-do-ensino-ealmosyp83vcnzak775day3bi>. Acesso em 22 de agosto de 2016.  
+* Relatório de gestão 2015. **Relatório de Gestão - Exercício 2015**. Disponível em: <http://www.dpo.unb.br/documentos/Relatorio_Gestao_2015.pdf>
