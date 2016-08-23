@@ -91,10 +91,10 @@ O modelo arquitetural a ser utilizado no projeto será o padrão MVC (Model - Vi
 O sistema poderá ser acessado em computadores pessoais - notebook, desktop – utilizando-se  de um serviço de internet. Sendo uma aplicação Web compatível com os principais sistemas operacionais (Linux, Mac, Windows), acessada através do browser ou então através do navegador de um dispositivo móvel.
 
 #### 7.3. Requisitos de Design
-O sistema deverá possuir recursos além de implementar uma arquitetura que facilitará a concepção de um software que irá utilizar recursos em tempo real.
+O sistema deverá possuir meios que implementam uma arquitetura que facilitará a concepção de um software que irá utilizar recursos em tempo real.
 
 #### 7.4. Requisitos de Portabilidade    
-O sistema será disponibilizado em formato de site, que modo que será melhor acessado através dos navegadores Google Chrome e/ou Firefox. Ademais, devido as características flexíveis apresentadas pela aplicação, o sistema será acessível também via browser no celular sendo que utilize os mesmos navegadores.
+O sistema será disponibilizado em formato de site, que modo que será melhor acessado através dos navegadores Google Chrome e/ou Firefox. Ademais, devido as características flexíveis apresentadas pela aplicação, o sistema será acessível também via browser no celular.
 
 #### 7.5. Requisitos de Confiabilidade
 O sistema deve se comprometer em apresentar informações confiáveis para o usuário do sistema, entretanto dependerá diretamente dos demais usuários, uma vez que o conteúdo apresentado será de autoria destes.
