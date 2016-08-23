@@ -79,23 +79,22 @@ A plataforma tem como objetivo a facilitação da interação entre alunos e pro
 - Sistema de busca de perguntas
 
 ### 6. Restrições
-A proposta do serviço ofertado que é abrangida nesse documento, Nowla, envolve a utilização de certos recursos que necessitam de um navegador. De modo que tais recursos implicam em certas limitações do produto, estas limitações seriam:
+A proposta do serviço ofertado que é abrangida nesse documento, Owla, envolve a utilização de certos recursos que necessitam de um navegador. De modo que tais recursos implicam em certas limitações do produto, estas limitações seriam:
 - O usuário deve dispor de um provedor de internet;
 - O usuário deve dispor de um navegador;
-- Pessoas com deficiência visual ficam impossibilitadas de utilizar a ferramenta;
 
 ### 7. Intervalos de Qualidade
 #### 7.1. Restrições de Implementação
-O sistema será desenvolvido na linguagem de programação Ruby, utilizando o framework Rails. Em consequência, o modelo arquitetural a ser utilizado no projeto será o padrão MVC (Model - View – Controller).
+O modelo arquitetural a ser utilizado no projeto será o padrão MVC (Model - View – Controller), já que este é característico do framework Rails da linguagem de programação Ruby - que foi optada para a implementação do sistema.
 
 #### 7.2. Requisitos do Sistema
 O sistema poderá ser acessado em computadores pessoais - notebook, desktop – utilizando-se  de um serviço de internet. Sendo uma aplicação Web compatível com os principais sistemas operacionais (Linux, Mac, Windows), acessada através do browser ou então através do navegador de um dispositivo móvel.
 
 #### 7.3. Requisitos de Design
-O sistema deverá implementar uma arquitetura que facilite a concepção de um software que irá utilizar recursos em tempo real.
+O sistema deverá possuir recursos além de implementar uma arquitetura que facilitará a concepção de um software que irá utilizar recursos em tempo real.
 
-#### 7.4. Requisitos de Portabilidade
-O sistema será disponibilizado em formato de site, não importando o navegador que está sendo utilizado pelo usuário para acessá-lo. Ademais, devido as características flexíveis  apresentadas pela aplicação, nosso sistema será acessível também via browser no celular.
+#### 7.4. Requisitos de Portabilidade    
+O sistema será disponibilizado em formato de site, que modo que será melhor acessado através dos navegadores Google Chrome e/ou Firefox. Ademais, devido as características flexíveis apresentadas pela aplicação, o sistema será acessível também via browser no celular sendo que utilize os mesmos navegadores.
 
 #### 7.5. Requisitos de Confiabilidade
 O sistema deve se comprometer em apresentar informações confiáveis para o usuário do sistema, entretanto dependerá diretamente dos demais usuários, uma vez que o conteúdo apresentado será de autoria destes.
