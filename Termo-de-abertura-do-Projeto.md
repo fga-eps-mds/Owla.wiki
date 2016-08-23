@@ -74,7 +74,9 @@ A equipe é formada por estudantes das disciplinas de Métodos de Desenvolviment
 ### 7. Estratégia de Comunicação
 
 Todas as decisões foram tomadas a partir de um processo de votação do time. Assim, foi decidido que serão fixadas reuniões presenciais às terças e quintas ao meio-dia e aos sábados às 13h, possuindo estas maior duração.  
+
 Reuniões auxiliares não presenciais via Hangouts serão flexíveis e poderão ser solicitadas a qualquer momento por qualquer membro da equipe.  
+
 Além das reuniões, ferramentas de comunicação como Telegram e Rocket.Chat serão utilizadas visando suportar um elevado grau de interação e rastreabilidade dos assuntos relevantes discutidos.  
 
 ### 8. Prazo
