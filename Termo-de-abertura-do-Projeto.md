@@ -71,6 +71,19 @@ A equipe é formada por estudantes das disciplinas de Métodos de Desenvolviment
 | Victor Matias Navarro | Gerente de Projeto |
 | Vítor Barbosa de Araujo | Gerente de Projeto |
 
-### 7. Prazo
-### 8. Custo
-### 9. Referências Bibliográficas
+### 7. Estratégia de Comunicação
+### 8. Prazo
+
+O projeto será realizado num prazo de 115 dias, do dia 08 de setembro até o dia 01 de dezembro. A realização do projeto consiste de duas releases, cada uma contemplando uma metodologia de desenvolvimento; a primeira utilizará a metodologia tradicional e a segunda, a metodologia ágil de desenvolvimento de software.
+
+### 9. Custo
+
+Guiando-se pelo relatório de gestão da UnB, o custo de um aluno de Engenharia de Software é de R$ 11.020,00 por ano. Assumindo cada crédito como 15 horas e considerando que a média de créditos por um ano de um aluno mediano seja de 48 créditos, tem-se que o custo por hora de um aluno é de R$ 15,30. Dessa forma, a seguinte tabela ilustra o custo do projeto, notando que o tempo estimado para o projeto é de 17 semanas:
+
+| Nome | Custo (R$) |
+| :-------: | :---: |
+| 10 horas semanais de trabalho para 10 integrantes | 26.010,00 |
+| Notebooks para todos os 10 integrantes | 15.000,00 |
+| Coaches do projeto | 1.040,40 |
+| __Custo Total__ | 42.050,40 |
+### 10. Referências Bibliográficas
