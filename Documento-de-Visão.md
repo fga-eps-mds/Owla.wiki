@@ -27,7 +27,7 @@ Nas ultimas décadas a integração da tecnologia no ambiente de estudo tem se t
 #### 1.3. Referências Bibliográficas
 <b>Cresce uso de computador na pré-escola</b>. Disponível em: <http://educacao.estadao.com.br/noticias/geral,cresce-uso-de-computador-na-pre-escola,78584> Acesso em 22 de agosto de 2016.
 #### 1.4. Visão Geral
-O documento está organizado de maneira que o leitor consiga extrair o máximo de informações possiveis, de forma coesa. Para isso, primeiramente são mostradas as necessidades e motivações que levaram à criação do software. Após isso, são detalhados os aspectos referentes aos envolvidos no projeto. Concluindo, são apresentados os recursos e as funcionalidades que o software possuirá, assim como os requisitos necessários para a documentação de tal software.
+O documento está organizado de maneira que o leitor consiga extrair o máximo de informações possiveis, de forma coesa. Para isso, primeiramente são mostradas as necessidades e motivações que levaram à criação do software. Após isso, são detalhados os aspectos referentes aos envolvidos no projeto, definindo a equipe de desenvolvimento e a de gestão, além de apresentar como o software afetará os usuários. Concluindo, são apresentados os recursos e as funcionalidades que o software possuirá, assim como os requisitos necessários para a documentação de tal software.
 
 ### 2. Posicionamento
 #### 2.1. Oportunidade de Negócios
