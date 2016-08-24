@@ -37,11 +37,26 @@ O ensino funciona de forma similar a algum tempo, temos o princípio do professo
 Dessa forma podemos inserir o software Owla como ferramenta para facilitar a comunicação entre professor e estudante baseado em princípios colaborativos, onde seria criado um espaço aberto para perguntas e resposta em tempo real durante a aula.
 #### 2.2. Descrição do problema
 
-| O problema seria        | como a interação entre os vários envolvidos no processo de ensino é arcaico e não ajuda a colaboração e a inovação.                                                |
-|-------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| que afeta               | os estudantes, professores e outras pessoas envolvidas em ensino                                                                                                   |
-| cujo impacto é          | desinteresse de alunos e uma má formação que não atende a demanda do mercado para inovação.                                                                        |
-| e uma boa solução seria | uma ferramenta capaz de proporcionar uma maior interação entre todos os envolvidos no ensino, onde a comunicação é rápida e interativa com a colaboração de alunos |
+<table>
+	<tbody>
+		<tr>
+			<td>O problema seria</td>
+			<td>como a interação entre os vários envolvidos no processo de ensino é arcaico e não ajuda a colaboração e a inovação.</td>
+		</tr>
+		<tr>
+			<td>que afeta</td>
+			<td>os estudantes, professores e outras pessoas envolvidas em ensino</td>
+		</tr>
+		<tr>
+			<td>cujo impacto é</td>
+			<td>desinteresse de alunos e uma má formação que não atende a demanda do mercado para inovação.</td>
+		</tr>
+		<tr>
+			<td>e uma boa solução seria</td>
+			<td>e uma boa solução seria | uma ferramenta capaz de proporcionar uma maior interação entre todos os envolvidos no ensino, onde a comunicação é rápida e interativa com a colaboração de alunos </td>
+		</tr>
+	</tbody>
+</table>
 
 #### 2.3. Sentença de Posição do Produto
 | Para |estudantes e professores. |
