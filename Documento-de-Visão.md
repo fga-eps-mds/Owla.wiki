@@ -96,8 +96,39 @@ O _software_ poderá ser utilizado por meio de navegadores como:
 | Problemas/Comentários | O projeto possui proporções muito maiores do que os anteriores realizados pelos desenvolvedores. Soma-se a isso a inexperiência da equipe com a linguagem de programação utilizada e com trabalho em equipe. |
 
 #### 3.5. Perfis dos Usuários
+##### 3.5.1. Estudante
+| | |
+| ----- | --- |
+| Representantes | Estudantes |
+| Descrição | Pessoa que busca um melhor aproveitamento das aulas e entendimento dos conteúdos abordados. |
+| Tipo | Usuários que têm interesse em compartilhar seus conhecimentos com outros estudantes e/ou, que tenham dúvidas sobre os conteúdos que estão estudando. |
+| Responsabilidades | O usuário não tem responsabilidades em relação ao forúm, porém se desejar pode acessar e fazer ou responder perguntas. |
+| Critérios de Sucesso | Permite que o usuário pergunte e responda em tempo real durante a aula, em conjunto com a explicação do professor. |
+| Envolvimento | Alto |
+| Problemas/Comentários | Ao buscar conteúdos mais antigos, os usuários não poderão ter acesso a esses dados, visto que após um período de 3 meses o conteúdo será deletado. |
+
+##### 3.5.2. Professor
+| | |
+| ----- | --- |
+| Representantes | Professores |
+| Descrição | Pessoa que busca que seus alunos tenham melhor entendimento do conteúdo ministrado em sala. |
+| Tipo | Moderador que deseja estimular e melhorar o aprendizado dos alunos, mantendo o controle e acesso aos dados dos usuários. |
+| Responsabilidades | Acessar a aplicação para controlar e obter o feedback dos alunos em relação aos conteúdos. |
+| Critérios de Sucesso | Estar atento às perguntas que acontecem em tempo real durante a aula para sanar dúvidas e direcionar o conteúdo para assuntos de maior dificuldade de compreensão. |
+| Envolvimento | Alto |
+| Problemas/Comentários | Dificuldade na compreensão das perguntas. |
+
 #### 3.6. Principais necessidades dos usuários ou envolvidos
+| Necessidade | Prioridade | Preocupações | Solução Proposta | Solução Atual |
+|---| ---- | ---- | ---| ------|
+| Sanar dúvidas durante a aula | Alta | Interrupções excessivas durante a aula. | Resposta em tempo real, através do feed das aulas | Perguntar diretamente para o professor |
+| Forma mais eficiente de compreender os assuntos tratados na aula | Alta |Dificuldades específicas em determinado assunto. Timidez dos alunos. | Feedback das dúvidas dos alunos para o professor. Forma anônima de fazer perguntas. | Pesquisar em sites na internet ou em livros. |
+| Meio alternativo de estudo | Alta | Falta de conteúdo | Compartilhamento de materiais e links para estudo | Pesquisas externas por conta própria. |
+| Estar em dia com os assuntos propostos e avaliados pela disciplina | Alta | Perguntas fora de escopo no fórum | O fórum específico da turma, contendo somente questões da disciplina | Tirar dúvidas com colegas, monitores ou professores |
+
+
 #### 3.7. Alternativas e concorrência
+
 ##### 3.7.1. Moodle Aprender
 Site com disciplinas separadas, podendo ser acessadas somente por meio de uma senha. Cada disciplina tem um fórum onde podem ser feitas perguntas e qualquer pessoa cadastrada pode responder. Apesar de ajudar os alunos e professores, esse site não permite interação em tempo real, além de não poder ser acessado completamente por qualquer pessoa.
 
