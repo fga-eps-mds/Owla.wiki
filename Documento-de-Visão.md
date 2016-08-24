@@ -56,10 +56,27 @@ Dessa forma podemos inserir o software Owla como ferramenta para facilitar a com
 #### 3.1. Resumo dos Envolvidos
 #### 3.2. Resumo dos usuários
 #### 3.3. Ambiente do Usuário
+O _software_ poderá ser utilizado por meio de navegadores como:
+* Google Chrome;
+* Mozila Firefox;
+
 #### 3.4. Perfis dos Envolvidos
 #### 3.5. Perfis dos Usuários
 #### 3.6. Principais necessidades dos usuários ou envolvidos
 #### 3.7. Alternativas e concorrência
+##### 3.7.1. Moodle Aprender
+Site com disciplinas separadas, podendo ser acessadas somente por meio de uma senha. Cada disciplina tem um fórum onde podem ser feitas perguntas e qualquer pessoa cadastrada pode responder. Apesar de ajudar os alunos e professores, esse site não permite interação em tempo real, além de não poder ser acessado completamente por qualquer pessoa.
+
+##### 3.7.2. Pergunte Direto
+Esse site possui um fórum de perguntas e respostas onde qualquer pessoa que esteja cadastrada pode fazer perguntas relacionadas à área do direito. Qualquer cadastrado pode, também, responder perguntas. Apesar de ser um site bem interativo e simples de usar, só abrange uma área de conhecimento.
+
+##### 3.7.3. Fórum de Matemática
+
+Na mesma linha do site Pergunte Direto, o Fórum de Matemática permite que qualquer pessoa pergunte e responda sobre conteúdos relacionados à matemática. Embora também seja um bom site, tem o mesmo problema de tratar apenas de um conteúdo específico.
+
+##### 3.7.4. Yahoo Respostas
+	
+Site onde qualquer pessoa cadastrada pode perguntar sobre qualquer conteúdo desejado, e qualquer pessoa cadastrada pode responder. Embora esse tenha um amplo campo de abrangência, não tem foco especifico no meio acadêmico e também não separa grupos por assunto.
 
 ### 4. Visão Geral do Produto
 #### 4.1. Perspectiva do produto
