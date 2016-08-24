@@ -36,7 +36,6 @@ O ensino funciona de forma similar a algum tempo, temos o princípio do professo
 
 Dessa forma podemos inserir o software Owla como ferramenta para facilitar a comunicação entre professor e estudante baseado em princípios colaborativos, onde seria criado um espaço aberto para perguntas e resposta em tempo real durante a aula.
 #### 2.2. Descrição do problema
-
 <table>
 	<tbody>
 		<tr>
@@ -59,7 +58,6 @@ Dessa forma podemos inserir o software Owla como ferramenta para facilitar a com
 </table>
 
 #### 2.3. Sentença de Posição do Produto
-
 <table>
 	<tbody>
 		<tr>
@@ -110,7 +108,6 @@ O _software_ poderá ser utilizado por meio de navegadores como:
 
 #### 3.4. Perfis dos Envolvidos
 ##### 3.4.1. Equipe de Gestão de Projeto
-
 <table>
 	<tbody>
 		<tr>
@@ -145,16 +142,6 @@ O _software_ poderá ser utilizado por meio de navegadores como:
 </table>
 
 ##### 3.4.2. Equipe de Desenvolvimento
-| | |
-| ----- | --- |
-| Representantes | Álax de Carvalho Alves (15/0029232), Lucas de Araújo Martins (15/0015771), Matheus Richard Torres Gomes de Melo (15/0043023), Matheus Vitor Costa Joranhezon (15/0018428), Matheus de Sousa Bernardo (14/0028340), Thalisson Barreto de Melo Silva (15/0046871) |
-| Descrição | Desenvolvedores de _Software_ |
-| Tipo | Estudantes da Universidade de Brasília da disciplina de Métodos de Desenvolvimento de _Software_. |
-| Responsabilidades | Desenvolver, implementar e testar o _software_ e suas funcionalidades. |
-| Critérios de Sucesso | Entrega da aplicação no prazo definido e com todas as funcionalidades estabelecidas implementadas. |
-| Envolvimento | Alto |
-| Problemas/Comentários | O projeto possui proporções muito maiores do que os anteriores realizados pelos desenvolvedores. Soma-se a isso a inexperiência da equipe com a linguagem de programação utilizada e com trabalho em equipe. |
-
 <table>
 	<tbody>
 		<tr>
@@ -190,26 +177,72 @@ O _software_ poderá ser utilizado por meio de navegadores como:
 
 #### 3.5. Perfis dos Usuários
 ##### 3.5.1. Estudante
-| | |
-| ----- | --- |
-| Representantes | Estudantes |
-| Descrição | Pessoa que busca um melhor aproveitamento das aulas e entendimento dos conteúdos abordados. |
-| Tipo | Usuários que têm interesse em compartilhar seus conhecimentos com outros estudantes e/ou, que tenham dúvidas sobre os conteúdos que estão estudando. |
-| Responsabilidades | O usuário não tem responsabilidades em relação ao forúm, porém se desejar pode acessar e fazer ou responder perguntas. |
-| Critérios de Sucesso | Permite que o usuário pergunte e responda em tempo real durante a aula, em conjunto com a explicação do professor. |
-| Envolvimento | Alto |
-| Problemas/Comentários | Ao buscar conteúdos mais antigos, os usuários não poderão ter acesso a esses dados, visto que após um período de 3 meses o conteúdo será deletado. |
+<table>
+	<tbody>
+		<tr>
+			<td>Representantes</td>
+			<td>Estudantes</td>
+		</tr>
+		<tr>
+			<td>Descrição</td>
+			<td>Pessoa que busca um melhor aproveitamento das aulas e entendimento dos conteúdos abordados.</td>
+		</tr>
+		<tr>
+			<td>Tipo</td>
+			<td>Usuários que têm interesse em compartilhar seus conhecimentos com outros estudantes e/ou, que tenham dúvidas sobre os conteúdos que estão estudando.</td>
+		</tr>
+		<tr>
+			<td>Responsabilidades</td>
+			<td>O usuário não tem responsabilidades em relação ao forúm, porém se desejar pode acessar e fazer ou responder perguntas.</td>
+		</tr>
+		<tr>
+			<td>Critérios de Sucesso</td>
+			<td>Permite que o usuário pergunte e responda em tempo real durante a aula, em conjunto com a explicação do professor.</td>
+		</tr>
+		<tr>
+			<td>Envolvimento</td>
+			<td>Alto</td>
+		</tr>
+		<tr>
+			<td>Problemas/Comentários</td>
+			<td>Ao buscar conteúdos mais antigos, os usuários não poderão ter acesso a esses dados, visto que após um período de 3 meses o conteúdo será deletado.</td>
+		</tr>
+	</tbody>
+</table>
 
 ##### 3.5.2. Professor
-| | |
-| ----- | --- |
-| Representantes | Professores |
-| Descrição | Pessoa que busca que seus alunos tenham melhor entendimento do conteúdo ministrado em sala. |
-| Tipo | Moderador que deseja estimular e melhorar o aprendizado dos alunos, mantendo o controle e acesso aos dados dos usuários. |
-| Responsabilidades | Acessar a aplicação para controlar e obter o feedback dos alunos em relação aos conteúdos. |
-| Critérios de Sucesso | Estar atento às perguntas que acontecem em tempo real durante a aula para sanar dúvidas e direcionar o conteúdo para assuntos de maior dificuldade de compreensão. |
-| Envolvimento | Alto |
-| Problemas/Comentários | Dificuldade na compreensão das perguntas. |
+<table>
+	<tbody>
+		<tr>
+			<td>Representantes</td>
+			<td>Professores</td>
+		</tr>
+		<tr>
+			<td>Descrição</td>
+			<td>Pessoa que busca que seus alunos tenham melhor entendimento do conteúdo ministrado em sala.</td>
+		</tr>
+		<tr>
+			<td>Tipo</td>
+			<td>Moderador que deseja estimular e melhorar o aprendizado dos alunos, mantendo o controle e acesso aos dados dos usuários.</td>
+		</tr>
+		<tr>
+			<td>Responsabilidades</td>
+			<td>Acessar a aplicação para controlar e obter o feedback dos alunos em relação aos conteúdos.</td>
+		</tr>
+		<tr>
+			<td>Critérios de Sucesso</td>
+			<td>Estar atento às perguntas que acontecem em tempo real durante a aula para sanar dúvidas e direcionar o conteúdo para assuntos de maior dificuldade de compreensão.</td>
+		</tr>
+		<tr>
+			<td>Envolvimento</td>
+			<td>Alto</td>
+		</tr>
+		<tr>
+			<td>Problemas/Comentários</td>
+			<td>Dificuldade na compreensão das perguntas.</td>
+		</tr>
+	</tbody>
+</table>
 
 #### 3.6. Principais necessidades dos usuários ou envolvidos
 | Necessidade | Prioridade | Preocupações | Solução Proposta | Solução Atual |
