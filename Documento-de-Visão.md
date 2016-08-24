@@ -64,8 +64,8 @@ Dessa forma podemos inserir o software Owla como ferramenta para facilitar a com
 	<tbody>
 		<tr>
 			<td>Para</td>
-			<td>estudantes e professores.</tr>
-		<tr>
+			<td>estudantes e professores.</td>
+		</tr>
 			<td>Que</td>
 			<td>desejam tornar o processo de ensino/aprendizagem mais moderno, eficiente e prático.</td>
 		</tr>
@@ -110,15 +110,39 @@ O _software_ poderá ser utilizado por meio de navegadores como:
 
 #### 3.4. Perfis dos Envolvidos
 ##### 3.4.1. Equipe de Gestão de Projeto
-| | |
-| ----- | --- |
-| Representantes | Jéssica Cristina de Oliveira (13/0142930), Luan Guimarães (12/125773), Victor Matias Navarro (14/0032932) e Vítor Barbosa de Araujo (14/0033149). |
-| Descrição | Gerentes de Projetos |
-| Tipo | Estudantes da Universidade de Brasília da disciplina de Gestão de Portifólios e Projetos de _Software_. |
-| Responsabilidades | Orientar e preparar a equipe, validar as atividades realizadas e definir prazos para a boa realização do projeto. |
-| Critérios de Sucesso | Manter a equipe nivelada, organizada e motivada. Gerenciar os prazos e a qualidade dos artefatos elaborados, de forma a finalizar a aplicação no tempo estipulado e com qualidade e custo compatíveis. |
-| Envolvimento | Alto |
-| Problemas/Comentários | Organizar prazos e metas coerentes com o tempo disponível e a capacidade da equipe. |
+
+<table>
+	<tbody>
+		<tr>
+			<td>Representantes</td>
+			<td>Jéssica Cristina de Oliveira (13/0142930), Luan Guimarães (12/125773), Victor Matias Navarro (14/0032932) e Vítor Barbosa de Araujo (14/0033149).</td>
+		</tr>
+		<tr>
+			<td>Descrição</td>
+			<td>Gerentes de Projetos</td>
+		</tr>
+		<tr>
+			<td>Tipo</td>
+			<td>Estudantes da Universidade de Brasília da disciplina de Gestão de Portifólios e Projetos de <em>Software</em>.</td>
+		</tr>
+		<tr>
+			<td>Responsabilidades</td>
+			<td>Orientar e preparar a equipe, validar as atividades realizadas e definir prazos para a boa realização do projeto.</td>
+		</tr>
+		<tr>
+			<td>Critérios de Sucesso</td>
+			<td>Manter a equipe nivelada, organizada e motivada. Gerenciar os prazos e a qualidade dos artefatos elaborados, de forma a finalizar a aplicação no tempo estipulado e com qualidade e custo compatíveis.</td>
+		</tr>
+		<tr>
+			<td>Envolvimento</td>
+			<td>Alto</td>
+		</tr>
+		<tr>
+			<td>Problemas/Comentários</td>
+			<td>Organizar prazos e metas coerentes com o tempo disponível e a capacidade da equipe.</td>
+		</tr>
+	</tbody>
+</table>
 
 ##### 3.4.2. Equipe de Desenvolvimento
 | | |
@@ -130,6 +154,39 @@ O _software_ poderá ser utilizado por meio de navegadores como:
 | Critérios de Sucesso | Entrega da aplicação no prazo definido e com todas as funcionalidades estabelecidas implementadas. |
 | Envolvimento | Alto |
 | Problemas/Comentários | O projeto possui proporções muito maiores do que os anteriores realizados pelos desenvolvedores. Soma-se a isso a inexperiência da equipe com a linguagem de programação utilizada e com trabalho em equipe. |
+
+<table>
+	<tbody>
+		<tr>
+			<td>Representantes</td>
+			<td>Álax de Carvalho Alves (15/0029232), Lucas de Araújo Martins (15/0015771), Matheus Richard Torres Gomes de Melo (15/0043023), Matheus Vitor Costa Joranhezon (15/0018428), Matheus de Sousa Bernardo (14/0028340), Thalisson Barreto de Melo Silva (15/0046871).</td>
+		</tr>
+		<tr>
+			<td>Descrição</td>
+			<td>Desenvolvedores de <em>Software</em></td>
+		</tr>
+		<tr>
+			<td>Tipo</td>
+			<td>Estudantes da Universidade de Brasília da disciplina de Métodos de Desenvolvimento de <em>Software</em>.</td>
+		</tr>
+		<tr>
+			<td>Responsabilidades</td>
+			<td>Desenvolver, implementar e testar o _software_ e suas funcionalidades.</td>
+		</tr>
+		<tr>
+			<td>Critérios de Sucesso</td>
+			<td>Entrega da aplicação no prazo definido e com todas as funcionalidades estabelecidas implementadas.</td>
+		</tr>
+		<tr>
+			<td>Envolvimento</td>
+			<td>Alto</td>
+		</tr>
+		<tr>
+			<td>Problemas/Comentários</td>
+			<td>O projeto possui proporções muito maiores do que os anteriores realizados pelos desenvolvedores. Soma-se a isso a inexperiência da equipe com a linguagem de programação utilizada e com trabalho em equipe.</td>
+		</tr>
+	</tbody>
+</table>
 
 #### 3.5. Perfis dos Usuários
 ##### 3.5.1. Estudante
