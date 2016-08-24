@@ -6,7 +6,7 @@ A Crab, sigla para __Creative Laboratory__, é uma equipe de pessoas determinada
 | Membros | E-mail | Github |
 | :-----: | :----: | :----: |
 | Álax de Carvalho Alves | alaxallves@gmail.com | [alaxalves](https://github.com/alaxalves) |
-| Lucas de Araújo Martins | lucas465@hotmail.com | [MartinsLucas](https://github.com/MartinsLucas) |
+| Lucas de Araujo Martins | lucas465@hotmail.com | [MartinsLucas](https://github.com/MartinsLucas) |
 | Matheus de Sousa Bernardo | matheussbernardo@gmail.com | [matheussbernardo](https://github.com/matheussbernardo) |
 | Matheus Richard Torres Gomes de Melo | matheusrichardt@gmail.com | [MatheusRich](https://github.com/MatheusRich) |
 | Matheus Vitor Costa Joranhezon | mjoranhezon@gmail.com | [Joranhezon](https://github.com/Joranhezon) |
