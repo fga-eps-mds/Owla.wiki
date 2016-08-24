@@ -54,7 +54,19 @@ Dessa forma podemos inserir o software Owla como ferramenta para facilitar a com
 
 ### 3. Descrição dos Envolvidos e dos Usuários
 #### 3.1. Resumo dos Envolvidos
-#### 3.2. Resumo dos usuários
+| Nome | Descrição | Responsabilidade|
+|-----|-------|---------|
+| Equipe de Programação | Estudantes da Universidade de Brasilia da disciplina de Métodos de Desenvolvimento de _Software_. | Desenvolvimento do _software_ explanado nesse documento, além de implementar testes e fazer o _deploy_ do mesmo. |
+| Equipe de Gestão do Projeto | Estudantes da Universidade de Brasília da disciplina de Gestão de Portifólios e Projetos de _Software_. | Acompanhar o processo de desenvolvimento da aplicação, identificando possíveis problemas e apontando caminhos e soluções. |
+
+#### 3.2. Resumo dos Usuários
+| Nome | Descrição |
+|------|--------|
+| Estudante | Pessoas que estão estudando e procuram uma forma alternativa de fazer perguntas, interagir durante a aula e tirar dúvidas sobre o conteúdo estudado a qualquer momento. |
+| Professor | Procura receber um feedback em tempo real sobre o andamento da aula e dúvidas dos alunos, compartilhar materiais para estudo e atividades. Gerencia as salas de aula virtuais. |
+
+
+
 #### 3.3. Ambiente do Usuário
 O _software_ poderá ser utilizado por meio de navegadores como:
 * Google Chrome;
