@@ -59,13 +59,34 @@ Dessa forma podemos inserir o software Owla como ferramenta para facilitar a com
 </table>
 
 #### 2.3. Sentença de Posição do Produto
-| Para |estudantes e professores. |
-|------|---------|
-| Que | desejam tornar o processo de ensino/aprendizagem mais moderno, eficiente e prático. |
-| O _Owla_| é uma aplicação _Web_ |
-| Que | torna possível uma melhoria na interação aluno-professor |
-| Diferente de | outros sites e ferramentas (moodle Aprender, Pergunte Direto, Fórum de Matemática, Yahoo Respostas) que oferecem meios de comunicação no contexto do ensino. |
-| Nosso Produto | permite uma interação em tempo real entre educador e estudante, com foco na agilidade, fomentando um espaço de colaboração entre alunos e educadores. Nesse espaço as perguntas podem ser classificadas pelo voto dos alunos, permitindo que o professor perceba quais tópicos geram mais dúvidas. Este software pode incentivar um debate entre os alunos com a opção para comentar as perguntas, contribuindo para um ensino mais aberto e colaborativo. |
+
+<table>
+	<tbody>
+		<tr>
+			<td>Para</td>
+			<td>estudantes e professores.</tr>
+		<tr>
+			<td>Que</td>
+			<td>desejam tornar o processo de ensino/aprendizagem mais moderno, eficiente e prático.</td>
+		</tr>
+		<tr>
+			<td>O <em>Owla</em></td>
+			<td>é uma aplicação <em>Web</em></td>
+		</tr>
+		<tr>
+			<td>Que</td>
+			<td>torna possível uma melhoria na interação aluno-professor</td>
+		</tr>
+		<tr>
+			<td>Diferente de</td>
+			<td>outros sites e ferramentas (moodle Aprender, Pergunte Direto, Fórum de Matemática, Yahoo Respostas) que oferecem meios de comunicação no contexto do ensino.</td>
+		</tr>
+		<tr>
+			<td>Nosso Produto</td>
+			<td>permite uma interação em tempo real entre educador e estudante, com foco na agilidade, fomentando um espaço de colaboração entre alunos e educadores. Nesse espaço as perguntas podem ser classificadas pelo voto dos alunos, permitindo que o professor perceba quais tópicos geram mais dúvidas. Este software pode incentivar um debate entre os alunos com a opção para comentar as perguntas, contribuindo para um ensino mais aberto e colaborativo.</td>
+		</tr>
+	</tbody>
+</table>
 
 ### 3. Descrição dos Envolvidos e dos Usuários
 #### 3.1. Resumo dos Envolvidos
