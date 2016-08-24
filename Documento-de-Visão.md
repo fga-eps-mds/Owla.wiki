@@ -73,6 +73,28 @@ O _software_ poderá ser utilizado por meio de navegadores como:
 * Mozila Firefox;
 
 #### 3.4. Perfis dos Envolvidos
+##### 3.4.1. Equipe de Gestão de Projeto
+| | |
+| ----- | --- |
+| Representantes | Jéssica Cristina de Oliveira (13/0142930), Luan Guimarães (12/125773), Victor Matias Navarro (14/0032932) e Vítor Barbosa de Araujo (14/0033149). |
+| Descrição | Gerentes de Projetos |
+| Tipo | Estudantes da Universidade de Brasília da disciplina de Gestão de Portifólios e Projetos de _Software_. |
+| Responsabilidades | Orientar e preparar a equipe, validar as atividades realizadas e definir prazos para a boa realização do projeto. |
+| Critérios de Sucesso | Manter a equipe nivelada, organizada e motivada. Gerenciar os prazos e a qualidade dos artefatos elaborados, de forma a finalizar a aplicação no tempo estipulado e com qualidade e custo compatíveis. |
+| Envolvimento | Alto |
+| Problemas/Comentários | Organizar prazos e metas coerentes com o tempo disponível e a capacidade da equipe. |
+
+##### 3.4.2. Equipe de Desenvolvimento
+| | |
+| ----- | --- |
+| Representantes | Álax de Carvalho Alves (15/0029232), Lucas de Araújo Martins (15/0015771), Matheus Richard Torres Gomes de Melo (15/0043023), Matheus Vitor Costa Joranhezon (15/0018428), Matheus de Sousa Bernardo (14/0028340), Thalisson Barreto de Melo Silva (15/0046871) |
+| Descrição | Desenvolvedores de _Software_ |
+| Tipo | Estudantes da Universidade de Brasília da disciplina de Métodos de Desenvolvimento de _Software_. |
+| Responsabilidades | Desenvolver, implementar e testar o _software_ e suas funcionalidades. |
+| Critérios de Sucesso | Entrega da aplicação no prazo definido e com todas as funcionalidades estabelecidas implementadas. |
+| Envolvimento | Alto |
+| Problemas/Comentários | O projeto possui proporções muito maiores do que os anteriores realizados pelos desenvolvedores. Soma-se a isso a inexperiência da equipe com a linguagem de programação utilizada e com trabalho em equipe. |
+
 #### 3.5. Perfis dos Usuários
 #### 3.6. Principais necessidades dos usuários ou envolvidos
 #### 3.7. Alternativas e concorrência
