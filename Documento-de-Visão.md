@@ -20,14 +20,15 @@
 
 ### 1. Introdução
 #### 1.1. Finalidade
-Este documento tem como objetivo definir o que é a plataforma Owla, assim como suas aplicações e funcionalidades. Para isso, será feito um detalhamento do projeto, citando as inovações que a plataforma oferece, assim como suas deficiências.
-Dessa maneira, visa-se que o leitor, seja ele stakeholder ou envolvido diretamente com o projeto, consiga entender a proposta da plataforma, além das funcionalidades propostas.
+Este documento tem como objetivo definir o que é a plataforma _Owla_, bem como suas aplicações e funcionalidades. Para isso, será feito um detalhamento do projeto, citando as inovações que a plataforma oferece.
+
+Dessa maneira, visa-se que o leitor, seja ele usuário do sistema ou um investidor, consiga entender a proposta da plataforma, além das funcionalidades oferecidas.
 #### 1.2. Escopo
-Nas ultimas décadas a integração da tecnologia no ambiente de estudo tem se tornado cada vez mais comum, tornando as aulas mais interativas. Nesse contexto foi idealizado o Owla, software que tem como objetivo criar um ambiente colaborativo, no qual alunos podem fazer questionamentos e tirar dúvidas durante a aula, ser respondidos pelo professor, ou até mesmo por seus colegas, em tempo real. Além disso, a ferramenta funciona como uma sala de aula virtual, de forma que materiais didáticos, atividades, entre outros recursos de estudo podem ser compartilhados.
+Nas ultimas décadas a integração da tecnologia no ambiente de estudo tem se tornado cada vez mais comum, tornando as aulas mais interativas. Nesse contexto foi idealizado o _Owla_, _software_ que tem como objetivo criar um ambiente colaborativo, no qual alunos podem fazer questionamentos e tirar dúvidas durante a aula, ser respondidos pelo professor, ou até mesmo por seus colegas, em tempo real. Além disso, a ferramenta funciona como uma sala de aula virtual, de forma que materiais didáticos, atividades, entre outros recursos de estudo podem ser compartilhados.
 #### 1.3. Referências Bibliográficas
 <b>Cresce uso de computador na pré-escola</b>. Disponível em: <http://educacao.estadao.com.br/noticias/geral,cresce-uso-de-computador-na-pre-escola,78584> Acesso em 22 de agosto de 2016.
 #### 1.4. Visão Geral
-O documento está organizado de maneira que o leitor consiga extrair o máximo de informações possiveis, de forma coesa. Para isso, primeiramente são mostradas as necessidades e motivações que levaram à criação do software. Após isso, são detalhados os aspectos referentes aos envolvidos no projeto, definindo a equipe de desenvolvimento e a de gestão, além de apresentar como o software afetará os usuários. Concluindo, são apresentados os recursos e as funcionalidades que o software possuirá, assim como os requisitos necessários para a documentação de tal software.
+O documento está organizado de maneira que o leitor consiga extrair o máximo de informações possiveis, de forma coesa. Para isso, primeiramente são mostradas as necessidades e motivações que levaram à criação do software. Após isso, são detalhados os aspectos referentes aos envolvidos no projeto, definindo a equipe de desenvolvimento e a de gestão, além de apresentar como o software afetará os usuários. Concluindo, são apresentados os recursos e as funcionalidades que o _software_ possuirá, assim como os requisitos necessários para a documentação de tal _software_.
 
 ### 2. Posicionamento
 #### 2.1. Oportunidade de Negócios
@@ -45,11 +46,11 @@ Dessa forma podemos inserir o software Owla como ferramenta para facilitar a com
 #### 2.3. Sentença de Posição do Produto
 | Para |estudantes e professores. |
 |------|---------|
-| Que | querem colaborar e comunicar de forma mais eficiente e clara.  |
-| O | Owla |
-| Que | é uma aplicação Web |
-| Diferente de | outros sites e ferramentas (moodle, professores de plantão, email.) que oferecem meios de comunicação no contexto do ensino. |
-| Nosso Produto | permite uma interação em tempo real entre educador e estudante com foco na agilidade e que fomenta um espaço de colaboração entre alunos e educadores. Nesse espaço as perguntas podem ser classificadas pelo voto dos alunos isso permite que o professor perceba quais tópicos geraram mais dúvidas. Nosso software pode incentivar um debate entre os alunos com a opção para comentar as perguntas, tudo isso contribui para um ensino mais aberto e colaborativo. |
+| Que | desejam tornar o processo de ensino/aprendizagem mais moderno, eficiente e prático. |
+| O _Owla_| é uma aplicação _Web_ |
+| Que | torna possível uma melhoria na interação aluno-professor |
+| Diferente de | outros sites e ferramentas (moodle Aprender, Pergunte Direto, Fórum de Matemática, Yahoo Respostas) que oferecem meios de comunicação no contexto do ensino. |
+| Nosso Produto | permite uma interação em tempo real entre educador e estudante, com foco na agilidade, fomentando um espaço de colaboração entre alunos e educadores. Nesse espaço as perguntas podem ser classificadas pelo voto dos alunos, permitindo que o professor perceba quais tópicos geram mais dúvidas. Este software pode incentivar um debate entre os alunos com a opção para comentar as perguntas, contribuindo para um ensino mais aberto e colaborativo. |
 
 ### 3. Descrição dos Envolvidos e dos Usuários
 #### 3.1. Resumo dos Envolvidos
