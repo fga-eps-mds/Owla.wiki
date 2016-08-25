@@ -81,7 +81,7 @@ Além das reuniões, ferramentas de comunicação como Telegram e Rocket.Chat se
 
 ### 8. Prazo
 
-O projeto será realizado num prazo de 115 dias, do dia 08 de setembro até o dia 01 de dezembro. A realização do projeto consiste de duas releases, cada uma contemplando uma metodologia de desenvolvimento; a primeira utilizará a metodologia tradicional e a segunda, a metodologia ágil de desenvolvimento de software.
+O projeto será realizado num prazo de 115 dias, do dia 08 de agosto até o dia 01 de dezembro. A realização do projeto consiste de duas releases, cada uma contemplando uma metodologia de desenvolvimento; a primeira utilizará a metodologia tradicional e a segunda, a metodologia ágil de desenvolvimento de software.
 
 ### 9. Custo
 
