@@ -6,8 +6,8 @@
 | ---- | :----: | --------- | :---: |
 |  20/08/2016 | 0.1 | Posicionamento | Matheus de Sousa Bernardo |
 |  20/08/2016 | 0.2 | Restrições | Álax Alves |
-|  21/08/2016 | 0.3 | Intervalos de Qualidade | Álax Alves |
-|  20/08/2016 | 0.4 | Escrevendo "3 - Descrição dos Envolvidos e dos Usuários" | Thalisson Barreto |
+|  20/08/2016 | 0.3 | Escrevendo "3 - Descrição dos Envolvidos e dos Usuários" | Thalisson Barreto |
+|  21/08/2016 | 0.4 | Intervalos de Qualidade | Álax Alves |
 |  21/08/2016 | 0.5 | Melhoria do Posicionamento | Matheus de Sousa Bernardo |
 |  22/08/2016 | 0.6 | Melhorando todo documento | Matheus de Sousa Bernardo |
 |  23/08/2016 | 0.7 | Editando "Introdução" e "Perfis de Usuário" | Lucas Martins |
