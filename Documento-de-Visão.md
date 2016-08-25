@@ -16,7 +16,12 @@
 |  23/08/2016 | 1.0 | Editando "Resumo dos Envolvidos" e "Resumo dos Usuários" | Matheus Richard |
 |  23/08/2016 | 1.1 | Editando "Perfis dos Envolvidos" | Matheus Richard |
 |  23/08/2016 | 1.2 | Editando "Perfis dos Usuários" e "Principais Necessidades dos Usuários ou Envolvidos" | Matheus Richard |
-|  24/08/2016 | 1.3 | Formatação de tabelas | Lucas Martins |
+| 23/08/2016 | 1.3 | Editando "1.1 - Finalidade" | Matheus Joranhezon |
+| 23/08/2016 | 1.4 | Editando "1.2 - Escopo" | Matheus Joranhezon |
+| 23/08/2016 | 1.5 | Editando "4.1 - Perspectiva do Produto" | Matheus Joranhezon |
+| 23/08/2016 | 1.6 | Editando "4.2 - Resumo dos Recursos" | Matheus Joranhezon |
+| 23/08/2016 | 1.7 | Editando "1.4 - Visão Geral" | Matheus Joranhezon |
+|  24/08/2016 | 1.8 | Formatação de tabelas | Lucas Martins |
 
 
 ------------------------------------
