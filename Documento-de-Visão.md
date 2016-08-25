@@ -11,6 +11,11 @@
 |  22/08/2016 |  | Melhorando todo documento | Matheus de Sousa Bernardo |
 |  23/08/2016 |  | Introdução e perfis de usuário | Lucas Martins |
 |  23/08/2016 |  | Revisões e ajustes | Álax Alves |
+|  23/08/2016 |  | Editando "Sentença de Posição do Produto" | Matheus Richard |
+|  23/08/2016 |  | Editando "Restrições" | Matheus Richard |
+|  23/08/2016 |  | Editando "Resumo dos Envolvidos" e "Resumo dos Usuários" | Matheus Richard |
+|  23/08/2016 |  | Editando "Perfis dos Envolvidos" | Matheus Richard |
+|  23/08/2016 |  | Editando "Perfis dos Usuários" e "Principais Necessidades dos Usuários ou Envolvidos" | Matheus Richard |
 |  24/08/2016 |  | Formatação de tabelas | Lucas Martins |
 
 
