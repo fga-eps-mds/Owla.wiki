@@ -22,7 +22,7 @@
 | 23/08/2016 | 1.6 | Editando "4.2 - Resumo dos Recursos" | Matheus Joranhezon |
 | 23/08/2016 | 1.7 | Editando "1.4 - Visão Geral" | Matheus Joranhezon |
 |  24/08/2016 | 1.8 | Formatação de tabelas | Lucas Martins |
-|  20/08/2016 | 1.9 | Escrevendo "3 - Descrição dos Envolvidos e dos Usuários" | Thalisson Barreto |
+|  20/08/2016 | 0.3 | Escrevendo "3 - Descrição dos Envolvidos e dos Usuários" | Thalisson Barreto |
 
 
 ------------------------------------
