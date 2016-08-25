@@ -7,23 +7,24 @@
 |  20/08/2016 | 0.1 | Posicionamento | Matheus de Sousa Bernardo |
 |  20/08/2016 | 0.2 | Restrições | Álax Alves |
 |  21/08/2016 | 0.3 | Intervalos de Qualidade | Álax Alves |
-|  21/08/2016 | 0.4 | Melhoria do Posicionamento | Matheus de Sousa Bernardo |
-|  22/08/2016 | 0.5 | Melhorando todo documento | Matheus de Sousa Bernardo |
-|  23/08/2016 | 0.6 | Editando "Introdução" e "Perfis de Usuário" | Lucas Martins |
-|  23/08/2016 | 0.7 | Revisões e ajustes | Álax Alves |
-|  23/08/2016 | 0.8 | Editando "Sentença de Posição do Produto" | Matheus Richard |
-|  23/08/2016 | 0.9 | Editando "Restrições" | Matheus Richard |
-|  23/08/2016 | 1.0 | Editando "Resumo dos Envolvidos" e "Resumo dos Usuários" | Matheus Richard |
-|  23/08/2016 | 1.1 | Editando "Perfis dos Envolvidos" | Matheus Richard |
-|  23/08/2016 | 1.2 | Editando "Perfis dos Usuários" e "Principais Necessidades dos Usuários ou Envolvidos" | Matheus Richard |
-| 23/08/2016 | 1.3 | Editando "1.1 - Finalidade" | Matheus Joranhezon |
-| 23/08/2016 | 1.4 | Editando "1.2 - Escopo" | Matheus Joranhezon |
-| 23/08/2016 | 1.5 | Editando "4.1 - Perspectiva do Produto" | Matheus Joranhezon |
-| 23/08/2016 | 1.6 | Editando "4.2 - Resumo dos Recursos" | Matheus Joranhezon |
-| 23/08/2016 | 1.7 | Editando "1.4 - Visão Geral" | Matheus Joranhezon |
-|  24/08/2016 | 1.8 | Formatação de tabelas | Lucas Martins |
-|  20/08/2016 | 0.3 | Escrevendo "3 - Descrição dos Envolvidos e dos Usuários" | Thalisson Barreto |
-|  22/08/2016 | 0.6 | Melhoria da Descrição dos Envolvidos e dos Usuários | Thalisson Barreto |
+|  20/08/2016 | 0.4 | Escrevendo "3 - Descrição dos Envolvidos e dos Usuários" | Thalisson Barreto |
+|  21/08/2016 | 0.5 | Melhoria do Posicionamento | Matheus de Sousa Bernardo |
+|  22/08/2016 | 0.6 | Melhorando todo documento | Matheus de Sousa Bernardo |
+|  23/08/2016 | 0.7 | Editando "Introdução" e "Perfis de Usuário" | Lucas Martins |
+|  22/08/2016 | 0.8 | Melhoria da Descrição dos Envolvidos e dos Usuários | Thalisson Barreto |
+|  23/08/2016 | 0.9 | Revisões e ajustes | Álax Alves |
+|  23/08/2016 | 1.0 | Editando "Sentença de Posição do Produto" | Matheus Richard |
+|  23/08/2016 | 0.1 | Editando "Restrições" | Matheus Richard |
+|  23/08/2016 | 1.2 | Editando "Resumo dos Envolvidos" e "Resumo dos Usuários" | Matheus Richard |
+|  23/08/2016 | 1.3 | Editando "Perfis dos Envolvidos" | Matheus Richard |
+|  23/08/2016 | 1.4 | Editando "Perfis dos Usuários" e "Principais Necessidades dos Usuários ou Envolvidos" | Matheus Richard |
+| 23/08/2016 | 1.5 | Editando "1.1 - Finalidade" | Matheus Joranhezon |
+| 23/08/2016 | 1.6 | Editando "1.2 - Escopo" | Matheus Joranhezon |
+| 23/08/2016 | 1.7 | Editando "4.1 - Perspectiva do Produto" | Matheus Joranhezon |
+| 23/08/2016 | 1.8 | Editando "4.2 - Resumo dos Recursos" | Matheus Joranhezon |
+| 23/08/2016 | 1.9 | Editando "1.4 - Visão Geral" | Matheus Joranhezon |
+| 24/08/2016 | 2.0 | Formatação de tabelas | Lucas Martins |
+
 
 
 ------------------------------------
