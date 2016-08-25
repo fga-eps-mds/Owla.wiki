@@ -10,7 +10,7 @@
 |  21/08/2016 |  | Melhoria do Posicionamento | Matheus de Sousa Bernardo |
 |  22/08/2016 |  | Melhorando todo documento | Matheus de Sousa Bernardo |
 |  23/08/2016 |  | Introdução e perfis de usuário | Lucas Martins |
-|  23/08/2016 |  | Revisões e ajustes | Álax ALves |
+|  23/08/2016 |  | Revisões e ajustes | Álax Alves |
 |  24/08/2016 |  | Formatação de tabelas | Lucas Martins |
 
 
