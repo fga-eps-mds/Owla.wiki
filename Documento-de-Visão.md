@@ -4,19 +4,19 @@
 
 | Data | Versão | Descrição | Autor |
 | ---- | :----: | --------- | :---: |
-|  20/08/2016 |  | Posicionamento | Matheus de Sousa Bernardo |
-|  20/08/2016 |  | Restrições | Álax Alves |
-|  21/08/2016 |  | Intervalos de Qualidade | Álax Alves |
-|  21/08/2016 |  | Melhoria do Posicionamento | Matheus de Sousa Bernardo |
-|  22/08/2016 |  | Melhorando todo documento | Matheus de Sousa Bernardo |
-|  23/08/2016 |  | Introdução e perfis de usuário | Lucas Martins |
-|  23/08/2016 |  | Revisões e ajustes | Álax Alves |
-|  23/08/2016 |  | Editando "Sentença de Posição do Produto" | Matheus Richard |
-|  23/08/2016 |  | Editando "Restrições" | Matheus Richard |
-|  23/08/2016 |  | Editando "Resumo dos Envolvidos" e "Resumo dos Usuários" | Matheus Richard |
-|  23/08/2016 |  | Editando "Perfis dos Envolvidos" | Matheus Richard |
-|  23/08/2016 |  | Editando "Perfis dos Usuários" e "Principais Necessidades dos Usuários ou Envolvidos" | Matheus Richard |
-|  24/08/2016 |  | Formatação de tabelas | Lucas Martins |
+|  20/08/2016 | 0.1 | Posicionamento | Matheus de Sousa Bernardo |
+|  20/08/2016 | 0.2 | Restrições | Álax Alves |
+|  21/08/2016 | 0.3 | Intervalos de Qualidade | Álax Alves |
+|  21/08/2016 | 0.4 | Melhoria do Posicionamento | Matheus de Sousa Bernardo |
+|  22/08/2016 | 0.5 | Melhorando todo documento | Matheus de Sousa Bernardo |
+|  23/08/2016 | 0.6 | Introdução e perfis de usuário | Lucas Martins |
+|  23/08/2016 | 0.7 | Revisões e ajustes | Álax Alves |
+|  23/08/2016 | 0.8 | Editando "Sentença de Posição do Produto" | Matheus Richard |
+|  23/08/2016 | 0.9 | Editando "Restrições" | Matheus Richard |
+|  23/08/2016 | 1.0 | Editando "Resumo dos Envolvidos" e "Resumo dos Usuários" | Matheus Richard |
+|  23/08/2016 | 1.1 | Editando "Perfis dos Envolvidos" | Matheus Richard |
+|  23/08/2016 | 1.2 | Editando "Perfis dos Usuários" e "Principais Necessidades dos Usuários ou Envolvidos" | Matheus Richard |
+|  24/08/2016 | 1.3 | Formatação de tabelas | Lucas Martins |
 
 
 ------------------------------------
