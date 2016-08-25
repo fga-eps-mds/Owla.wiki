@@ -10,8 +10,8 @@
 |  21/08/2016 | 0.4 | Intervalos de Qualidade | Álax Alves |
 |  21/08/2016 | 0.5 | Melhoria do Posicionamento | Matheus de Sousa Bernardo |
 |  22/08/2016 | 0.6 | Melhorando todo documento | Matheus de Sousa Bernardo |
-|  23/08/2016 | 0.7 | Editando "Introdução" e "Perfis de Usuário" | Lucas Martins |
-|  22/08/2016 | 0.8 | Melhoria da Descrição dos Envolvidos e dos Usuários | Thalisson Barreto |
+|  22/08/2016 | 0.7 | Melhoria da Descrição dos Envolvidos e dos Usuários | Thalisson Barreto |
+|  23/08/2016 | 0.8 | Editando "Introdução" e "Perfis de Usuário" | Lucas Martins |
 |  23/08/2016 | 0.9 | Revisões e ajustes | Álax Alves |
 |  23/08/2016 | 1.0 | Editando "Sentença de Posição do Produto" | Matheus Richard |
 |  23/08/2016 | 0.1 | Editando "Restrições" | Matheus Richard |
