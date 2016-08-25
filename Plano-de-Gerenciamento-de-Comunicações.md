@@ -33,7 +33,7 @@ As ferramentas a serem utilizadas para a comunicação da equipe e o acompanhame
 | _Rocket.Chat_ | Comunicação principal da equipe |
 | _Telegram_ | Comunicação mais informal da equipe, avisos rápidos |
 | _Google Drive_ | Armazenamento e construção de documentos |
-| _Google Hangouts_ | Reuniões presenciais da equipe |
+| _Google Hangouts_ | Reuniões não presenciais da equipe |
 
 ## 4. Estratégia de comunicação
 
