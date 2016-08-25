@@ -23,6 +23,7 @@
 | 23/08/2016 | 1.7 | Editando "1.4 - Visão Geral" | Matheus Joranhezon |
 |  24/08/2016 | 1.8 | Formatação de tabelas | Lucas Martins |
 |  20/08/2016 | 0.3 | Escrevendo "3 - Descrição dos Envolvidos e dos Usuários" | Thalisson Barreto |
+|  22/08/2016 | 0.6 | Melhoria da Descrição dos Envolvidos e dos Usuários | Thalisson Barreto |
 
 
 ------------------------------------
