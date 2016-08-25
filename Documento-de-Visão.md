@@ -4,7 +4,9 @@
 
 | Data | Versão | Descrição | Autor |
 | ---- | :----: | --------- | :---: |
-|  |  |  |  |
+|  20/08/2016 |  | Posicionamento | Matheus de Sousa Bernardo |
+|  21/08/2016 |  | Melhoria do Posicionamento | Matheus de Sousa Bernardo |
+|  22/08/2016 |  | Melhorando todo documento | Matheus de Sousa Bernardo |
 | 23/08/2016 |  | Introdução e perfis de usuário | Lucas Martins |
 |  |  |  |  |
 | 24/08/2016 |  | Formatação de tabelas | Lucas Martins |
