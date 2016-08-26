@@ -5,6 +5,7 @@
 | Data | Versão | Descrição | Autor |
 | ---- | :----: | --------- | :---: |
 | 26/08/2016 | 0.1 | Editando "1 - Introdução" | Matheus Joranhezon | 
+| 26/08/2016 | 0.2 | Editando "1.1 - Escopo" | Matheus Joranhezon | 
 
 ------------------------------------
 
@@ -19,9 +20,10 @@
 ------------------------------------
 
 ### 1. Introdução
-O objetivo desse documento é apresentar e detalhar a arquitetura que será utilizada na plataforma Owla. Dessa maneira, visa-se atingir um entendimento mútuo entre os desenvolvedores do projeto, de forma que seja entendida a estrutura utilizada para desenvolver o software, além das consequências que a escolha de tal arquitetura implica.
+O objetivo desse documento é apresentar e detalhar a arquitetura que será utilizada na plataforma _Owla_. Dessa maneira, visa-se atingir um entendimento mútuo entre os desenvolvedores do projeto, de forma que seja entendida a estrutura utilizada para desenvolver o software, além das consequências que a escolha de tal arquitetura implica.
 
 #### 1.1. Escopo
+Esse documento especificará a arquitetura utilizada no projeto, visando uma padronização para as decisões que serão tomadas durante o desenvolvimento da plataforma _Owla_.  Essa padronização tem como objetivo maximizar a qualidade do projeto, de maneira que os desenvolvedores tenham uma visão objetiva do que deve ser implementado na plataforma.
 
 ### 2. Representação da Arquitetura
 
