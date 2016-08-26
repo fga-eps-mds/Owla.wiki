@@ -6,7 +6,7 @@
 | ---- | :----: | --------- | :---: |
 | 26/08/2016 | 0.1 | Editando "1 - Introdução" | Matheus Joranhezon | 
 | 26/08/2016 | 0.2 | Editando "1.1 - Escopo" | Matheus Joranhezon | 
-
+| 26/08/2016 | 0.3 | Editando "1.2 - Visão Geral" | Matheus Joranhezon | 
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
