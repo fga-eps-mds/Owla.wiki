@@ -7,7 +7,8 @@
 | 26/08/2016 | 0.1 | Editando "1 - Introdução" | Matheus Joranhezon | 
 | 26/08/2016 | 0.2 | Editando "1.1 - Escopo" | Matheus Joranhezon | 
 | 26/08/2016 | 0.3 | Editando "1.2 - Visão Geral" | Matheus Joranhezon | 
-| 26/08/2016 | 0.1 | Editando "0.1 - Representação da Arquitetura| Álax Alves | 
+| 26/08/2016 | 0.4 | Editando "2 - Representação da Arquitetura" | Álax Alves |
+|26/08/2016  | 0.5 | Editando "2- Representação da Arquitetura" | Matheus de Sousa Bernardo|
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -37,6 +38,9 @@ No modelo arquitetural adotado pelo framework Rails, no caso MVC (_Model-View-Co
 2. _VIEW_: Interface para ver e modificar os dados/informações, é passiva – o que quer dizer que não processa nada;
 
 3. _CONTROLLER_: Realiza operações ou manipulações nos dados/informações interagindo com a _Model_ e interpreta os eventos realizados na _View_.
+
+![Image of MVC](http://res.cloudinary.com/dwdnsnrrp/image/upload/v1472254775/imagem_fhjgxk.png)
+
 	
 	Resumidamente, a _Model_ representará as informações ou dados abstraídos do mundo real, de modo que esta também não depende da _Controller_ ou _View_. 
 	A _View_ mostrará o dados contidos na _Model_ e pode também obter e/ou atualizar os dados da mesma e envia as ações executadas pelo usuário para a Controller. 
