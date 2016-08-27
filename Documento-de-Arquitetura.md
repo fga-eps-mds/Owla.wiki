@@ -13,6 +13,7 @@
 |27/08/2016  | 0.7 | Editando "5.1 - Visão Geral" | Matheus Joranhezon|
 |27/08/2016  | 0.8 | Editando "5.2 - Pacotes de design significativos no ponto de vista da arquitetura" | Thalisson Barreto|
 |27/08/2016  | 0.9 | Editando "5.2 - Pacotes de design significativos no ponto de vista da arquitetura" | Matheus Joranhezon|
+| 27/08/2016 | 1.0 | Editando "1.2 - Escopo" | Matheus Richard |
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -32,7 +33,7 @@ O objetivo desse documento é apresentar e detalhar a arquitetura que será util
 Este documento visa estabelecer de forma clara as especificidades sobre as decisões arquiteturais para que as consequências diminuam os riscos e que todo o time consiga evoluir e manter o software. O desenvolvedor pode ler esse documento e ter uma visão geral de como esse software está estruturado, além de uma visão dos casos de uso.
 
 #### 1.1. Escopo
-Esse documento especificará a arquitetura utilizada no projeto, visando uma padronização para as decisões que serão tomadas durante o desenvolvimento da plataforma _Owla_.  Essa padronização tem como objetivo maximizar a qualidade do projeto, de maneira que os desenvolvedores tenham uma visão objetiva do que deve ser implementado na plataforma.
+O _Owla_ é um _software_ projetado para a otimização do processo ensino-aprendizagem. Este documento especificará a arquitetura utilizada no projeto, visando uma padronização para as decisões que serão tomadas durante o desenvolvimento da plataforma, de forma a maximizar, assim, a objetividade do desenvolvimento.
 
 #### 1.2. Visão Geral
 A estrutura do documento é:
