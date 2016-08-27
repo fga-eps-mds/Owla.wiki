@@ -80,6 +80,24 @@ O diagrama de pacote do projeto é dividido da seguinte maneira:
 <p>3 – Config: O foco dessa pasta é a configuração geral das aplicações. As rotas e o banco de dados utilizado são exemplos de configurações que essa pasta definem.</p>
 <p>4 – Test : Nessa pasta estão localizados os testes que serão realizados para a validação da plataforma. Os testes estão divididos de maneira que existem validações para os três núcleos do projeto, ou seja, a MVC(Model – View – Controller).</p>
 
+#### 5.2. Pacotes de Design Significativos no Ponto de Vista da Arquitetura
+
+#### 5.2.1
+
+#### 5.2.2
+
+#### 5.2.3
+
+#### 5.2.4 Database(Banco de Dados)
+
+     Contém salvo as informações de todos os usuarios do software bem como as perguntas e respostas deles que serão utilizadas em algum momento, esse diretório não chega a ser utilizado pelo framework. O database contém as migrations, que controlam o versionamento do banco de dados atualizando as questões e  respostas, novos usuários e usuários excluidos. Durante o processo de desenvolvimento o database é muito importante pois armazena tudo que acontece na aplicação.
+
+#### 5.2.5 Test(Teste)
+
+     Contém arquivos de teste que serão usuados em todo programa para realizar testes de aplicação e de controles de aplicação como os testes no login para ter certeza de que nenhum usuário será cadastrado incorretamente, testes nas perguntas e respostas para evitar qualquer tipo de problema futuro e testes em todas as outras funcionalidades ligadas direta ou indiretamente aos usuários.  
+
+
+
 ### 6. Tamanho e Desempenho
 
 ### 7. Qualidade
