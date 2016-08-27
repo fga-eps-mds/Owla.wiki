@@ -32,7 +32,7 @@ O objetivo desse documento é apresentar e detalhar a arquitetura que será util
 #### 1.1. Finalidade
 Este documento visa estabelecer de forma clara as especificidades sobre as decisões arquiteturais para que as consequências diminuam os riscos e que todo o time consiga evoluir e manter o software. O desenvolvedor pode ler esse documento e ter uma visão geral de como esse software está estruturado, além de uma visão dos casos de uso.
 
-#### 1.1. Escopo
+#### 1.2. Escopo
 O _Owla_ é um _software_ projetado para a otimização do processo ensino-aprendizagem. Este documento especificará a arquitetura utilizada no projeto, visando uma padronização para as decisões que serão tomadas durante o desenvolvimento da plataforma, de forma a maximizar, assim, a objetividade do desenvolvimento.
 
 #### 1.2. Visão Geral
