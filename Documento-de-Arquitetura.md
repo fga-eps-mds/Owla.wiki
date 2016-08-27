@@ -35,7 +35,12 @@ Este documento visa estabelecer de forma clara as especificidades sobre as decis
 Esse documento especificará a arquitetura utilizada no projeto, visando uma padronização para as decisões que serão tomadas durante o desenvolvimento da plataforma _Owla_.  Essa padronização tem como objetivo maximizar a qualidade do projeto, de maneira que os desenvolvedores tenham uma visão objetiva do que deve ser implementado na plataforma.
 
 #### 1.2. Visão Geral
-Por meio desse documento, espera-se que a decisão de arquitetura utilizada no projeto fique clara, de maneira que todos os membros da equipe de desenvolvimento possuam uma mesma visão sobre como o projeto deverá ser implementado. Além disso, este documento visa estabelecer os possíveis atores da plataforma, assim como os casos de uso da mesma.
+A estrutura do documento é:
+* Introdução
+* Representação da Arquitetura
+* Metas e Restrições de Arquitetura
+* Visão de Casos de Uso
+* Visão Lógica
 
 ### 2. Representação da Arquitetura
 No modelo arquitetural adotado pelo framework Rails, no caso MVC (_Model-View-Controller_), existem três partes, ou camadas, que o compõem:
