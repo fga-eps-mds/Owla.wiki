@@ -62,12 +62,6 @@ No modelo arquitetural adotado pelo framework Rails, no caso MVC (_Model-View-Co
 ### 3. Metas e Restrições de Arquitetura
 
 ### 4. Visão de Casos de Uso
-O diagrama de pacote do projeto é dividido da seguinte maneira:
-
-1 – App : Nessa pasta está localizado o núcleo do projeto, englobando as pastas da Model, View e Controller.
-2 – DB: Nessa pasta estão localizados os bancos de dados, que ficam na pasta migrate. Além disso, a estruturação dos dados do banco estão nessa pasta. 
-3 – Config: O foco dessa pasta é a configuração geral das aplicações. As rotas e o banco de dados utilizado são exemplos de configurações que essa pasta definem.
-4 – Test : Nessa pasta estão localizados os testes que serão realizados para a validação da plataforma. Os testes estão divididos de maneira que existem validações para os três núcleos do projeto, ou seja, a MVC(Model – View – Controller).
 
 #### 4.1. Atores
 
@@ -76,6 +70,14 @@ O diagrama de pacote do projeto é dividido da seguinte maneira:
 #### 4.3. Especificação de Casos de Uso
 
 ### 5. Visão Lógica
+O diagrama de pacote do projeto é dividido da seguinte maneira:
+
+[[images/diagramadepacotes.jpeg]]
+
+<p>1 – App : Nessa pasta está localizado o núcleo do projeto, englobando as pastas da Model, View e Controller.</p>
+<p>2 – DB: Nessa pasta estão localizados os bancos de dados, que ficam na pasta migrate. Além disso, a estruturação dos dados do banco estão nessa pasta.</p>
+<p>3 – Config: O foco dessa pasta é a configuração geral das aplicações. As rotas e o banco de dados utilizado são exemplos de configurações que essa pasta definem.</p>
+<p>4 – Test : Nessa pasta estão localizados os testes que serão realizados para a validação da plataforma. Os testes estão divididos de maneira que existem validações para os três núcleos do projeto, ou seja, a MVC(Model – View – Controller).</p>
 
 ### 6. Tamanho e Desempenho
 
