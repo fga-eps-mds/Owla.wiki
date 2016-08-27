@@ -35,7 +35,7 @@ Este documento visa estabelecer de forma clara as especificidades sobre as decis
 #### 1.2. Escopo
 O _Owla_ é um _software_ projetado para a otimização do processo ensino-aprendizagem. Este documento especificará a arquitetura utilizada no projeto, visando uma padronização para as decisões que serão tomadas durante o desenvolvimento da plataforma, de forma a maximizar, assim, a objetividade do desenvolvimento.
 
-#### 1.2. Visão Geral
+#### 1.3. Visão Geral
 A estrutura do documento é:
 * Introdução
 * Representação da Arquitetura
