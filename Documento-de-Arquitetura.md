@@ -43,7 +43,9 @@ No modelo arquitetural adotado pelo framework Rails, no caso MVC (_Model-View-Co
 	A _View_ mostrará o dados contidos na _Model_ e pode também obter e/ou atualizar os dados da mesma e envia as ações executadas pelo usuário para a Controller. 
 	A  _Controller_ proverá os dados contidos na _Model_ para a _View_, além de interpretar as ações do usuário – como clicar em um botão, funciona como um _link_ entre o usuário e o próprio sistema em si. 
 
+
 [[images/railsmvc.png]]
+
 
 ### 3. Metas e Restrições de Arquitetura
 
