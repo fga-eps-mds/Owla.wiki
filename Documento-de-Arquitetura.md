@@ -5,10 +5,11 @@
 | Data | Versão | Descrição | Autor |
 | ---- | :----: | --------- | :---: |
 | 26/08/2016 | 0.1 | Editando "1 - Introdução" | Matheus Joranhezon | 
-| 26/08/2016 | 0.2 | Editando "1.1 - Escopo" | Matheus Joranhezon | 
-| 26/08/2016 | 0.3 | Editando "1.2 - Visão Geral" | Matheus Joranhezon | 
+| 26/08/2016 | 0.2 | Editando "1.2 - Escopo" | Matheus Joranhezon | 
+| 26/08/2016 | 0.3 | Editando "1.3 - Visão Geral" | Matheus Joranhezon | 
 | 26/08/2016 | 0.4 | Editando "2 - Representação da Arquitetura" | Álax Alves |
 |26/08/2016  | 0.5 | Editando "2- Representação da Arquitetura" | Matheus de Sousa Bernardo|
+|27/08/2016  | 0.6 | Editando "1.1 -  Finalidade" | Matheus de Sousa Bernardo|
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -23,6 +24,11 @@
 
 ### 1. Introdução
 O objetivo desse documento é apresentar e detalhar a arquitetura que será utilizada na plataforma _Owla_. Dessa maneira, visa-se atingir um entendimento mútuo entre os desenvolvedores do projeto, de forma que seja entendida a estrutura utilizada para desenvolver o software, além das consequências que a escolha de tal arquitetura implica.
+
+#### 1.1. Finalidade
+O objetivo desse documento é apresentar e detalhar a arquitetura que será utilizada na plataforma _Owla_. Dessa maneira, visa-se atingir um entendimento mútuo entre os desenvolvedores do projeto, de forma que seja entendida a estrutura utilizada para desenvolver o software, além das consequências que a escolha de tal arquitetura implica.
+
+Este documento visa estabelecer de forma clara as especificidades sobre as decisões arquiteturais para que as consequências diminuam os riscos e que todo o time consiga evoluir e manter o software. O desenvolvedor pode ler esse documento e ter uma visão geral de como esse software está estruturado, além de uma visão dos casos de uso.
 
 #### 1.1. Escopo
 Esse documento especificará a arquitetura utilizada no projeto, visando uma padronização para as decisões que serão tomadas durante o desenvolvimento da plataforma _Owla_.  Essa padronização tem como objetivo maximizar a qualidade do projeto, de maneira que os desenvolvedores tenham uma visão objetiva do que deve ser implementado na plataforma.
