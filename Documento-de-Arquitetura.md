@@ -14,6 +14,7 @@
 |27/08/2016  | 0.8 | Editando "5.2 - Pacotes de design significativos no ponto de vista da arquitetura" | Thalisson Barreto|
 |27/08/2016  | 0.9 | Editando "5.2 - Pacotes de design significativos no ponto de vista da arquitetura" | Matheus Joranhezon|
 | 27/08/2016 | 1.0 | Editando "1.2 - Escopo" | Matheus Richard |
+| 27/08/2016 | 1.0 | Editando "1.2 - Escopo" | Matheus Richard |
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -34,6 +35,8 @@ Este documento visa estabelecer de forma clara as especificidades sobre as decis
 
 #### 1.2. Escopo
 O _Owla_ é um _software_ projetado para a otimização do processo ensino-aprendizagem. Este documento especificará a arquitetura utilizada no projeto, visando uma padronização para as decisões que serão tomadas durante o desenvolvimento da plataforma, de forma a maximizar, assim, a objetividade do desenvolvimento.
+
+O documento afetará toda a construção do programa: casos de uso, diagramas de classe, casos de teste, todo o prosseguimento do projeto tomará como base as arquiteturas aqui descritas.
 
 #### 1.3. Visão Geral
 A estrutura do documento é:
