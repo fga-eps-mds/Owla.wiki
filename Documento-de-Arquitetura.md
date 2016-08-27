@@ -10,6 +10,7 @@
 | 26/08/2016 | 0.4 | Editando "2 - Representação da Arquitetura" | Álax Alves |
 |26/08/2016  | 0.5 | Editando "2- Representação da Arquitetura" | Matheus de Sousa Bernardo|
 |27/08/2016  | 0.6 | Editando "1.1 -  Finalidade" | Matheus de Sousa Bernardo|
+|27/08/2016  | 0.7 | Editando "5 - Visão Lógica" | Matheus Joranhezon|
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -56,6 +57,12 @@ No modelo arquitetural adotado pelo framework Rails, no caso MVC (_Model-View-Co
 ### 3. Metas e Restrições de Arquitetura
 
 ### 4. Visão de Casos de Uso
+O diagrama de pacote do projeto é dividido da seguinte maneira:
+
+1 – App : Nessa pasta está localizado o núcleo do projeto, englobando as pastas da Model, View e Controller.
+2 – DB: Nessa pasta estão localizados os bancos de dados, que ficam na pasta migrate. Além disso, a estruturação dos dados do banco estão nessa pasta. 
+3 – Config: O foco dessa pasta é a configuração geral das aplicações. As rotas e o banco de dados utilizado são exemplos de configurações que essa pasta definem.
+4 – Test : Nessa pasta estão localizados os testes que serão realizados para a validação da plataforma. Os testes estão divididos de maneira que existem validações para os três núcleos do projeto, ou seja, a MVC(Model – View – Controller).
 
 #### 4.1. Atores
 
