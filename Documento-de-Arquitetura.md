@@ -10,7 +10,7 @@
 | 26/08/2016 | 0.4 | Editando "2 - Representação da Arquitetura" | Álax Alves |
 |26/08/2016  | 0.5 | Editando "2- Representação da Arquitetura" | Matheus de Sousa Bernardo|
 |27/08/2016  | 0.6 | Editando "1.1 -  Finalidade" | Matheus de Sousa Bernardo|
-|27/08/2016  | 0.7 | Editando "5 - Visão Lógica" | Matheus Joranhezon|
+|27/08/2016  | 0.7 | Editando "5.1 - Visão Geral" | Matheus Joranhezon|
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -70,6 +70,9 @@ No modelo arquitetural adotado pelo framework Rails, no caso MVC (_Model-View-Co
 #### 4.3. Especificação de Casos de Uso
 
 ### 5. Visão Lógica
+
+#### 5.1 Visão Geral
+
 O diagrama de pacote do projeto é dividido da seguinte maneira:
 
 [[images/diagramadepacotes.jpeg]]
