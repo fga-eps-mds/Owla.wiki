@@ -31,11 +31,11 @@ Esse documento especificará a arquitetura utilizada no projeto, visando uma pad
 Por meio desse documento, espera-se que a decisão de arquitetura utilizada no projeto fique clara, de maneira que todos os membros da equipe de desenvolvimento possuam uma mesma visão sobre como o projeto deverá ser implementado. Além disso, este documento visa estabelecer os possíveis atores da plataforma, assim como os casos de uso da mesma.
 
 ### 2. Representação da Arquitetura
-No modelo arquitetural adotado pelo framework Rails, no caso MVC (_Model-View-Controller_), existem três partes, ou camadas, que a compõe:
+No modelo arquitetural adotado pelo framework Rails, no caso MVC (_Model-View-Controller_), existem três partes, ou camadas, que o compõem:
 
 1. _MODEL_: Contém dados ou Informações sobre a aplicação, além do estado da mesma, juntamente com as regras do negócio;
 
-2. _VIEW_: Interface para ver e modificar os dados/informações, é passiva – o que quer dizer que não processa nada;
+2. _VIEW_: Interface para ver e modificar os dados/informações. É passiva – o que quer dizer que não processa nada;
 
 3. _CONTROLLER_: Realiza operações ou manipulações nos dados/informações interagindo com a _Model_ e interpreta os eventos realizados na _View_.
 	
