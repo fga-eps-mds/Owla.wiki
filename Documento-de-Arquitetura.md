@@ -12,6 +12,7 @@
 |27/08/2016  | 0.6 | Editando "1.1 -  Finalidade" | Matheus de Sousa Bernardo|
 |27/08/2016  | 0.7 | Editando "5.1 - Visão Geral" | Matheus Joranhezon|
 |27/08/2016  | 0.8 | Editando "5.2 - Pacotes de design significativos no ponto de vista da arquitetura" | Thalisson Barreto|
+|27/08/2016  | 0.9 | Editando "5.2 - Pacotes de design significativos no ponto de vista da arquitetura" | Matheus Joranhezon|
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -83,11 +84,14 @@ O diagrama de pacote do projeto é dividido da seguinte maneira:
 
 #### 5.2. Pacotes de Design Significativos no Ponto de Vista da Arquitetura
 
-#### 5.2.1
+#### 5.2.1 View(Visão)
+A view é responsável pela interação do usuário com o sistema, ou seja, com o backend do sistema. Por exemplo, a página principal da aplicação Owla será localizada na pasta View. Por uma padronização do rails, cada view é feita de maneira equivalente à uma model, que estará localizado na pasta Model.
 
-#### 5.2.2
+#### 5.2.2 Model(Modelo)
+Essa pasta tem como objetivo a abstração das entidades do mundo real utilizadas na plataforma. Por exemplo, um usuário no Owla deverá possuir inúmeros campos obrigatórios, como  nome e idade. Dessa maneira, essa pasta é responsável por armazenar uma entidade que faz a representação desse usuário no sistema. Essa pasta também é responsável pela comunicação com o banco de dados.
 
-#### 5.2.3
+#### 5.2.3 Controller(Controladora)
+Essa pasta tem como objetivo fazer a conexão entre a view e a model, de maneira que são utilizados métodos para fazer tal interação. Por exemplo, um login é realizado na view, passando pelo método correspondente à tal ação na controller e finalmente chegando até a model, que fará a conexão com o banco de dados. Por padrão, cada controladora tem o padrão "_controller" no final do arquivo.
 
 #### 5.2.4 Database(Banco de Dados)
 
@@ -95,7 +99,7 @@ Contém salvo as informações de todos os usuarios do software bem como as perg
 
 #### 5.2.5 Test(Teste)
 
-Contém arquivos de teste que serão usuados em todo programa para realizar testes de aplicação e de controles de aplicação como os testes no login para ter certeza de que nenhum usuário será cadastrado incorretamente, testes nas perguntas e respostas para evitar qualquer tipo de problema futuro e testes em todas as outras funcionalidades ligadas direta ou indiretamente aos usuários.  
+Contém arquivos de teste que serão usados em todo programa para realizar testes de aplicação e de controles de aplicação como os testes no login para ter certeza de que nenhum usuário será cadastrado incorretamente, testes nas perguntas e respostas para evitar qualquer tipo de problema futuro e testes em todas as outras funcionalidades ligadas direta ou indiretamente aos usuários.  
 
 
 
