@@ -38,13 +38,12 @@ No modelo arquitetural adotado pelo framework Rails, no caso MVC (_Model-View-Co
 2. _VIEW_: Interface para ver e modificar os dados/informações, é passiva – o que quer dizer que não processa nada;
 
 3. _CONTROLLER_: Realiza operações ou manipulações nos dados/informações interagindo com a _Model_ e interpreta os eventos realizados na _View_.
-
-![Image of MVC](http://res.cloudinary.com/dwdnsnrrp/image/upload/v1472254775/imagem_fhjgxk.png)
-
 	
 	Resumidamente, a _Model_ representará as informações ou dados abstraídos do mundo real, de modo que esta também não depende da _Controller_ ou _View_. 
 	A _View_ mostrará o dados contidos na _Model_ e pode também obter e/ou atualizar os dados da mesma e envia as ações executadas pelo usuário para a Controller. 
 	A  _Controller_ proverá os dados contidos na _Model_ para a _View_, além de interpretar as ações do usuário – como clicar em um botão, funciona como um _link_ entre o usuário e o próprio sistema em si. 
+
+[[images/railsmvc.png]]
 
 ### 3. Metas e Restrições de Arquitetura
 
