@@ -90,11 +90,11 @@ O diagrama de pacote do projeto é dividido da seguinte maneira:
 
 #### 5.2.4 Database(Banco de Dados)
 
-     Contém salvo as informações de todos os usuarios do software bem como as perguntas e respostas deles que serão utilizadas em algum momento, esse diretório não chega a ser utilizado pelo framework. O database contém as migrations, que controlam o versionamento do banco de dados atualizando as questões e  respostas, novos usuários e usuários excluidos. Durante o processo de desenvolvimento o database é muito importante pois armazena tudo que acontece na aplicação.
+Contém salvo as informações de todos os usuarios do software bem como as perguntas e respostas deles que serão utilizadas em algum momento, esse diretório não chega a ser utilizado pelo framework. O database contém as migrations, que controlam o versionamento do banco de dados atualizando as questões e  respostas, novos usuários e usuários excluidos. Durante o processo de desenvolvimento o database é muito importante pois armazena tudo que acontece na aplicação.
 
 #### 5.2.5 Test(Teste)
 
-     Contém arquivos de teste que serão usuados em todo programa para realizar testes de aplicação e de controles de aplicação como os testes no login para ter certeza de que nenhum usuário será cadastrado incorretamente, testes nas perguntas e respostas para evitar qualquer tipo de problema futuro e testes em todas as outras funcionalidades ligadas direta ou indiretamente aos usuários.  
+Contém arquivos de teste que serão usuados em todo programa para realizar testes de aplicação e de controles de aplicação como os testes no login para ter certeza de que nenhum usuário será cadastrado incorretamente, testes nas perguntas e respostas para evitar qualquer tipo de problema futuro e testes em todas as outras funcionalidades ligadas direta ou indiretamente aos usuários.  
 
 
 
