@@ -15,6 +15,8 @@
 |27/08/2016  | 0.9 | Editando "5.2 - Pacotes de design significativos no ponto de vista da arquitetura" | Matheus Joranhezon|
 | 27/08/2016 | 1.0 | Editando "1.2 - Escopo" | Matheus Richard |
 | 27/08/2016 | 1.1 | Editando "1.2 - Escopo" | Matheus Richard |
+| 27/08/2016 | 0.1 | Editando "3 - Metas e Restrições da Arquitetura" | Álax Alves |
+| 28/08/2016 | 0.2 | Editando "3 - Metas e Restrições da Arquitetura" | Álax Alves |
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -64,6 +66,25 @@ No modelo arquitetural adotado pelo framework Rails, no caso MVC (_Model-View-Co
 
 
 ### 3. Metas e Restrições de Arquitetura
+Ao se usar a filosofia do Rails, temos diversos “princípios” que se aplicam ao sistema:
+
+- _DRY_ (Don't Repeat Yourself”):  A expressão sugere que escrever o mesmo código diversas vezes é algo ruim. Esse conceito é o que está por trás da técnica de desenvolvimento de escrever uma porção de código apenas uma vez e se necessário reaproveitar essa porção. De modo que possibilita uma economia de esforço e também de tempo além de facilitar a manutenção do código e evitar que exista o problema de lógica duplicada.
+
+- _REST_(“Representational State Transfer”): De maneira geral, é o estilo natural quando se fala em arquitetura de aplicações web, sendo que o Rails torna essa prática ainda mais natural. Resumidamente, _REST_ é um apanhado de princípios que definem como os padrões da Web devem ser usados, tais como atribuir uma identidade (_ID_) a tudo, usar métodos padronizados, representação múltipla de recursos, etc.
+
+- “Convention Over Configuration”:  Em suma, esse princípio rege que existem convenções pré-estabelecidas que são facilitadores ao se trabalhar em uma aplicação. De maneira que essas convenções se propõem a otimizar o tempo de desenvolvimento, manter a legibilidade de código entre outros, assim fazendo com que o desenvolvedor se atente ao que realmente importa.
+
+Quanto as metas, pode-se dizer:
+
+No que se refere a usabilidade, a proposta é que a aplicação seja intuitiva, de maneira que o usuário tenha facilidade ao usar o sistema. 
+
+Dentro de Segurança, objetiva-se que aplicação deva oferecer certa segurança ao usuário quanto aos seus dados pessoais. Também é necessário que seja ofertado a persistência dos dados armazenados, bem como manter a integridade dos mesmos.
+
+A aplicação se propõe a ficar disponível 7 dias da semana, 24 horas por dia, sendo possível acessar  suas funcionalidades a qualquer momento que o for solicitado. Respeitando certo tempo limite para a execução de suas requisições.
+
+A arquitetura MVC facilita a manutenibilidade de código, estabelecendo padrões, que possibilita a possível inclusão de novas funcionalidades e correções.
+
+Objetiva-se também que a aplicação deva ser capaz de rodar em diversas plataformas.
 
 ### 4. Visão de Casos de Uso
 
