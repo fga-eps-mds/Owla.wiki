@@ -17,6 +17,7 @@
 | 27/08/2016 | 1.1 | Editando "1.2 - Escopo" | Matheus Richard |
 | 27/08/2016 | 0.1 | Editando "3 - Metas e Restrições da Arquitetura" | Álax Alves |
 | 28/08/2016 | 0.2 | Editando "3 - Metas e Restrições da Arquitetura" | Álax Alves |
+| 28/08/2016 | 0.1 | Editando "4 - Atores" | Álax Alves |
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -89,6 +90,12 @@ Objetiva-se também que a aplicação deva ser capaz de rodar em diversas plataf
 ### 4. Visão de Casos de Uso
 
 #### 4.1. Atores
+
+####4.1.1 Usuário
+Esse ator representa o usuário padrão que irá acessar o sistema, tendo algumas restrições de permissão.
+
+####4.1.2 Administrador
+Esse ator representa o usuário que possui as permissões que o usuário padrão não tem, não tendo nenhuma restrição de dados.
 
 #### 4.2. Casos de Uso
 
