@@ -20,6 +20,7 @@
 | 28/08/2016 | 1.4 | Editando "4 - Atores" | Álax Alves |
 | 29/08/2016 | 1.5 | Editando "4.3 - Especificação dos Casos de Uso(Cadastro e Login" | Matheus Joranhezon |
 | 29/08/2016 | 1.6 | Editando "4.3 - Especificação dos Casos de Uso(Manter Sala e Manter Pergunta)" | Matheus Joranhezon |
+| 29/08/2016 | 1.7 | Editando "4.3 - Especificação dos Casos de Uso(Manter Arquivo e Buscar)" | Matheus Joranhezon |
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -114,6 +115,12 @@ Essa funcionalidade permite que o usuário crie uma sala relacionada à um tópi
 
 ####4.3.3 Manter Pergunta
 Essa funcionalidade tem como objetivo a criação, edição e exclusão de uma pergunta. A pergunta pode ser feita por qualquer usuário cadastrado em qualquer sala que ele faça parte. Pode ser utilizada por usuários e administradores.
+
+####4.3.4 Manter Arquivo
+Utilizada por usuários e administradores, essa funcionalidade tem como objetivo a criação, edição e exclusão de um arquivo. Dessa maneira, os usuários são capazes de compartilhar arquivos que sejam relevantes para o tópico sendo discutido no chat.
+
+####4.3.4 Buscar
+Essa funcionalidade é destinada para usuários e administradores, que poderão utiliza-la para procurar por salas de tópicos que sejam de seu interesse por meio do uso de palavras chaves.
 
 ### 5. Visão Lógica
 
