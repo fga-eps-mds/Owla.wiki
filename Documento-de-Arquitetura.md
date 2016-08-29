@@ -18,7 +18,8 @@
 | 27/08/2016 | 1.2 | Editando "3 - Metas e Restrições da Arquitetura" | Álax Alves |
 | 28/08/2016 | 1.3 | Editando "3 - Metas e Restrições da Arquitetura" | Álax Alves |
 | 28/08/2016 | 1.4 | Editando "4 - Atores" | Álax Alves |
-| 28/08/2016 | 1.5 | Editando "4.3 - Especificação dos Casos de Uso" | Matheus Joranhezon |
+| 29/08/2016 | 1.5 | Editando "4.3 - Especificação dos Casos de Uso(Cadastro e Login" | Matheus Joranhezon |
+| 29/08/2016 | 1.6 | Editando "4.3 - Especificação dos Casos de Uso(Manter Sala e Manter Pergunta)" | Matheus Joranhezon |
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -107,6 +108,12 @@ Essa função permite que um usuário afilie-se à plataforma, de maneira que se
 
 ####4.3.2 Realizar Login 
 Tem como objetivo permitir que o usuário cadastrado tenha acesso às informações que estão armazenadas à conta dele, como as perguntas que ele fez e os chats que ele está vinculado.
+
+####4.3.2 Manter Sala
+Essa funcionalidade permite que o usuário crie uma sala relacionada à um tópico do qual ele gostaria de discutir. Além disso, esse usuário tem o poder de editar as especificações da sala, como seu nome. O usuário que criou a sala, assim como o admnistrador geral, possuem o poder de excluir tal sala.
+
+####4.3.3 Manter Pergunta
+Essa funcionalidade tem como objetivo a criação, edição e exclusão de uma pergunta. A pergunta pode ser feita por qualquer usuário cadastrado em qualquer sala que ele faça parte.
 
 ### 5. Visão Lógica
 
