@@ -101,6 +101,12 @@ Esse ator representa o usuário que possui as permissões que o usuário padrão
 
 #### 4.3. Especificação de Casos de Uso
 
+####4.3.1 Realizar Cadastro
+Essa função permite que um usuário afilie-se à plataforma, de maneira que seus dados serão guardados no banco de dados no sistema. Isso permite que o usuário salve suas informações relevantes, como os chats de matérias que ele está participando.
+
+####4.3.2 Realizar Login 
+Tem como objetivo permitir que o usuário cadastrado tenha acesso às informações que estão armazenadas à conta dele, como as perguntas que ele fez e os chats que ele está vinculado.
+
 ### 5. Visão Lógica
 
 #### 5.1 Visão Geral
