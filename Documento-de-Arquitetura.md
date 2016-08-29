@@ -107,13 +107,13 @@ Esse ator representa o usuário que possui as permissões que o usuário padrão
 Essa função permite que um usuário afilie-se à plataforma, de maneira que seus dados serão guardados no banco de dados no sistema. Isso permite que o usuário salve suas informações relevantes, como os chats de matérias que ele está participando.
 
 ####4.3.2 Realizar Login 
-Tem como objetivo permitir que o usuário cadastrado tenha acesso às informações que estão armazenadas à conta dele, como as perguntas que ele fez e os chats que ele está vinculado.
+Tem como objetivo permitir que o usuário cadastrado tenha acesso às informações que estão armazenadas à conta dele, como as perguntas que ele fez e os chats que ele está vinculado. Essa funcionalidade é utilizada por usuários e admnistradores.
 
 ####4.3.2 Manter Sala
-Essa funcionalidade permite que o usuário crie uma sala relacionada à um tópico do qual ele gostaria de discutir. Além disso, esse usuário tem o poder de editar as especificações da sala, como seu nome. O usuário que criou a sala, assim como o admnistrador geral, possuem o poder de excluir tal sala.
+Essa funcionalidade permite que o usuário crie uma sala relacionada à um tópico do qual ele gostaria de discutir. Além disso, esse usuário tem o poder de editar as especificações da sala, como seu nome. O usuário que criou a sala, assim como o admnistrador geral, possuem o poder de excluir tal sala. Essa funcionalidade é utilizada por usuários e administradores.
 
 ####4.3.3 Manter Pergunta
-Essa funcionalidade tem como objetivo a criação, edição e exclusão de uma pergunta. A pergunta pode ser feita por qualquer usuário cadastrado em qualquer sala que ele faça parte.
+Essa funcionalidade tem como objetivo a criação, edição e exclusão de uma pergunta. A pergunta pode ser feita por qualquer usuário cadastrado em qualquer sala que ele faça parte. Pode ser utilizada por usuários e administradores.
 
 ### 5. Visão Lógica
 
