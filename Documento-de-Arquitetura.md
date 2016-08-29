@@ -15,9 +15,9 @@
 |27/08/2016  | 0.9 | Editando "5.2 - Pacotes de design significativos no ponto de vista da arquitetura" | Matheus Joranhezon|
 | 27/08/2016 | 1.0 | Editando "1.2 - Escopo" | Matheus Richard |
 | 27/08/2016 | 1.1 | Editando "1.2 - Escopo" | Matheus Richard |
-| 27/08/2016 | 0.1 | Editando "3 - Metas e Restrições da Arquitetura" | Álax Alves |
-| 28/08/2016 | 0.2 | Editando "3 - Metas e Restrições da Arquitetura" | Álax Alves |
-| 28/08/2016 | 0.1 | Editando "4 - Atores" | Álax Alves |
+| 27/08/2016 | 1.2 | Editando "3 - Metas e Restrições da Arquitetura" | Álax Alves |
+| 28/08/2016 | 1.3 | Editando "3 - Metas e Restrições da Arquitetura" | Álax Alves |
+| 28/08/2016 | 1.4 | Editando "4 - Atores" | Álax Alves |
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
