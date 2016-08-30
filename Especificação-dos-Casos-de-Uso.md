@@ -5,16 +5,46 @@
 | Data | Versão | Descrição | Autor |
 | ---- | :----: | --------- | :---: |
 | 30/08/2016 | 0.1 | Adicionando Caso de Uso 01 - Realizar Login| Matheus Joranhezon | 
-| 30/08/2016 | 0.2 | Adicionando Caso de Uso 02 - Manter Sala| Matheus Joranhezon | 
+| 30/08/2016 | 0.2 | Adicionando Caso de Uso 03 - Manter Sala| Matheus Joranhezon |
+| 30/08/2016 | 0.2 | Adicionando Caso de Uso 04 - Cadastrar em Sala| Matheus Joranhezon |
 
 ###Caso de Uso 01 - Realizar Login
+####TC01 - Usuário Válido
 - Descrição: Permite que um usuário previamente cadastrado acesse suas informações, assim como a capacidade de criar perguntas, salas e realizar o upload de arquivo.
 - Pré-condições: O usuário deve estar cadastrado previamente. Além disso, as informações fornecidas pelo usuário devem ser válidas.
 - Pós-Condições: O usuário terá acesso às funcionalidades da plataforma, como por exemplo a possibilidade de criar uma sala, fazer uma pergunta, etc.
 - Dados Necessários: Nome, E-mail, Senha.
 
-###Caso de Uso 02 - Manter Sala
+####TC02 - Usuário Inválido
+- Descrição: O sistema checa no banco de dados se o usuário está cadastrado ou se ele tem alguma informação inválida.
+- Pré-condições: O usuário não está cadastrado no sistema, ou preencheu incorretamente os campos de login.
+- Pós-condições: O usuário receberá um aviso de que não está cadastrado no sistema, ou que preencheu os campos de forma incorreta.
+- Dados Necessários: Nome, E-mail, Senha.
+
+###Caso de Uso 03 - Manter Sala
+
+####TC03 - Sala Válida
 - Descrição: O usuário possui a possibilidade de criar uma sala para um tópico ou matéria específica. Além disso, o usuário tem ainda a possibilidade de editar ou excluir a página que ele criou.
 - Pré-condições: O usuário deve estar logado em sua conta previamente.
 - Pós-condições: O usuário poderá fazer perguntas, upar arquivos, curtir perguntas, etc. Além disso, é possível que outros usuários se cadastrem na sala criada.
 - Dados Necessários: Matéria, Tópico.
+
+####TC03 - Sala Inválida
+- Descrição: O usuário preencheu as informações da sala de maneira incorreta, ou o usuário não está logado.
+- Pré-condições: O usuário não está logado no sistema ou as informações da sala estão equivocadas.
+- Pos-condições: O sistema informará ao usuário que as informações preenchidas estão inválidas, ou que o usuário não está logado.
+- Dados Necessários: Matéria, Tópico.
+
+###Caso de Uso 04 - Cadastrar em Sala
+
+####TC04 - Cadastrado com sucesso
+- Descrição: O usuário pode se cadastrar em quaisquer salas criadas na plataforma, independente se o assunto se relaciona com a área que ele estuda.
+- Pré-condições: O usuário deve estar logado em sua conta previamente. A sala deve ter sido criada antecipadamente por outro usuário.
+- Pós-condições: O usuário poderá fazer perguntas, upar arquivos, curtir perguntas, etc.
+- Dados Necessários: N/A.
+
+####TC05 - Falha no Cadastro
+- Descrição: O usuário não conseguiu se cadastrar em uma sala. Isso acontece quando o usuário não está logado em sua conta.
+- Pré-condição: O usuário não está logado em sua conta.
+- Pós-condição: O usuário receberá uma mensagem de erro, informando-o que ele não está logado.
+- Dados Necessários: N/A.
