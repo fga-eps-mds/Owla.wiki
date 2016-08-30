@@ -23,6 +23,7 @@
 | 29/08/2016 | 1.7 | Editando "4.3 - Especificação dos Casos de Uso(Manter Arquivo e Buscar)" | Matheus Joranhezon |
 | 29/08/2016 | 1.8 | Editando "6 - Tamanho e Desempenho" | Álax Alves |
 | 29/08/2016 | 1.9 | Editando "7 - Qualidade" | Álax Alves |
+| 30/08/2016 | 2.0 | Editando "4 - Especificação de Casos de Uso" | Thalisson Barreto |
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -123,6 +124,18 @@ Utilizada por usuários e administradores, essa funcionalidade tem como objetivo
 
 ####4.3.4 Buscar
 Essa funcionalidade é destinada para usuários e administradores, que poderão utiliza-la para procurar por salas de tópicos que sejam de seu interesse por meio do uso de palavras chaves.
+
+###4.3.4 Pergunta Anônima
+Usada somente por usuários essa funcionalidade permite que os alunos façam suas perguntas de forma a manter o anonimato, este modo é uma escolha de quem quiser perguntar e apesar de ser anonimo para todos os outros usuários, o administrador pode ver quem fez a pergunta.
+
+###4.3.5 Banimento de Usuários
+Usado somente por administradores, essa ferramente permite que o administrador da sala retire qualquer usuário da sala diretamente
+
+###4.3.4 Denunciar Pergunta
+Usada exclusivamente por usuários, essa funcionalidade permite que seja adicionado a pergunta um sinal indicando que a pergunta está fora do contexto atual da disciplina, sendo que muitos desses sinais podem indicar ao usuário perguntas fora de contexto. 
+
+###4.3.4 Favoritar Pergunta
+Usada exclusivamente por usuários, essa funcionalidade permite que o usuário que desejar  adicione um sinal positivo a uma pergunta, quanto mais a pergunta for favoritada, mais ela sobre na lista de perguntas de um determinado tópico de aula.
 
 ### 5. Visão Lógica
 
