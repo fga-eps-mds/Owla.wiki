@@ -137,6 +137,9 @@ Usada exclusivamente por usuários, essa funcionalidade permite que seja adicion
 ###4.3.4 Favoritar Pergunta
 Usada exclusivamente por usuários, essa funcionalidade permite que o usuário que desejar  adicione um sinal positivo a uma pergunta, quanto mais a pergunta for favoritada, mais ela sobre na lista de perguntas de um determinado tópico de aula.
 
+###4.3.4 Tags
+Usada  por usuários e administradores, as tags ajudam a definir o tema da pergunta podendo posteriormente tanto os usuários como os administradores pesquisarem perguntas feitas pelas tags adicionadas nas mesmas.
+
 ### 5. Visão Lógica
 
 #### 5.1 Visão Geral
