@@ -21,6 +21,8 @@
 | 29/08/2016 | 1.5 | Editando "4.3 - Especificação dos Casos de Uso(Cadastro e Login" | Matheus Joranhezon |
 | 29/08/2016 | 1.6 | Editando "4.3 - Especificação dos Casos de Uso(Manter Sala e Manter Pergunta)" | Matheus Joranhezon |
 | 29/08/2016 | 1.7 | Editando "4.3 - Especificação dos Casos de Uso(Manter Arquivo e Buscar)" | Matheus Joranhezon |
+| 29/08/2016 | 1.8 | Editando "6 - Tamanho e Desempenho" | Álax Alves |
+| 29/08/2016 | 1.9 | Editando "7 - Qualidade" | Álax Alves |
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -154,8 +156,10 @@ Contém salvo as informações de todos os usuarios do software bem como as perg
 
 Contém arquivos de teste que serão usados em todo programa para realizar testes de aplicação e de controles de aplicação como os testes no login para ter certeza de que nenhum usuário será cadastrado incorretamente, testes nas perguntas e respostas para evitar qualquer tipo de problema futuro e testes em todas as outras funcionalidades ligadas direta ou indiretamente aos usuários.  
 
-
-
 ### 6. Tamanho e Desempenho
 
+A aplicação Owla objetiva atingir positivamente o maior número possível de usuários. De maneira que isso envolve diversos fatores como bom desempenho e rapidez no sistema, assim a construção do _software_ visa ser otimimzada para atender tais expectativas.
+
 ### 7. Qualidade
+
+Como visto, a arquitetura escolhida foi a MVC, de maneira que esta contribui bastante na qualidade esperada da aplicação final. Tal arquitetura facilita no rastreamento de possíveis erros, facilita a manutenibilidade, bem como na adição de novas funcionalidades à aplicação. Como é dividida em camadas "independentes", a arquitetura permite que o desenvolvedor altere uma ou mais camadas, sendo que as demais camadas não serão interferidas. Portanto, por esses e mais motivos não citados, conclui-se que a arquitetura MVC é a mais adequada para o projeto.
