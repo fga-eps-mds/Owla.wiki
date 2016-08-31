@@ -14,6 +14,7 @@
 | 31/08/2016 | 0.8 | Adicionando Caso de Uso 06 - Manter Arquivo| Matheus Joranhezon |
 | 31/08/2016 | 0.9 | Adicionando Caso de Uso 07 - Buscar| Matheus Joranhezon |
 | 31/08/2016 | 1.0 | Adicionando Caso de Uso 08 - Pergunta em anônimo| Matheus Joranhezon |
+| 31/08/2016 | 1.1 | Adicionando Caso de Uso 10 - Denunciar Pergunta| Matheus Joranhezon |
 
 ###Caso de Uso 01 - Realizar _Login_
 ####TC01 - Usuário Válido
@@ -173,3 +174,17 @@
 - Pré condição: O usuário não está logado, não preencheu os campos obrigatórios de maneira satisfatória ou não está cadastrado na sala.
 - Pós-condição: O usuário receberá uma mensagem de erro informando-o sobre o problema.
 - Dados Necessários:  Conteúdo da pergunta, _Tag_(s).
+
+###Caso de Uso 10 - Denunciar Pergunta
+
+####TC25 - Denuncia feita com sucesso
+- Descrição: A denuncia da pergunta foi feita com sucesso.
+- Pré-condição: O usuário deve estar logado, além de participar da sala cuja pergunta foi feita.
+- Pós-condição: O usuário será redirecionado ao feed, além de receber uma mensagem informando-o de que a denuncia foi feita com sucesso.
+- Dados Necessários: Conteúdo da denuncia.
+
+####TC26 - Falha na denuncia
+- Descrição: Houve um erro ao se fazer a denuncia da pergunta, isso pode ser ocasionado por três motivos, sendo eles: o usuário não estava logado, o usuário não preencheu corretamente os campos obrigatórios, ou o usuário não faz parte da sala em que a pergunta está inserida.
+- Pré-condição: O usuário não estava logado, o usuário não preencheu corretamente os campos obrigatórios, ou o usuário não faz parte da sala em que a pergunta está inserida.
+- Pós-condição: O usuário receberá uma mensagem informando-o do erro ocorrido ao se processar a denuncia.
+- Dados Necessários: Conteúdo da pergunta.
