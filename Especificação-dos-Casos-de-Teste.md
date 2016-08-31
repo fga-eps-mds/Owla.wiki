@@ -12,6 +12,7 @@
 | 30/08/2016 | 0.6 | Editando Caso de Uso 05 - Manter Pergunta| Matheus Richard |
 | 31/08/2016 | 0.7 | Edições Gerais em Todo o Documento| Matheus Richard |
 | 31/08/2016 | 0.8 | Adicionando Caso de Uso 06 - Manter Arquivo| Matheus Joranhezon |
+| 31/08/2016 | 0.9 | Adicionando Caso de Uso 07 - Buscar| Matheus Joranhezon |
 
 
 ###Caso de Uso 01 - Realizar _Login_
@@ -144,3 +145,17 @@
 - Pré-condição: O usuário deve estar logado e cadastrado em uma sala.
 - Pós-condição: Uma mensagem de erro é demonstrada para o usuário, de maneira à informa-lo sobre o erro.
 - Dados Necessários: N/A
+
+###Caso de Uso 07 - Buscar
+
+####TC21 - Busca realizada com sucesso
+- Descrição: O sistema foi capaz de encontrar salas relacionadas ao assunto que o usuário procurou.
+- Pré-condição: O usuário deve estar logado. Além disso, uma sala relacionada ao tópico pesquisado deve ter sido criada previamente.
+- Pós-condição: O usuário é redirecionado até uma página com as salas relacionadas ao tópico.
+- Dados Necessários: PalavraChave.
+
+####TC22 - Falha na busca
+- Descrição: Não foi possível encontrar páginas relacionadas à palavra chave que o usuário forneceu.
+- Pré-condição: O usuário deve estar logado. Além disso, não devem existir salas relacionadas ao tópico pesquisado.
+- Pós-condição: O usuário é redirecionado até uma página que o informa da falta de salas sobre o assunto pesquisado.
+- Dados Necessários: PalavraChave.
