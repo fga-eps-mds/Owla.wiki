@@ -6,10 +6,15 @@
 | ---- | :----: | --------- | :---: |
 |  30/08/2016 | 0.1 | Casos de Uso: Login | Thalissson Melo |
 |  30/08/2016 | 0.2 | Casos de Uso: Banimento de Usuários | Álax Alves |
-|  30/08/2016 | 0.2 | Casos de Uso: Perguntar em Anônimo | Álax Alves |
-|  30/08/2016 | 0.2 | Casos de Uso: Denunciar Pergunta | Álax Alves |
-|  30/08/2016 | 0.2 | Casos de Uso: Favoritar Pergunta | Álax Alves |
-|  30/08/2016 | 0.2 | Casos de Uso: Tags | Álax Alves |
+|  30/08/2016 | 0.3 | Casos de Uso: Perguntar em Anônimo | Álax Alves |
+|  30/08/2016 | 0.4 | Casos de Uso: Denunciar Pergunta | Álax Alves |
+|  30/08/2016 | 0.5 | Casos de Uso: Favoritar Pergunta | Álax Alves |
+|  30/08/2016 | 0.6 | Casos de Uso: Tags | Álax Alves |
+|  30/08/2016 | 0.7 | Casos de Uso: Manter Pergunta | Lucas Martins |
+|  31/08/2016 | 0.8 | Casos de Uso: Manter Arquivo | Lucas Martins |
+|  31/08/2016 | 0.9 | Casos de Uso: Buscar | Lucas Martins |
+|  31/08/2016 | 1.0 | Formatação do Documento | Lucas Martins |
+
 
 ###UC - 01
 ####1 - Fazer Login
