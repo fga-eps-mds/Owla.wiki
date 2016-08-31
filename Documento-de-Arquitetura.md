@@ -103,7 +103,7 @@ Esse ator representa o usuário padrão que irá acessar o sistema, tendo alguma
 ####4.1.2 Administrador
 Esse ator representa o usuário que possui as permissões que o usuário padrão não tem, não tendo nenhuma restrição de dados.
 
-#### 4.2. Especificação de Casos de Uso
+#### 4.2 Especificação de Casos de Uso
 
 ####4.2.1 Realizar Cadastro
 Essa função permite que um usuário afilie-se à plataforma, de maneira que seus dados serão guardados no banco de dados no sistema. Isso permite que o usuário salve suas informações relevantes, como os chats de matérias que ele está participando.
