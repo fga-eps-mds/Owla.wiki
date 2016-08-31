@@ -103,41 +103,39 @@ Esse ator representa o usuário padrão que irá acessar o sistema, tendo alguma
 ####4.1.2 Administrador
 Esse ator representa o usuário que possui as permissões que o usuário padrão não tem, não tendo nenhuma restrição de dados.
 
-#### 4.2. Casos de Uso
+#### 4.2. Especificação de Casos de Uso
 
-#### 4.3. Especificação de Casos de Uso
-
-####4.3.1 Realizar Cadastro
+####4.2.1 Realizar Cadastro
 Essa função permite que um usuário afilie-se à plataforma, de maneira que seus dados serão guardados no banco de dados no sistema. Isso permite que o usuário salve suas informações relevantes, como os chats de matérias que ele está participando.
 
-####4.3.2 Realizar Login 
+####4.2.2 Realizar Login 
 Tem como objetivo permitir que o usuário cadastrado tenha acesso às informações que estão armazenadas à conta dele, como as perguntas que ele fez e os chats que ele está vinculado. Essa funcionalidade é utilizada por usuários e admnistradores.
 
-####4.3.2 Manter Sala
+####4.2.3 Manter Sala
 Essa funcionalidade permite que o usuário crie uma sala relacionada à um tópico do qual ele gostaria de discutir. Além disso, esse usuário tem o poder de editar as especificações da sala, como seu nome. O usuário que criou a sala, assim como o admnistrador geral, possuem o poder de excluir tal sala. Essa funcionalidade é utilizada por usuários e administradores.
 
-####4.3.3 Manter Pergunta
+####4.2.4 Manter Pergunta
 Essa funcionalidade tem como objetivo a criação, edição e exclusão de uma pergunta. A pergunta pode ser feita por qualquer usuário cadastrado em qualquer sala que ele faça parte. Pode ser utilizada por usuários e administradores.
 
-####4.3.4 Manter Arquivo
+####4.2.5 Manter Arquivo
 Utilizada por usuários e administradores, essa funcionalidade tem como objetivo a criação, edição e exclusão de um arquivo. Dessa maneira, os usuários são capazes de compartilhar arquivos que sejam relevantes para o tópico sendo discutido no chat.
 
-####4.3.4 Buscar
+####4.2.6 Buscar
 Essa funcionalidade é destinada para usuários e administradores, que poderão utiliza-la para procurar por salas de tópicos que sejam de seu interesse por meio do uso de palavras chaves.
 
-###4.3.4 Pergunta Anônima
+####4.2.7 Pergunta Anônima
 Usada somente por usuários essa funcionalidade permite que os alunos façam suas perguntas de forma a manter o anonimato, este modo é uma escolha de quem quiser perguntar e apesar de ser anonimo para todos os outros usuários, o administrador pode ver quem fez a pergunta.
 
-###4.3.5 Banimento de Usuários
+####4.2.8 Banimento de Usuários
 Usado somente por administradores, essa ferramente permite que o administrador da sala retire qualquer usuário da sala diretamente
 
-###4.3.4 Denunciar Pergunta
+####4.2.9 Denunciar Pergunta
 Usada exclusivamente por usuários, essa funcionalidade permite que seja adicionado a pergunta um sinal indicando que a pergunta está fora do contexto atual da disciplina, sendo que muitos desses sinais podem indicar ao usuário perguntas fora de contexto. 
 
-###4.3.4 Favoritar Pergunta
+####4.2.10 Favoritar Pergunta
 Usada exclusivamente por usuários, essa funcionalidade permite que o usuário que desejar  adicione um sinal positivo a uma pergunta, quanto mais a pergunta for favoritada, mais ela sobre na lista de perguntas de um determinado tópico de aula.
 
-###4.3.4 Tags
+####4.2.11 Tags
 Usada  por usuários e administradores, as tags ajudam a definir o tema da pergunta podendo posteriormente tanto os usuários como os administradores pesquisarem perguntas feitas pelas tags adicionadas nas mesmas.
 
 ### 5. Visão Lógica
