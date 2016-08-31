@@ -5,6 +5,7 @@
 * [Diagrama de Casos de Uso](https://github.com/fga-gpp-mds/2016.2-Time03-Owla/wiki/Diagrama-de-Casos-de-Uso)
 * [Diagrama de Classes](https://github.com/fga-gpp-mds/2016.2-Time03-Owla/wiki/Diagrama-de-Classes)
 * [Especificação dos Casos de Uso](https://github.com/fga-gpp-mds/2016.2-Time03-Owla/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso)
+>[Especificação dos Casos de Uso 1](https://github.com/fga-gpp-mds/2016.2-Time03-Owla/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso)
 * [Especificação dos Casos de Teste](https://github.com/fga-gpp-mds/2016.2-Time03-Owla/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste)
 * [Relatório de Casos de Teste](https://github.com/fga-gpp-mds/2016.2-Time03-Owla/wiki/Relat%C3%B3rio-de-Casos-de-Teste)
 
