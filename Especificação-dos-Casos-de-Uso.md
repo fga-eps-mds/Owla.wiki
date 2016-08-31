@@ -132,17 +132,20 @@ Para perguntar em anônimo o usuário deve estar cadastrado em uma sala.
 
 ####4.1. Redirecionar a pergunta feita
 Encerrado o caso de uso “Perguntar em anônimo”, a aplicação irá redirecionar o usuário para a pergunta que ele fez.
-###8 Banir Usuários
 
-####8.1.1 Descrição: 
+###UC 08 - Banir Usuários
+
+####1. BANIR USUÁRIOS
+
+####1.1 Descrição:
 Esse caso de uso só poderá ser realizado por um administrador, de maneira que o administrador poderá remover qualquer usuário da sala criada.
 
-####8.1.2 Atores:
+####1.2 Atores:
 - Administrador
 
-####8.2 FLUXO DE EVENTOS
+####2 FLUXO DE EVENTOS
 
-####8.2.1 Fluxo Principal: 
+####2.1 Fluxo Principal: 
 Esse caso de uso é opcional, sendo é iniciado após o administrador selecionar a opção de banir usuário da sala.
 
 1. No _feed_ de perguntas da sala, o administrador visualiza o usuário que deseja banir.
@@ -153,19 +156,19 @@ Esse caso de uso é opcional, sendo é iniciado após o administrador selecionar
 
 4. Encerra-se o caso de uso.
 
-####8.3 CONDIÇÕES PRÉVIAS
+####3 CONDIÇÕES PRÉVIAS
 
-####8.3.1. Realizar _Login_: 
-Para poder banir algum usuário, o administrador deverá estar previamente cadastrado e logado no sistema da aplicação.
+####3.1. Realizar _Login_:
+Para poder banir um usuário, o administrador deverá estar previamente cadastrado e logado no sistema.
 
-####8.3.2. Manter Sala: 
+####3.2. Manter Sala: 
 Para banir algum usuário da sala, o administrador deverá ter criado a sala em questão.
 
-####8.4 CONDIÇÕES POSTERIORES
+####4 CONDIÇÕES POSTERIORES
 
-####8.4.1. Redirecionar ao _feed_ de perguntas
+####4.1. Redirecionar ao _feed_ de perguntas
 Ao final do caso de uso, o administrador será redirecionado para o _feed_ de perguntas da sua sala.
-	
+
 ###9 Denunciar Pergunta
 
 ####9.1.1 Descrição: 
