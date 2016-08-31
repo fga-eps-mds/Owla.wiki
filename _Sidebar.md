@@ -12,6 +12,7 @@
 * [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2016.2-Time03-Owla/wiki/Termo-de-abertura-do-Projeto)
 * [Cronograma](https://github.com/fga-gpp-mds/2016.2-Time03-Owla/wiki/Cronograma)
 * [Estrutura Analítica do Projeto (EAP)](https://github.com/fga-gpp-mds/2016.2-Time03-Owla/wiki/Estrutura-Anal%C3%ADtica-do-Projeto-(EAP))
+* [Plano de Gerenciamento de Aquisições](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)
 * [Plano de Gerenciamento de Comunicações](https://github.com/fga-gpp-mds/2016.2-Time03-Owla/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%B5es)
 * [Plano de Gerenciamento de Configuração de Software](https://github.com/fga-gpp-mds/2016.2-Time03-Owla/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software)
 * [Plano de Gerenciamento de Custo](https://github.com/fga-gpp-mds/2016.2-Time03-Owla/wiki/Plano-de-Gerenciamento-de-Custo)
