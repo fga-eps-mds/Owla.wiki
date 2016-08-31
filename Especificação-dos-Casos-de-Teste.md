@@ -11,6 +11,8 @@
 | 30/08/2016 | 0.5 | Adicionando Caso de Uso 05 - Manter Pergunta| Matheus Richard |
 | 30/08/2016 | 0.6 | Editando Caso de Uso 05 - Manter Pergunta| Matheus Richard |
 | 31/08/2016 | 0.7 | Edições Gerais em Todo o Documento| Matheus Richard |
+| 31/08/2016 | 0.8 | Adicionando Caso de Uso 06 - Manter Arquivo| Matheus Joranhezon |
+
 
 ###Caso de Uso 01 - Realizar _Login_
 ####TC01 - Usuário Válido
@@ -110,3 +112,35 @@
 - Pré-condição: O usuário está logado e fez uma pergunta previamente.
 - Pós-condição: O usuário receberá uma mensagem confirmando o sucesso da exclusão realizada.
 - Dados Necessários: N/A.
+
+###Caso de Uso 06 - Manter Arquivo
+
+####TC16 - Anexo de arquivo feito com sucesso
+- Descrição: O sistema anexou o arquivo à mensagem com sucesso.
+- Pré-condição: O usuário deve estar logado e cadastrado em uma sala.
+- Pós-condição: O usuário poderá enviar a mensagem com o arquivo anexado.
+- Dados Necessários: N/A
+
+####TC17 - Exclusão de arquivo feito com sucesso
+- Descrição: O sistema apaga o arquivo anexado à mensagem.
+- Pré-condição: O usuário deve estar logado, cadastrado em uma sala, além de ser o proprietário da mensagem a qual o arquivo está anexado.
+- Pós-condição: O usuário é redirecionado ao feed.
+- Dados Necessários: N/A
+
+####TC18 - Alteração de arquivo
+- Descrição: O sistema substitui o arquivo anexado anteriormente pelo novo arquivo que o usuário forneceu.
+- Pré-condição: O usuário deve estar logado, cadastrado em uma sala, além de ser o proprietário da mensagem a qual o arquivo está anexado.
+- Pós-condição: O usuário é redirecionado ao feed.
+- Dados Necessários: N/A
+
+####TC19 - Falha no anexo de um arquivo
+- Descrição: O sistema não foi capaz de anexar o arquivo à mensagem, devido à uma falha ocorrida no upload.
+- Pré-condição: O usuário deve estar logado e cadastrado em uma sala.
+- Pós-condição: Uma mensagem de erro é demonstrada para o usuário, de maneira à informa-lo sobre o erro.
+- Dados Necessários: N/A
+
+####TC20 - Falha na edição de um arquivo.
+- Descrição: O sistema não foi capaz de anexar o novo arquivo à mensagem, devido à uma falha ocorrida no upload.
+- Pré-condição: O usuário deve estar logado e cadastrado em uma sala.
+- Pós-condição: Uma mensagem de erro é demonstrada para o usuário, de maneira à informa-lo sobre o erro.
+- Dados Necessários: N/A
