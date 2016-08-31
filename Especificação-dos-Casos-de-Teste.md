@@ -9,6 +9,7 @@
 | 30/08/2016 | 0.3 | Adicionando Caso de Uso 04 - Cadastrar em Sala| Matheus Joranhezon |
 | 30/08/2016 | 0.4 | Adicionando Caso de Uso 02 - Manter Usuário| Matheus Joranhezon |
 | 30/08/2016 | 0.5 | Adicionando Caso de Uso 05 - Manter Pergunta| Matheus Richard |
+| 30/08/2016 | 0.6 | Editando Caso de Uso 05 - Manter Pergunta| Matheus Richard |
 
 ###Caso de Uso 01 - Realizar Login
 ####TC01 - Usuário Válido
@@ -80,13 +81,31 @@
 ###Caso de Uso 05 - Manter Pergunta
 
 ####TC11 - Pergunta criada com sucesso
-- Descrição: O usuário preencheu corretamente todos os campos e a pergunta foi postada.
+- Descrição: O sistema verifica se o usuário preencheu corretamente todos os campos.
 - Pré-condição: O usuário deve estar cadastrado, logado e precisa fazer parte de uma sala.
-- Pós-condição: O usuário poderá receber respostas para sua pergunta e likes. 
+- Pós-condição: O usuário poderá receber respostas  e likes em sua pergunta. 
 - Dados Necessários:  Conteúdo da pergunta, Tag(s).
 
 ####TC12 - Falha na Criação de Pergunta
 - Descrição: O usuário não preencheu corretamente todos os campos ou não está cadastrado na sala. 
 - Pré-condição: O usuário está logado e inseriu informações inválidas.
 - Pós-condição: O usuário receberá uma mensagem de erro, informando-o de que não preencheu corretamente os campos.
+- Dados Necessários: N/A.
+
+####TC13 - Edição Feita com Sucesso
+- Descrição: O usuário preencheu corretamente os campos desejados e o sistema atualizou a pergunta. 
+- Pré-condição: O usuário está logado, fez uma pergunta previamente e inseriu informações válidas.
+- Pós-condição: O usuário receberá uma mensagem confirmando o sucesso da edição realizada.
+- Dados Necessários: Conteúdo da pergunta e/ou Tag(s).
+
+####TC14 - Falha na Edição
+- Descrição: O usuário não preencheu corretamente os campos e o sistema não pôde atualizar a pergunta. 
+- Pré-condição: O usuário está logado, fez uma pergunta previamente e não inseriu informações válidas.
+- Pós-condição: O usuário receberá uma mensagem de erro, informando-o da falha na edição realizada.
+- Dados Necessários: N/A.
+
+####TC15 - Exclusão Feita com Sucesso
+- Descrição: O sistema verificará a escolha do usuário e apagará a pergunta selecionada do banco de dados. 
+- Pré-condição: O usuário está logado e fez uma pergunta previamente.
+- Pós-condição: O usuário receberá uma mensagem confirmando o sucesso da exclusão realizada.
 - Dados Necessários: N/A.
