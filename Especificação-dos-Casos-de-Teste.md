@@ -28,7 +28,7 @@
 - Pós-condições: O usuário receberá um aviso de que não está cadastrado no sistema, ou que preencheu os campos de forma incorreta.
 - Dados Necessários: Nome, E-mail, Senha.
 
-###Caso de Uso 04 - Manter Usuário
+###Caso de Uso 02 - Manter Usuário
 
 ####TC03 - Usuário cadastrado com sucessso
 - Descrição: O sistema testa a veracidade das informações fornecidas pelo usuário, cadastrando-o no sistema.
