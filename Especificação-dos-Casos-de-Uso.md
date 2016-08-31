@@ -130,7 +130,7 @@ Para poder perguntar em anonimo o usuário deverá ter feito o _Login_ com a sua
 ####1. Redirecionar a pergunta feita
 Encerrado o caso de uso “Perguntar em anônimo”, a aplicação irá redirecionar o usuário para a pergunta que ele fez.
 
-###8 Banimento de Usuários
+###8 Banir Usuários
 
 ####8.1.1 Descrição: 
 Esse caso de uso só poderá ser realizado por um administrador, de maneira que o administrador poderá remover qualquer usuário da sala criada.
