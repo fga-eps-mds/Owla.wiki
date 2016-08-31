@@ -24,6 +24,7 @@
 | 29/08/2016 | 1.8 | Editando "6 - Tamanho e Desempenho" | Álax Alves |
 | 29/08/2016 | 1.9 | Editando "7 - Qualidade" | Álax Alves |
 | 30/08/2016 | 2.0 | Editando "4 - Especificação de Casos de Uso" | Thalisson Barreto |
+| 31/08/2016 | 2.1 | Editando "4 - Especificação de Casos de Uso" | Álax Alves|
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -123,10 +124,10 @@ Utilizada por usuários e administradores, essa funcionalidade tem como objetivo
 ####4.2.6 Buscar
 Essa funcionalidade é destinada para usuários e administradores, que poderão utiliza-la para procurar por salas de tópicos que sejam de seu interesse por meio do uso de palavras chaves.
 
-####4.2.7 Pergunta Anônima
+####4.2.7 Perguntar em Anônimo
 Usada somente por usuários essa funcionalidade permite que os alunos façam suas perguntas de forma a manter o anonimato, este modo é uma escolha de quem quiser perguntar e apesar de ser anonimo para todos os outros usuários, o administrador pode ver quem fez a pergunta.
 
-####4.2.8 Banimento de Usuários
+####4.2.8 Banir Usuários
 Usado somente por administradores, essa ferramente permite que o administrador da sala retire qualquer usuário da sala diretamente
 
 ####4.2.9 Denunciar Pergunta
@@ -135,7 +136,7 @@ Usada exclusivamente por usuários, essa funcionalidade permite que seja adicion
 ####4.2.10 Favoritar Pergunta
 Usada exclusivamente por usuários, essa funcionalidade permite que o usuário que desejar  adicione um sinal positivo a uma pergunta, quanto mais a pergunta for favoritada, mais ela sobre na lista de perguntas de um determinado tópico de aula.
 
-####4.2.11 Tags
+####4.2.11 Manter _Tags_
 Usada  por usuários e administradores, as tags ajudam a definir o tema da pergunta podendo posteriormente tanto os usuários como os administradores pesquisarem perguntas feitas pelas tags adicionadas nas mesmas.
 
 ### 5. Visão Lógica
