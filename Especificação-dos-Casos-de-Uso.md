@@ -11,8 +11,7 @@
 |  30/08/2016 | 0.2 | Casos de Uso: Favoritar Pergunta | Álax Alves |
 |  30/08/2016 | 0.2 | Casos de Uso: Tags | Álax Alves |
 
-####CASO DE USO FAZER LOGIN
-
+###UC - 01
 ####1 - Fazer Login
 
 
@@ -21,43 +20,43 @@ Permite que o usuário cadastrado tenha acesso às informações que estão arma
 dele, como as perguntas que ele fez e os chats que ele está vinculado. Essa funcionalidade é utilizada por usuários e
 admnistradores. Qualquer usuário precisa de senha e login para acessar sua conta.
 
-####2 – Fluxo de Eventos
+####1.2 – Fluxo de Eventos
 
-####2.1 – Fluxo Principal
+####1.2.1 – Fluxo Principal
 
 Esse caso de uso tem seu inicio no momento em que o usuário digita nos devidos campos com seu e-mail e senha.
 
 
 
 
-####2.1.1 -  Usuário na Página inicial abre a página de login.
+####1.2.1.1 -  Usuário na Página inicial abre a página de login.
 
 
-####2.1.2 - Na página de login o usuário clica no campo de cadastro abrindo a rota especifica.
+####1.2.1.2 - Na página de login o usuário clica no campo de cadastro abrindo a rota especifica.
 
 
-####2.1.3 - No campo de cadastro o usuário cria uma conta com e-mail e senha.
+####1.2.1.3 - No campo de cadastro o usuário cria uma conta com e-mail e senha.
 
 
-####2.1.4 - Nesse Campo há a validação do cadastro.
+####1.2.1.4 - Nesse Campo há a validação do cadastro.
 
 
-####2.1.5 - Após criada o usuário volta ao campo de login e digita sua senha e e-mail criados.
+####1.2.1.5 - Após criada o usuário volta ao campo de login e digita sua senha e e-mail criados.
 
 
-####2.1.6 - O sistema valida os campos de e-mail e senha.
+####1.2.1.6 - O sistema valida os campos de e-mail e senha.
 
 
-####2.1.7 - O caso de uso se encerra.
+####1.2.1.7 - O caso de uso se encerra.
 
 
-####2.2 – Fluxo de Exceções
+####1.2.2 – Fluxo de Exceções
 
-####2.2.1 - Validação do E-mail
-Nos campos 2.1.4 e 2.1.6 o campo e-mail é válido, o e-mail tem que possuir "@" e um servidor válido,
+####1.2.2.1 - Validação do E-mail
+Nos campos 1.2.1.4 e 1.2.1.6 o campo e-mail é válido, o e-mail tem que possuir "@" e um servidor válido,
 nesse mesmo passo a validação é feita a nível de banco de dados buscando os dados da conta. Não validade o sistema
-volta ao começo. Não validado o sistema volta ao tópico 2.1.2 para o tópico 2.1.4 e volta ao tópico 2.1.5 para o
-2.1.6.
+volta ao começo. Não validado o sistema volta ao tópico 1.2.1.2 para o tópico 1.2.1.4 e volta ao tópico 1.2.1.5 para o
+1.2.1.6.
 ####2.2.2 - Validação da Senha
 Nos campos 2.1.4 e 2.1.6  o campo de senha é validade, com todas as especificações de segurança e limites.
 Não validado o sistema volta ao tópico 2.1.2 para o tópico 2.1.4 e volta ao tópico 2.1.5 para o 2.1.6.
@@ -74,19 +73,20 @@ O usuário tem que estar logado para utilizar todos os recursos do software.
 Os usuários podem vir a ter problemas caso esqueçam login e senha.
 
 
-###7 Perguntar em Anônimo
+###UC 07 - Perguntar em Anônimo
 
-####7.1.1 Descrição:
-O caso de uso da Pergunta Anônima visa atender os usuários ou administradores que pretendem fazer algum tipo de questionamento sem que sejam identificados.
+####1. PERGUNTAR EM ANÔNIMO
+
+####1.1 Descrição:
+O caso de uso da Pergunta Anônima visa atender os usuários que pretendem fazer algum tipo de questionamento sem que sejam identificados.
  
-####7.1.2 Atores:
+####1.2 Atores:
 - Usuário
-- Administrador
 
-####7.2 FLUXO DE EVENTOS
+####2 FLUXO DE EVENTOS
 
-####7.2.1 Fluxo Principal: 
-Esse caso de uso é opcional ao usuário ou administrador, sendo que se selecionada essa opção:
+####2.1 Fluxo Principal: 
+Esse caso de uso é opcional ao usuário, sendo que se selecionada essa opção:
 
 1. Cadastrado em uma sala, o usuário irá selecionar o _link_ para fazer uma pergunta.
 
@@ -98,38 +98,40 @@ Esse caso de uso é opcional ao usuário ou administrador, sendo que se selecion
 
 5. Após enviar a pergunta em anônimo o usuário poderá:
 
-	1. Fazer outra pergunta[FA01]
+	1. Fazer outra pergunta[FA_01]
 
-	2. Retornar ao _feed_ da sala[FA02]
+	2. Retornar ao _feed_ da sala[FA_02]
 
 6. Encerra-se o caso de uso.
 
-####7.2.2 Fluxo Alternativo:
+####2.2 Fluxo Alternativo:
 
-####FA01 – Fazer outra pergunta
+####FA_01 – Fazer outra pergunta
 1. O usuário seleciona o _link_ para perguntar novamente
 
 2. Selecionado o _link_, o usuário retorna ao campo para perguntar.
 
 3. Encerra-se o caso de uso de uso.
 
-####FA02 – Retornar ao _feed_ 
+####FA_02 – Retornar ao _feed_ 
 1. O usuário seleciona o _link_ para retornar ao _feed_ da sala.
 
 2. O usuário retorna para o _feed_ contendo as perguntas feitas na sala.
 
 3. Encerra-se o caso de uso.
 
-####7.3 CONDIÇÕES PRÉVIAS
+####3 CONDIÇÕES PRÉVIAS
 
-####1. Realizar _Login_:
-Para poder perguntar em anonimo o usuário deverá ter feito o _Login_ com a sua conta cadastrada.
+####3.1. Realizar _Login_:
+Para poder perguntar em anônimo o usuário deverá ter feito o _Login_ com a sua conta cadastrada.
 
-####7.4 CONDIÇÕES POSTERIORES
+####3.2. Cadastrar em Sala:
+Para perguntar em anônimo o usuário deve estar cadastrado em uma sala.
 
-####1. Redirecionar a pergunta feita
+####4 CONDIÇÕES POSTERIORES
+
+####4.1. Redirecionar a pergunta feita
 Encerrado o caso de uso “Perguntar em anônimo”, a aplicação irá redirecionar o usuário para a pergunta que ele fez.
-
 ###8 Banir Usuários
 
 ####8.1.1 Descrição: 
