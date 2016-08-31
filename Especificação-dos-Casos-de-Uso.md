@@ -72,6 +72,209 @@ O usuário tem que estar logado para utilizar todos os recursos do software.
 ####5.1 – Recuperação de E-mail e senha
 Os usuários podem vir a ter problemas caso esqueçam login e senha.
 
+###UC 04 - Manter Pergunta
+
+####1. MANTER PERGUNTA
+
+####1.1 Descrição:
+Este caso de uso é executado por um usuário que esteja cadastrado em alguma sala. Nele, pode-se criar, visualizar, atualizar ou excluir uma pergunta.
+
+####1.2 Atores:
+- Usuário
+
+####2 FLUXO DE EVENTOS
+
+####2.1 Fluxo Principal: 
+Este caso de uso se inicia assim que um usuário entra em uma sala. Nela, é possível escrever uma nova pergunta, editar e/ou deletar uma pergunta previamente realizada pelo usuário, além de visualizar todas as suas perguntas no feed.
+
+1. O usuário entra em uma sala
+
+2. O _feed_ onde o usuário pode visualizar as perguntas feitas por ele ou por outros usuários é renderizado.
+
+3. O usuário clica na barra de edição de texto para escrever uma pergunta
+
+4. O usuário escreve a nova pergunta
+
+5. O usuário clica no botão 'Enviar Pergunta'
+
+6. A pergunta é enviada ao feed
+
+7. Ao clicar na pergunta enviada ao feed as seguintes opções aparecem para o usuário:
+
+	1. Editar Pergunta [FA_01]
+
+	2. Deletar Pergunta [FA_02]
+
+8. Caso o usuário deixe a sala o caso de uso é encerrado
+
+9. Caso o usuário continue na sala o caso de uso é reiniciado
+
+####2.2 Fluxo Alternativo:
+
+####FA_01 – Editar Pergunta
+
+1. O usuário clica na opção 'Editar Pergunta'
+
+2. A pergunta aparece na barra de edição de texto, editável
+
+3. O usuário altera a pergunta como desejar
+
+4. O usuário clica no botão 'Enviar Pergunta'
+
+5. A nova pergunta é enviada ao feed
+
+6. O sistema prossegue para o passo 8 do Fluxo Principal
+
+####FA_02 – Deletar Pergunta
+
+1. O usuário clica na opção 'Excluir Pergunta'
+
+2. A pergunta é excluída do feed
+
+3. O sistema prossegue para o passo 8 do Fluxo Principal
+
+####3 CONDIÇÕES PRÉVIAS
+
+####3.1. Estar cadastrado em uma sala:
+O usuário deve estar cadastrado em uma sala para ter acesso ao feed de mensagens e mantê-las.
+
+####4 CONDIÇÕES POSTERIORES
+
+####4.1. Manter Pergunta
+Ao final do caso de uso, se o usuário ainda estiver na sala, o caso de uso é reiniciado. 
+
+####4.2. Redirecionar para a página principal
+Ao sair da sala o usuário é redirecionado para a página inicial do Owla.
+
+###UC 05 - Manter Arquivo
+
+####1. MANTER ARQUIVO
+
+####1.1 Descrição:
+Descrição: Este caso de uso se inicia quando o usuário deseja anexar um arquivo a uma pergunta. O usuário pode também visualizar um arquivo já anexado a uma pergunta,  alterá-lo ou excluí-lo.
+
+####1.2 Atores:
+- Usuário
+
+####2 FLUXO DE EVENTOS
+
+####2.1 Fluxo Principal: 
+Este caso de uso se inicia quando o usuário deseja anexar um arquivo a uma pergunta e enviá-la para o feed
+
+1. O usuário clica no botão 'Anexar Arquivo'
+
+2. Surge uma janela para escolha de arquivo
+
+3. O usuário seleciona o arquivo desejado
+
+4. O arquivo selecionado é carregado
+
+5. Ao fim do upload o usuário clica no botão 'Enviar mensagem'
+
+6. O arquivo é anexado à mensagem e postado no feed
+
+7. Ao clicar ao arquivo postado no feed o usuário pode:
+
+	1. Visualizar arquivo[FA_01]
+
+	2. Alterar arquivo [FA_02]
+
+	3. Excluir arquivo [FA_03]
+
+8. O caso de uso se encerra
+
+####2.2 Fluxo Alternativo:
+
+####FA_01 – Visualizar arquivo
+
+1. Ao clicar na opção 'Visualizar Arquivo', o arquivo é carregado
+
+2. O arquivo é aberto para leitura do usuário
+
+3. Ao fechar o arquivo o usuário é redirecionado ao feed
+
+4. O caso de uso se encerra
+
+####FA_02 – Alterar arquivo
+
+1. Surge uma janela de seleção de arquivo
+
+2. O usuário escolhe o arquivo que irá substituir o antigo
+
+3. O arquivo selecionado é carregado
+
+4. Ao fim do upload o arquivo substitui o que anteriormente estava anexado à pergunta
+
+5. O usuário é redirecionado ao feed
+
+6. O caso de uso se encerra
+
+####FA_03 – Excluir arquivo
+
+1. Uma mensagem surge questionando se o usuário realmente deseja excluir o arquivo
+
+2. Caso o usuário confirme, o arquivo é excluído da mensagem
+
+3. O usuário é redirecionado ao feed 
+
+4. O caso de uso se encerra.
+
+####3 CONDIÇÕES PRÉVIAS
+
+####3.1. Estar cadastrado em uma sala:
+O usuário deve estar cadastrado em uma sala para fazer uma pergunta e anexar um arquivo a ela.
+
+####4 CONDIÇÕES POSTERIORES
+
+####4.1. Redirecionar ao _feed_ de mensagens
+Ao final do caso de uso o usuário é redirecionado ao feed de mensagens
+
+###UC 06 - Busacar
+
+####1. BUSCAR
+
+####1.1 Descrição:
+Descrição: ste caso de uso tem como objetivo a busca por salas cujos tópicos interessem o usuário, ou por perguntas que contenham um assunto ou uma tag que também seja de seu interesse. Essa busca é realizada por meio de palavras chave.
+
+####1.2 Atores:
+- Usuário
+
+####2 FLUXO DE EVENTOS
+
+####2.1 Fluxo Principal: 
+
+Este caso de uso se inicia quando um usuário deseja buscar uma sala/pergunta por meio de palavras-chave
+
+1. Na página principal do Owla ou dentro de uma sala existe um campo para pesquisa. O usuário clica neste campo
+
+2. O usuário escreve as palavras-chave no campo para pesquisa
+
+3. O usuário clica no botão 'buscar'
+
+4. O sistema pesquisa pelas palavras-chave[FE_01]
+
+5. Uma lista com as salas/perguntas que contém as palavras-chave são mostradas ao usuários
+
+6. O caso de uso se encerra
+
+####2.2 Fluxo de Exceção:
+
+####FE_01 – Palavras-chave não encontradas
+
+O sistema verifica se as palavras-chave não constam na base de dados. O sistema retorna ao passo 2 do Fluxo Principal.
+
+####3 CONDIÇÕES PRÉVIAS
+
+####3.1. Realizar Login
+Para pesquisar uma sala o usuário deve efetuar um login no sistema.
+
+####3.2. Estar cadastrado em uma sala
+Para pesquisar uma pergunta p usuário deve estar cadastrado em uma sala.
+
+####4 CONDIÇÕES POSTERIORES
+
+####4.1. Redirecionar a uma lista de resultados
+O usuário é redirecionado para uma página com salas/perguntas relacionadas às palavras-chave pesquisadas 
 
 ###UC 07 - Perguntar em Anônimo
 
@@ -169,18 +372,20 @@ Para banir algum usuário da sala, o administrador deverá ter criado a sala em 
 ####4.1. Redirecionar ao _feed_ de perguntas
 Ao final do caso de uso, o administrador será redirecionado para o _feed_ de perguntas da sua sala.
 
-###9 Denunciar Pergunta
+###UC 09 - Denunciar Pergunta
 
-####9.1.1 Descrição: 
+####1. DENUNCIAR PERGUNTA
+
+####1.1 Descrição: 
 Esse caso de uso refere-se ao poder que possuem demais usuários de denunciar alguma pergunta feita por outro usuário. De maneira que o usuário irá sinalizar na pergunta que deseja denunciar.
 
-####9.1.2 Atores:
+####1.2 Atores:
 - Usuário
 - Administrador
 
-####9.3 FLUXO DE EVENTOS
+####2 FLUXO DE EVENTOS
 
-####9.3.1 Fluxo Principal: 
+####2.1 Fluxo Principal: 
 Esse caso de uso é opcional, sendo que o usuário o inicia ao sinalizar na pergunta que deseja denunciar.
 
 1. O usuário visualiza no _feed_ a pergunta que deseja denunciar.
@@ -195,7 +400,7 @@ Esse caso de uso é opcional, sendo que o usuário o inicia ao sinalizar na perg
 
 4. Encerra-se o caso de uso.
 
-####9.3.2 Fluxo Alternativo: 
+####2.2 Fluxo Alternativo: 
 
 ####FA01 – Cancelar Denuncia:
 1. O usuário clica no _link_ para cancelar denuncia.
@@ -213,33 +418,34 @@ Esse caso de uso é opcional, sendo que o usuário o inicia ao sinalizar na perg
 
 4. Encerra-se caso de uso.
 
-####9.4 CONDIÇÕES PREVIAS
+####3 CONDIÇÕES PREVIAS
 
-####9.4.1. Realizar _Login_
+####3.1. Realizar _Login_
 O usuário deveŕa ter previamente feito _login_ no sistema para poder denunciar alguma pergunta.
 
-####9.5 CONDIÇÕES POSTERIORES
+####4 CONDIÇÕES POSTERIORES
 
-####9.5.1. Redirecionar para a pergunta
+####4.1. Redirecionar para a pergunta
 Após confirmada a denuncia a aplicação redireciona o usuario para a pergunta a qual ele denunciou.
 
-####9.6 PONTOS DE EXTENSÃO
+####5 PONTOS DE EXTENSÃO
 
-####9.6.1. Visualizar _feed_
+####5.1. Visualizar _feed_
 Confirmada a denuncia, o usuario terá a opção de visualizar o _feed_ de perguntas da sala.
 
+###UC 10 - Favoritar Pergunta
 
-###10 Favoritar Pergunta
+####1. FAVORITAR PERGUNTA
 
-####10.1.1 Descrição: 
+####1.1 Descrição: 
 Esse caso de uso refere-se a opção quando o usuário sinaliza as pergunta que mais lhe interessam.
 
-####10.1.2 Atores:
+####1.2 Atores:
 - Usuário
 
-####10.2 FLUXO DE EVENTOS
+####2 FLUXO DE EVENTOS
 
-####10.3 Fluxo Principal: 
+####2.1 Fluxo Principal: 
 Esse caso é opcional e se iniciará quando o usuário desejar favoritar uma pergunta.
 
 1. No _feed_ de perguntas, o usuário irá visualizar a pergunta que for de seu interesse.
@@ -250,28 +456,30 @@ Esse caso é opcional e se iniciará quando o usuário desejar favoritar uma per
 
 4. Encerra-se o caso de uso.
 
-####10.4 CONDIÇÕES PREVIAS
+####3 CONDIÇÕES PREVIAS
 
-####10.4.1. Realizar _Login_
+####3.1. Realizar _Login_
 Para favoritar uma pergunta o usuário deverá estar devidamente logado no sistema.
 
-####10.5 CONDIÇÕES POSTERIORES
+####4. CONDIÇÕES POSTERIORES
 
-####10.5.1. Visualizar _feed_ 
+####4.1. Visualizar _feed_ 
 Após o usuário ter favoritado uma pergunta, este será redirecionado para o _feed_ de perguntas daquela sala.
 
-###11 Manter _Tags_
+###UC 11 - Manter _Tags_
 
-####11.1.1 Descrição: 
+####1. MANTER _TAGS_
+
+####1.1 Descrição: 
 Esse caso de uso realizado por administradores e usuários será realizado logo após os mesmos terem registrado alguma pergunta na sala, estas _tags_ serão usadas para uma posterior busca por assunto.
 
-####11.1.2 Atores:
+####1.2 Atores:
 - Usuários
 - Administradores
 
-####11.2 FLUXO DE EVENTOS
+####2 FLUXO DE EVENTOS
 
-####11.2.1 Fluxo Principal: 
+####2.1 Fluxo Principal: 
 Esse caso de uso será iniciado após o caso de uso Realizar Pergunta.
 
 1. O usuario irá detalhar, logo após a pergunta que deseja fazer, o assunto da pergunta e temas relacionados.
@@ -280,20 +488,20 @@ Esse caso de uso será iniciado após o caso de uso Realizar Pergunta.
 
 3. Encerra-se o caso de uso.
 
-####11.3CONDIÇÕES PRÉVIAS
+####3CONDIÇÕES PRÉVIAS
 
-####11.3.1. Realizar _Login_
+####3.1. Realizar _Login_
 Para que o usuario possa manter pergunta e manter as _tags_, deveŕa estar previamente logado no sistema.
 
-####11.3.2. Manter Pergunta
+####3.2. Manter Pergunta
 Para que sejam mantidas as _tags_, o administrador/usuário deverá manter primeiramente uma pergunta.
 
-####11.4 CONDIÇÕES POSTERIORES
+####4 CONDIÇÕES POSTERIORES
 
-####11.4.1. Redirecionar ao _feed_ de perguntas
+####4.1. Redirecionar ao _feed_ de perguntas
 Logo após mantidas a pergunta e a(s) _tag(s)_ o usuário/administrador será redirecionado para o _feed_ de perguntas da sala.
 
-####11.5 PONTOS DE EXTENSÃO 
+####5 PONTOS DE EXTENSÃO 
 
-####11.5.1. Realizar pergunta
+####5.1. Realizar pergunta
 Após mantidas as _tags_ o usuário terá a opção de Realizar uma nova pergunta.
