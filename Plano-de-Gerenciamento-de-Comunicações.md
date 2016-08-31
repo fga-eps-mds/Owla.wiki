@@ -5,6 +5,7 @@
 | Data | Versão | Descrição | Autor |
 | ---- | :----: | --------- | :---: |
 | 24/08/2016 | 0.1 | Objetivo, ferramentas, estratégia de comunicação e comunicação interna | Vítor Barbosa |
+| 31/08/2016 | 0.2 | Introdução | Vítor Barbosa |
 
 ------------------------------------
 
@@ -22,6 +23,9 @@ Este documento tem como objetivo apresentar como será dado o acompanhamento do 
 
 ## 2. Introdução
 
+A comunicação entre os membros de uma equipe de projeto é bastante importante, pois permite que todos os envolvidos tenham total conhecimento sobre o projeto a ser desenvolvido e que todos saibam quais são as forças e fraquezas da equipe como um todo.
+
+Além desses fatores, a comunicação é necessária também para que todos os membros da equipe tenham a mesma visão do projeto, isto é, todos estejam alinhados em relação aos objetivos do projeto.
 
 
 ## 3. Ferramentas utilizadas para comunicação
