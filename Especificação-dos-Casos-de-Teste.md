@@ -4,7 +4,7 @@
 
 | Data | Versão | Descrição | Autor |
 | ---- | :----: | --------- | :---: |
-| 30/08/2016 | 0.1 | Adicionando Caso de Uso 01 - Realizar Login| Matheus Joranhezon | 
+| 30/08/2016 | 0.1 | Adicionando Caso de Uso 01 - Realizar _Login_| Matheus Joranhezon | 
 | 30/08/2016 | 0.2 | Adicionando Caso de Uso 03 - Manter Sala| Matheus Joranhezon |
 | 30/08/2016 | 0.3 | Adicionando Caso de Uso 04 - Cadastrar em Sala| Matheus Joranhezon |
 | 30/08/2016 | 0.4 | Adicionando Caso de Uso 02 - Manter Usuário| Matheus Joranhezon |
@@ -12,7 +12,7 @@
 | 30/08/2016 | 0.6 | Editando Caso de Uso 05 - Manter Pergunta| Matheus Richard |
 | 31/08/2016 | 0.7 | Edições Gerais em Todo o Documento| Matheus Richard |
 
-###Caso de Uso 01 - Realizar Login
+###Caso de Uso 01 - Realizar _Login_
 ####TC01 - Usuário Válido
 - Descrição: O sistema verifica que os dados de _login_ inseridos existem no banco de dados.
 - Pré-condições: O usuário deve estar cadastrado previamente. Além disso, as informações fornecidas pelo usuário devem ser válidas.
@@ -21,7 +21,7 @@
 
 ####TC02 - Usuário Inválido
 - Descrição: O sistema checa no banco de dados se o usuário está cadastrado ou se ele tem alguma informação inválida.
-- Pré-condições: O usuário não está cadastrado no sistema, ou preencheu incorretamente os campos de login.
+- Pré-condições: O usuário não está cadastrado no sistema, ou preencheu incorretamente os campos de _login_.
 - Pós-condições: O usuário receberá um aviso de que não está cadastrado no sistema, ou que preencheu os campos de forma incorreta.
 - Dados Necessários: Nome, E-mail, Senha.
 
