@@ -5,7 +5,7 @@
 | Data | Versão | Descrição | Autor |
 | ---- | :----: | --------- | :---: |
 | 30/08/2016 | 0.1 | Práticas de Gerência de Configuração Adotadas | Vítor Barbosa |
-| 30/08/2016 | 0.1 | Introdução e Ferramentas utilizadas | Jéssica Cristina |
+| 30/08/2016 | 0.2 | Introdução e Ferramentas utilizadas | Jéssica Cristina |
 
 ------------------------------------
 
