@@ -10,10 +10,11 @@
 | 30/08/2016 | 0.4 | Adicionando Caso de Uso 02 - Manter Usuário| Matheus Joranhezon |
 | 30/08/2016 | 0.5 | Adicionando Caso de Uso 05 - Manter Pergunta| Matheus Richard |
 | 30/08/2016 | 0.6 | Editando Caso de Uso 05 - Manter Pergunta| Matheus Richard |
+| 31/08/2016 | 0.6 | Edições Gerais em Todo o Documento| Matheus Richard |
 
 ###Caso de Uso 01 - Realizar Login
 ####TC01 - Usuário Válido
-- Descrição: Permite que um usuário previamente cadastrado acesse suas informações, assim como a capacidade de criar perguntas, salas e realizar o upload de arquivo.
+- Descrição: O sistema verifica que os dados de _login_ inseridos existem no banco de dados.
 - Pré-condições: O usuário deve estar cadastrado previamente. Além disso, as informações fornecidas pelo usuário devem ser válidas.
 - Pós-Condições: O usuário terá acesso às funcionalidades da plataforma, como por exemplo a possibilidade de criar uma sala, fazer uma pergunta, etc.
 - Dados Necessários: Nome, E-mail, Senha.
@@ -47,9 +48,9 @@
 ###Caso de Uso 03 - Manter Sala
 
 ####TC06 - Sala Válida
-- Descrição: O usuário possui a possibilidade de criar uma sala para um tópico ou matéria específica. Além disso, o usuário tem ainda a possibilidade de editar ou excluir a página que ele criou.
+- Descrição: O sistema verifica que usuário preencheu corretamente todos os campos.
 - Pré-condições: O usuário deve estar logado em sua conta previamente.
-- Pós-condições: O usuário poderá fazer perguntas, upar arquivos, curtir perguntas, etc. Além disso, é possível que outros usuários se cadastrem na sala criada.
+- Pós-condições: O usuário poderá fazer perguntas, fazer _upload_ de arquivos, curtir perguntas, etc. Além disso, é possível que outros usuários se cadastrem na sala criada.
 - Dados Necessários: Matéria, Tópico.
 
 ####TC07 - Sala Inválida
@@ -69,7 +70,7 @@
 ####TC09 - Cadastrado com sucesso
 - Descrição: O usuário pode se cadastrar em quaisquer salas criadas na plataforma, independente se o assunto se relaciona com a área que ele estuda.
 - Pré-condições: O usuário deve estar logado em sua conta previamente. A sala deve ter sido criada antecipadamente por outro usuário.
-- Pós-condições: O usuário poderá fazer perguntas, upar arquivos, curtir perguntas, etc.
+- Pós-condições: O usuário poderá fazer perguntas, fazer _upload_ arquivos, curtir perguntas, etc.
 - Dados Necessários: N/A.
 
 ####TC10 - Falha no Cadastro
@@ -83,8 +84,8 @@
 ####TC11 - Pergunta criada com sucesso
 - Descrição: O sistema verifica se o usuário preencheu corretamente todos os campos.
 - Pré-condição: O usuário deve estar cadastrado, logado e precisa fazer parte de uma sala.
-- Pós-condição: O usuário poderá receber respostas  e likes em sua pergunta. 
-- Dados Necessários:  Conteúdo da pergunta, Tag(s).
+- Pós-condição: O usuário poderá receber respostas e curtidas em sua pergunta. 
+- Dados Necessários:  Conteúdo da pergunta, _Tag_(s).
 
 ####TC12 - Falha na Criação de Pergunta
 - Descrição: O usuário não preencheu corretamente todos os campos ou não está cadastrado na sala. 
@@ -96,7 +97,7 @@
 - Descrição: O usuário preencheu corretamente os campos desejados e o sistema atualizou a pergunta. 
 - Pré-condição: O usuário está logado, fez uma pergunta previamente e inseriu informações válidas.
 - Pós-condição: O usuário receberá uma mensagem confirmando o sucesso da edição realizada.
-- Dados Necessários: Conteúdo da pergunta e/ou Tag(s).
+- Dados Necessários: Conteúdo da pergunta e/ou _Tag_(s).
 
 ####TC14 - Falha na Edição
 - Descrição: O usuário não preencheu corretamente os campos e o sistema não pôde atualizar a pergunta. 
