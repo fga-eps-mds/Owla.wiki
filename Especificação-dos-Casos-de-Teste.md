@@ -8,7 +8,7 @@
 | 30/08/2016 | 0.2 | Adicionando Caso de Uso 03 - Manter Sala| Matheus Joranhezon |
 | 30/08/2016 | 0.3 | Adicionando Caso de Uso 04 - Cadastrar em Sala| Matheus Joranhezon |
 | 30/08/2016 | 0.4 | Adicionando Caso de Uso 02 - Manter Usuário| Matheus Joranhezon |
-| 30/08/2016 | 0.4 | Adicionando Caso de Uso 05 - Manter Pergunta| Matheus Richard |
+| 30/08/2016 | 0.5 | Adicionando Caso de Uso 05 - Manter Pergunta| Matheus Richard |
 
 ###Caso de Uso 01 - Realizar Login
 ####TC01 - Usuário Válido
@@ -85,7 +85,7 @@
 - Pós-condição: O usuário poderá receber respostas para sua pergunta e likes. 
 - Dados Necessários:  Conteúdo da pergunta, Tag(s).
 
-####TC11 - Falha na Criação de Pergunta
+####TC12 - Falha na Criação de Pergunta
 - Descrição: O usuário não preencheu corretamente todos os campos ou não está cadastrado na sala. 
 - Pré-condição: O usuário está logado e inseriu informações inválidas.
 - Pós-condição: O usuário receberá uma mensagem de erro, informando-o de que não preencheu corretamente os campos.
