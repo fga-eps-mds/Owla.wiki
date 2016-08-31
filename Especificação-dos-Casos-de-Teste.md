@@ -13,7 +13,7 @@
 | 31/08/2016 | 0.7 | Edições Gerais em Todo o Documento| Matheus Richard |
 | 31/08/2016 | 0.8 | Adicionando Caso de Uso 06 - Manter Arquivo| Matheus Joranhezon |
 | 31/08/2016 | 0.9 | Adicionando Caso de Uso 07 - Buscar| Matheus Joranhezon |
-
+| 31/08/2016 | 1.0 | Adicionando Caso de Uso 08 - Pergunta em anônimo| Matheus Joranhezon |
 
 ###Caso de Uso 01 - Realizar _Login_
 ####TC01 - Usuário Válido
@@ -159,3 +159,17 @@
 - Pré-condição: O usuário deve estar logado. Além disso, não devem existir salas relacionadas ao tópico pesquisado.
 - Pós-condição: O usuário é redirecionado até uma página que o informa da falta de salas sobre o assunto pesquisado.
 - Dados Necessários: PalavraChave.
+
+###Caso de Uso 08 - Perguntar em Anônimo
+
+####TC23 - Pergunta em anônimo feita com sucesso.
+- Descrição: O usuário fez uma pergunta em anônimo com sucesso.
+- Pré-condição: O usuário deve estar logado e dentro de uma sala.
+- Pós-condição: A mensagem será postada no feed de maneira anônima.
+- Dados Necessários:  Conteúdo da pergunta, _Tag_(s).
+
+####TC24 - Falha na pergunta em anônimo
+- Descrição: O usuário não foi capaz de fazer a pergunta em anônimo pois preencheu os campos obrigatórios de maneira insatisfatória. Além disso, o usuário pode não estar cadastrado na sala ou não logado.
+- Pré condição: O usuário não está logado, não preencheu os campos obrigatórios de maneira satisfatória ou não está cadastrado na sala.
+- Pós-condição: O usuário receberá uma mensagem de erro informando-o sobre o problema.
+- Dados Necessários:  Conteúdo da pergunta, _Tag_(s).
