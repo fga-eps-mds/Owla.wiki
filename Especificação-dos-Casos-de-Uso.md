@@ -16,7 +16,7 @@
 |  31/08/2016 | 1.0 | Formatação do Documento | Lucas Martins |
 
 
-####UC 04 – Fazer Login
+####UC 01 – Fazer Login
 ####1. FAZER LOGIN
 ####1.1 Descrição:
 Permite que o usuário cadastrado tenha acesso às informações que estão armazenadas à conta dele, como as perguntas que ele fez e os chats que ele está vinculado. Essa funcionalidade é utilizada por usuários e admnistradores. Qualquer usuário precisa de senha e login para acessar sua conta.
@@ -485,3 +485,51 @@ Logo após mantidas a pergunta e a(s) _tag(s)_ o usuário/administrador será re
 
 ####5.1. Realizar pergunta
 Após mantidas as _tags_ o usuário terá a opção de Realizar uma nova pergunta.
+
+####UC 12 – Realizar Cadastro
+
+
+####1. REALIZAR CADASTRO
+
+
+####1.1 Descrição:
+Permite que usuários se cadastrem para possuir uma conta com a qual pode participar de salas criadas por terceiros fazendo e respondendo perguntas nela, podendo também após o cadastro, criar sua própria sala. Essa funcionalidade é usada por usuários e qualquer usuário precisa criar uma senha e um e-mail para conseguir realizar o cadastro com sucesso.
+
+####1.2 Atores:
+Usuário 
+
+####2 FLUXO DE EVENTOS
+
+####2.1 Fluxo Principal:
+ Esse caso de uso tem seu inicio no momento em que o usuário clica na pagina de login.
+
+2.1.1 -  Usuário na Página inicial abre a página de login.[FA_01]
+
+2.1.2 - A pagina de login é aberta solicitando e-mail e senha já cadastrado.
+
+2.1.3 - Na página de login o usuário clica no campo de cadastro abrindo a rota especifica.
+
+2.1.4 - No campo de cadastro o usuário cria uma conta com e-mail e senha.
+
+2.1.5 - O sistema valida os campos de e-mail e senha.
+
+2.1.6 – o usuário é redirecionado para a página de login novamente.
+
+2.1.7 - O caso de uso se encerra.
+
+
+####2.2 Fluxo Alternativo:
+
+####FA_01 – Página de login
+1. O usuário na página inicial abre direto a pagina de cadastro.
+
+####3 CONDIÇÕES PRÉVIAS
+
+####3.1. Ter um e-mail:
+
+Para poder se cadastrar o usuário precisa ter um e-mail válido.
+
+####4 CONDIÇÕES POSTERIORES
+
+####4.1. Usuário Cadastrado
+Após o cadastro o usuário poderá fazer perguntas e poderá responder perguntas também.
