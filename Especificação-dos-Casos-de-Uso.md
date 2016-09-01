@@ -15,6 +15,7 @@
 |  31/08/2016 | 0.9 | Casos de Uso: Buscar | Lucas Martins |
 |  31/08/2016 | 1.0 | Formatação do Documento | Lucas Martins |
 |  01/09/2016 | 1.1 | Casos de Uso: Realizar Cadastro | Thalissson Melo |
+|  01/09/2016 | 1.1 | Casos de Uso: Manter Sala | Thalissson Melo |
 
 
 ####UC 01 – Fazer Login
@@ -534,3 +535,71 @@ Para poder se cadastrar o usuário precisa ter um e-mail válido.
 
 ####4.1. Usuário Cadastrado
 Após o cadastro o usuário poderá fazer perguntas e poderá responder perguntas também.
+
+####UC 13 – Manter Sala
+####1. MANTER SALA
+####1.1 Descrição:
+Permite que o usuário crie uma sala, se tornando o administrador da sala, pergunte e responda nela, remova usuários da sala e  excluir a sala, ou seja CRUD(Creat, Read, Update, Delete) da sala.
+####1.2 Atores:
+Usuário
+Administrador
+####2 FLUXO DE EVENTOS
+####2.1 Fluxo Principal:
+
+ Esse caso de uso tem seu inicio no momento em que o usuário cria uma sala.
+
+2.1.1 -  O Usuário clica em criar sala na sua pagina de perfil.
+
+2.1.2 -  Após clicar em criar sala o usuário é redirecionado para pagina de criação.
+
+2.1.3 – Na página de criação o usuário escolhe o nome da sala e clica em criar.
+
+2.1.4 – Após clicar em criar o usuário confirma a criação.
+
+2.1.5 – O sistema valida o nome.
+
+2.1.6 – Qualquer outro usuário pode participar da sala.[FA_01]
+
+2.1.7 – O administrador, que criou a sala pode banir qualquer pessoa da sala.[FA_02]
+
+2.1.8 – O administrador pode excluir a sala.[FA_03]
+
+2.1.9 - O caso de uso se encerra.
+
+####2.2 Fluxo Alternativo:
+####FA_01 – Página de login
+
+1. O usuário pesquisa pelo nome da sala.
+
+2. Após encontrar o usuário clica na sala.
+
+3. O usuário será redirecionado para a página da sala.
+
+4. O usuário clica em participar da sala.
+
+5. O usuário confirma a participação.
+
+####FA_02 – Página de login
+1. O administrador seleciona a pessoa.
+
+2. O administrador seleciona banir pessoa da sala.
+
+3. O administrador confirma o banimento.
+
+####FA_03 – Página de login
+
+1.  O administrador clica em excluir sala.
+
+1.  O administrador confirma a exclusão.
+
+####3 CONDIÇÕES PRÉVIAS
+
+####3.1. Possuir Cadastro:
+
+O usuário tem que estar cadastrado para criar sala.
+
+####4 CONDIÇÕES POSTERIORES
+
+####4.1. Poder de Administrador
+
+O usuário tem poder de administrador a sala criada.
