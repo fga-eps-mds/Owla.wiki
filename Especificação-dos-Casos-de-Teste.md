@@ -15,7 +15,7 @@
 | 31/08/2016 | 0.9 | Adicionando Caso de Uso 07 - Buscar| Matheus Joranhezon |
 | 31/08/2016 | 1.0 | Adicionando Caso de Uso 08 - Pergunta em anônimo| Matheus Joranhezon |
 | 31/08/2016 | 1.1 | Adicionando Caso de Uso 10 - Denunciar Pergunta| Matheus Joranhezon |
-
+| 31/08/2016 | 1.2 | Adicionando Caso de Uso 11 - Favoritar Pergunta| Matheus Matheus |
 ###Caso de Uso 01 - Realizar _Login_
 ####TC01 - Usuário Válido
 - Descrição: O sistema verifica que os dados de _login_ inseridos existem no banco de dados.
@@ -188,3 +188,18 @@
 - Pré-condição: O usuário não estava logado, o usuário não preencheu corretamente os campos obrigatórios, ou o usuário não faz parte da sala em que a pergunta está inserida.
 - Pós-condição: O usuário receberá uma mensagem informando-o do erro ocorrido ao se processar a denuncia.
 - Dados Necessários: Conteúdo da pergunta.
+
+###Caso de Uso 11 - Favoritar Pergunta
+
+####TC27 - Pergunta Favoritada com Sucesso
+- Descrição: A pergunta foi favoritada com sucesso.
+- Pré-condição: O usuário deve estar logado e cadastrado na sala em que a pergunta foi feita.
+- Pós-condição: O usuário receberá uma mensagem informando-o que a pergunta foi favoritada com sucesso. 
+- Dados Necessários: N/A.
+
+####TC28 - Falha Favoritação de Pergunta 
+- Descrição: A pergunta não pôde ser favoritada.
+- Pré-condição: O usuário não está logado ou cadastrado na sala em que a pergunta foi feita.
+- Pós-condição: O usuário receberá uma mensagem informando-o que a pergunta não pôde ser favoritada. 
+- Dados Necessários: N/A.
+
