@@ -35,3 +35,15 @@ Ocorrendo essa integração frequente, é possível visualizar problemas na inte
 |Travis CI|Ferramenta responsável por realizar a integração contínua das funcionalidades realizadas|
 
 ## 4. Política de _branches_
+
+A política de branches seguirá o esquema a seguir:
+
+![Política de Branches](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/politica-branches.png)
+
+Primeiramente, haverão dois repositórios: o primeiro é o repositório oficial do projeto, que será mantido pela equipe de gestão; já o segundo é o repositório que será utilizado pela equipe de desenvolvimento, que será criado a partir de um _fork_ do repositório oficial. Além destes repositórios, cada membro da equipe terá um repositório local do projeto.
+
+A política de branches que será utilizada no decorrer do projeto seguirá o modelo descrito na imagem acima: para cada funcionalidade a ser implementada será criada uma _branch_ a partir da _branch master_, que estará em constante atualização com a _branch master_ do repositório _fork_. 
+
+Assim que cada funcionalidade for completada, será aberto um _pull request_ (feito pela equipe de desenvolvimento) da branch correspondente à funcionalidade para a branch devel, para que esta seja aprovada. Caso esta seja de fato aprovada, será aberto outro _pull request_ (por parte da equipe de gestão) a partir da _branch devel_ do repositório _fork_ para a _branch devel_ do repositório oficial, para que as funcionalidades implementadas sejam integradas ao repositório oficial.
+
+O servidor de integração contínua estará funcionando em cima da _branch master_ do repositório oficial. Ao fim de cada iteração, é realizado um _merge_ da _branch devel_ do repositório oficial para a _branch master_ e então será realizado o processo de integração contínua do projeto, e caso a _build_ verificada estiver passando, é realizado um _pull_ da _branch master_ do repositório _fork_ em cima da _branch master_ do repositório oficial, para que a _branch master_ do repositório _fork_ esteja em sincronia com o que já foi implementado até o momento e que não ocorram conflitos. E juntamente com a atualização da _branch master_ do repositório _fork_ a _branch devel_ será atualizada com a _branch master_ deste mesmo repositório, para que as próximas funcionalidades a serem implementadas tenham sempre o projeto mais atualizado possível.
