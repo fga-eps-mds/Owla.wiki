@@ -134,7 +134,7 @@ Usado somente por administradores, essa ferramente permite que o administrador d
 Usada exclusivamente por usuários, essa funcionalidade permite que seja adicionado a pergunta um sinal indicando que a pergunta está fora do contexto atual da disciplina, sendo que muitos desses sinais podem indicar ao usuário perguntas fora de contexto. 
 
 ####4.2.10 Favoritar Pergunta
-Usada exclusivamente por usuários, essa funcionalidade permite que o usuário que desejar  adicione um sinal positivo a uma pergunta, quanto mais a pergunta for favoritada, mais ela sobre na lista de perguntas de um determinado tópico de aula.
+Usada exclusivamente por usuários, essa funcionalidade permite que o usuário que desejar  adicione um sinal positivo a uma pergunta, quanto mais a pergunta for favoritada, mais subirá na lista de perguntas de um determinado tópico de aula.
 
 ####4.2.11 Manter _Tags_
 Usada  por usuários e administradores, as tags ajudam a definir o tema da pergunta podendo posteriormente tanto os usuários como os administradores pesquisarem perguntas feitas pelas tags adicionadas nas mesmas.
