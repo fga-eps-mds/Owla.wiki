@@ -14,6 +14,7 @@
 |  31/08/2016 | 0.8 | Casos de Uso: Manter Arquivo | Lucas Martins |
 |  31/08/2016 | 0.9 | Casos de Uso: Buscar | Lucas Martins |
 |  31/08/2016 | 1.0 | Formatação do Documento | Lucas Martins |
+|  01/09/2016 | 1.1 | Casos de Uso: Realizar Cadastro | Thalissson Melo |
 
 
 ####UC 01 – Fazer Login
