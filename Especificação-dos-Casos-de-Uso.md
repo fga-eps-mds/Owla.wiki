@@ -16,65 +16,40 @@
 |  31/08/2016 | 1.0 | Formatação do Documento | Lucas Martins |
 
 
-###UC - 01
-####1 - Fazer Login
+####UC 04 – Fazer Login
+####1. FAZER LOGIN
+####1.1 Descrição:
+Permite que o usuário cadastrado tenha acesso às informações que estão armazenadas à conta dele, como as perguntas que ele fez e os chats que ele está vinculado. Essa funcionalidade é utilizada por usuários e admnistradores. Qualquer usuário precisa de senha e login para acessar sua conta.
+####1.2 Atores:
+Usuário 
+####2 FLUXO DE EVENTOS
+####2.1 Fluxo Principal:
+ Esse caso de uso tem seu inicio no momento em que o usuário digita nos devidos campos com seu e-mail e senha.
 
+2.1.1 -  Usuário na Página inicial abre a página de login.
+2.1.2 – A pagina de login é aberta solicitando e-mail e senha já cadastrado.
+2.1.3 - o usuário nos campos de login e senha digita as informações.
+2.1.4 - O sistema valida os campos de e-mail e senha.
+2.1.5 – O usuário é redirecionado para o seu perfil.
+2.1.6 - O caso de uso se encerra.
 
-####1.1  - Descrição: 
-Permite que o usuário cadastrado tenha acesso às informações que estão armazenadas à conta
-dele, como as perguntas que ele fez e os chats que ele está vinculado. Essa funcionalidade é utilizada por usuários e
-admnistradores. Qualquer usuário precisa de senha e login para acessar sua conta.
+####2.2 Fluxo Alternativo:
+####2.2 – Fluxo de Exceções
 
-####1.2 – Fluxo de Eventos
-
-####1.2.1 – Fluxo Principal
-
-Esse caso de uso tem seu inicio no momento em que o usuário digita nos devidos campos com seu e-mail e senha.
-
-
-
-
-####1.2.1.1 -  Usuário na Página inicial abre a página de login.
-
-
-####1.2.1.2 - Na página de login o usuário clica no campo de cadastro abrindo a rota especifica.
-
-
-####1.2.1.3 - No campo de cadastro o usuário cria uma conta com e-mail e senha.
-
-
-####1.2.1.4 - Nesse Campo há a validação do cadastro.
-
-
-####1.2.1.5 - Após criada o usuário volta ao campo de login e digita sua senha e e-mail criados.
-
-
-####1.2.1.6 - O sistema valida os campos de e-mail e senha.
-
-
-####1.2.1.7 - O caso de uso se encerra.
-
-
-####1.2.2 – Fluxo de Exceções
-
-####1.2.2.1 - Validação do E-mail
-Nos campos 1.2.1.4 e 1.2.1.6 o campo e-mail é válido, o e-mail tem que possuir "@" e um servidor válido,
-nesse mesmo passo a validação é feita a nível de banco de dados buscando os dados da conta. Não validade o sistema
-volta ao começo. Não validado o sistema volta ao tópico 1.2.1.2 para o tópico 1.2.1.4 e volta ao tópico 1.2.1.5 para o
-1.2.1.6.
+####2.2.1 - Validação do E-mail
+No campo  2.1.3 campo de e-mail é validado, o e-mail tem q possuir “@” e um servidor válido, nesse mesmo passo a validação é feita a nível de banco de dados buscando os dados da conta. Não validado o sistema volta ao começo. Não validado o sistema volta ao tópico 2.1.2.
 ####2.2.2 - Validação da Senha
-Nos campos 2.1.4 e 2.1.6  o campo de senha é validade, com todas as especificações de segurança e limites.
-Não validado o sistema volta ao tópico 2.1.2 para o tópico 2.1.4 e volta ao tópico 2.1.5 para o 2.1.6.
+No campo 2.1.3 o campo de senha é validado, com base no banco de dados. Não validado o sistema volta ao tópico 2.1..
+####3 CONDIÇÕES PRÉVIAS
+####3.1. Estar cadastrado em uma sala:
+O usuário deve estar cadastrado em uma sala para ter acesso ao feed de mensagens e mantê-las.
 
-####3. Regras de Negócio
-####3.1. Validação de Informações
-Um usuário é obrigado a possuir um e-mail e uma senha para logar com esse e-mail.
+####3 CONDIÇÕES PRÉVIAS
+####3.1. Possuir um login
+Um usuário é obrigado a possuir um e-mail e uma senha para logar no seu perfil. 
 
-####4– Pré condições
-####4.1 – Login do Usuário	
-O usuário tem que estar logado para utilizar todos os recursos do software.
-####5 – Pós condições
-####5.1 – Recuperação de E-mail e senha
+####4 CONDIÇÕES POSTERIORES
+####4.1 – Recuperação de E-mail e senha
 Os usuários podem vir a ter problemas caso esqueçam login e senha.
 
 ###UC 04 - Manter Pergunta
