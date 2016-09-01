@@ -15,7 +15,7 @@
 | 31/08/2016 | 0.9 | Adicionando Caso de Uso 07 - Buscar| Matheus Joranhezon |
 | 31/08/2016 | 1.0 | Adicionando Caso de Uso 08 - Pergunta em anônimo| Matheus Joranhezon |
 | 31/08/2016 | 1.1 | Adicionando Caso de Uso 10 - Denunciar Pergunta| Matheus Joranhezon |
-| 31/08/2016 | 1.2 | Adicionando Caso de Uso 11 - Favoritar Pergunta| Matheus Matheus |
+| 31/08/2016 | 1.2 | Adicionando Caso de Uso 11 - Favoritar Pergunta| Matheus Richard |
 ###Caso de Uso 01 - Realizar _Login_
 ####TC01 - Usuário Válido
 - Descrição: O sistema verifica que os dados de _login_ inseridos existem no banco de dados.
