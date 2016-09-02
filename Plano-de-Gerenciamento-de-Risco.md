@@ -10,7 +10,6 @@
 ------------------------------------
 
 * [1. Objetivo](#1-objetivo)
-
 * [2. Definição de Probabilidade e Impacto dos Riscos](#2-definição-de-probabilidade-e-impacto-dos-riscos)
 * [3. Técnicas para o Planejamento de Resposta ao Risco](#3-técnicas-para-o-planejamento-de-resposta-ao-risco)
 * [4. Identificação dos riscos](#4-identificação-dos-riscos)
