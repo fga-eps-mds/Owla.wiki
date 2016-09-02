@@ -11,10 +11,18 @@
 
 * [1. Objetivo](#1-objetivo)
 
+* [2. Definição de Probabilidade e Impacto dos Riscos](#2-definição-de-probabilidade-e-impacto-dos-riscos)
+* [3. Técnicas para o Planejamento de Resposta ao Risco](#3-técnicas-para-o-planejamento-de-resposta-ao-risco)
+* [4. Identificação dos riscos](#4-identificação-dos-riscos)
+
+------------------------------------
+
+## 1. Objetivo
+
 O seguinte documento tem por objetivo esclarecer o tratamento dado para os riscos dentro do projeto do Owla, identificando os principais acontecimentos que podem impactar negativamente no andamento do desenvolvimento.
 Dessa forma, é de entendimento da equipe que o papel dos gestores do projeto é evitar eventos cujo impacto sejam negativos na aplicação e aproveitar eventos imprevistos que podem ser de auxílio ao produto.
 
-* [2. Definição de Probabilidade e Impacto dos Riscos](#2-definição-de-probabilidade-e-impacto-dos-riscos)
+## 2. Definição de Probabilidade e Impacto dos Riscos
 
 A probabilidade da ocorrência do risco acontecer ao projeto foi dividida em cinco níveis, como mostra a tabela abaixo:
 
@@ -25,15 +33,6 @@ A probabilidade da ocorrência do risco acontecer ao projeto foi dividida em cin
 |Média|razoável chance de ocorrer, necessitando de acompanhamento do risco e pondo em práticas ações preventivas.|41-60|
 |Alta|chances alarmantes de ocorrência, necessitando de acompanhamento constante e ações preventivas e mitigadoras.|61-80|
 |Muito alta|evento quase certo de ocorrer. Necessita de acompanhamento urgente e todo o tipo de tratamento possível|81-100|
-
-* [3. Técnicas para o Planejamento de Resposta ao Risco](#3-técnicas-para-o-planejamento-de-resposta-ao-risco)
-* [4. Identificação dos riscos](#4-identificação-dos-riscos)
-
-------------------------------------
-
-## 1. Objetivo
-
-## 2. Definição de Probabilidade e Impacto dos Riscos
 
 ## 3. Técnicas para o Planejamento de Resposta ao Risco
 
