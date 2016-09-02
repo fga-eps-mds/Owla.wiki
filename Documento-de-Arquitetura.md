@@ -25,6 +25,7 @@
 | 29/08/2016 | 1.9 | Editando "7 - Qualidade" | Álax Alves |
 | 30/08/2016 | 2.0 | Editando "4 - Especificação de Casos de Uso" | Thalisson Barreto |
 | 31/08/2016 | 2.1 | Editando "4 - Especificação de Casos de Uso" | Álax Alves|
+| 02/09/2016 | 2.2 |  Correções ortográficas em todo o documento | Álax Alves|
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -38,10 +39,10 @@
 ------------------------------------
 
 ### 1. Introdução
-O objetivo desse documento é apresentar e detalhar a arquitetura que será utilizada na plataforma _Owla_. Dessa maneira, visa-se atingir um entendimento mútuo entre os desenvolvedores do projeto, de forma que seja entendida a estrutura utilizada para desenvolver o software, além das consequências que a escolha de tal arquitetura implica.
+O objetivo desse documento é apresentar e detalhar a arquitetura que será utilizada na plataforma _Owla_. Dessa maneira, visa-se atingir um entendimento mútuo entre os desenvolvedores do projeto, de forma que seja entendida a estrutura utilizada para desenvolver o _software_, além das consequências que a escolha de tal arquitetura implica.
 
 #### 1.1. Finalidade
-Este documento visa estabelecer de forma clara as especificidades sobre as decisões arquiteturais para que as consequências diminuam os riscos e que todo o time consiga evoluir e manter o software. O desenvolvedor pode ler esse documento e ter uma visão geral de como esse software está estruturado, além de uma visão dos casos de uso.
+Este documento visa estabelecer de forma clara as especificidades sobre as decisões arquiteturais para que as consequências diminuam os riscos e que todo o time consiga evoluir e manter o _software_. O desenvolvedor pode ler esse documento e ter uma visão geral de como esse software está estruturado, além de uma visão dos casos de uso.
 
 #### 1.2. Escopo
 O _Owla_ é um _software_ projetado para a otimização do processo ensino-aprendizagem. Este documento especificará a arquitetura utilizada no projeto, visando uma padronização para as decisões que serão tomadas durante o desenvolvimento da plataforma, de forma a maximizar, assim, a objetividade do desenvolvimento.
@@ -57,7 +58,7 @@ A estrutura do documento é:
 * Visão Lógica
 
 ### 2. Representação da Arquitetura
-No modelo arquitetural adotado pelo framework Rails, no caso MVC (_Model-View-Controller_), existem três partes, ou camadas, que o compõem:
+No modelo arquitetural adotado pelo _framework_ _Rails_, no caso MVC (_Model-View-Controller_), existem três partes, ou camadas, que o compõem:
 
 1. _MODEL_: Contém dados ou Informações sobre a aplicação, além do estado da mesma, juntamente com as regras do negócio;
 
@@ -74,7 +75,7 @@ No modelo arquitetural adotado pelo framework Rails, no caso MVC (_Model-View-Co
 
 
 ### 3. Metas e Restrições de Arquitetura
-Ao se usar a filosofia do Rails, temos diversos “princípios” que se aplicam ao sistema:
+Ao se usar a filosofia do _Rails_, temos diversos “princípios” que se aplicam ao sistema:
 
 - _DRY_ (Don't Repeat Yourself”):  A expressão sugere que escrever o mesmo código diversas vezes é algo ruim. Esse conceito é o que está por trás da técnica de desenvolvimento de escrever uma porção de código apenas uma vez e se necessário reaproveitar essa porção. De modo que possibilita uma economia de esforço e também de tempo além de facilitar a manutenção do código e evitar que exista o problema de lógica duplicada.
 
@@ -90,7 +91,7 @@ Dentro de Segurança, objetiva-se que aplicação deva oferecer certa segurança
 
 A aplicação se propõe a ficar disponível 7 dias da semana, 24 horas por dia, sendo possível acessar  suas funcionalidades a qualquer momento que o for solicitado. Respeitando certo tempo limite para a execução de suas requisições.
 
-A arquitetura MVC facilita a manutenibilidade de código, estabelecendo padrões, que possibilita a possível inclusão de novas funcionalidades e correções.
+A arquitetura _MVC_ facilita a manutenibilidade de código, estabelecendo padrões, que possibilita a possível inclusão de novas funcionalidades e correções.
 
 Objetiva-se também que a aplicação deva ser capaz de rodar em diversas plataformas.
 
