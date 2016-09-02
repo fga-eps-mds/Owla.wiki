@@ -98,7 +98,7 @@ Objetiva-se também que a aplicação deva ser capaz de rodar em diversas plataf
 
 #### 4.1. Atores
 
-####4.1.1 Usuário
+####4.1.1 Estudante
 Esse ator representa o usuário padrão que irá acessar o sistema, tendo algumas restrições de permissão.
 
 ####4.1.2 Administrador
@@ -107,37 +107,37 @@ Esse ator representa o usuário que possui as permissões que o usuário padrão
 #### 4.2 Especificação de Casos de Uso
 
 ####4.2.1 Realizar Cadastro
-Essa função permite que um usuário afilie-se à plataforma, de maneira que seus dados serão guardados no banco de dados no sistema. Isso permite que o usuário salve suas informações relevantes, como os chats de matérias que ele está participando.
+Essa função permite que um estudante afilie-se à plataforma, de maneira que seus dados serão guardados no banco de dados no sistema. Isso permite que o estudante salve suas informações relevantes, como os chats de matérias que ele está participando.
 
 ####4.2.2 Realizar Login 
-Tem como objetivo permitir que o usuário cadastrado tenha acesso às informações que estão armazenadas à conta dele, como as perguntas que ele fez e os chats que ele está vinculado. Essa funcionalidade é utilizada por usuários e admnistradores.
+Tem como objetivo permitir que o estudante cadastrado tenha acesso às informações que estão armazenadas à conta dele, como as perguntas que ele fez e os chats que ele está vinculado. Essa funcionalidade é utilizada por usuários e administradores.
 
 ####4.2.3 Manter Sala
-Essa funcionalidade permite que o usuário crie uma sala relacionada à um tópico do qual ele gostaria de discutir. Além disso, esse usuário tem o poder de editar as especificações da sala, como seu nome. O usuário que criou a sala, assim como o admnistrador geral, possuem o poder de excluir tal sala. Essa funcionalidade é utilizada por usuários e administradores.
+Essa funcionalidade permite que o estudante crie uma sala relacionada à um tópico do qual ele gostaria de discutir. Além disso, ele tem o poder de editar as especificações da sala, como seu nome. O estudante que criou a sala, assim como o administrador geral, possuem o poder de excluir tal sala. Essa funcionalidade pode ser utilizada por estudantes e administradores.
 
 ####4.2.4 Manter Pergunta
-Essa funcionalidade tem como objetivo a criação, edição e exclusão de uma pergunta. A pergunta pode ser feita por qualquer usuário cadastrado em qualquer sala que ele faça parte. Pode ser utilizada por usuários e administradores.
+Essa funcionalidade tem como objetivo a criação, edição e exclusão de uma pergunta. A pergunta pode ser feita por qualquer estudante cadastrado em qualquer sala que ele faça parte. Pode ser utilizada por estudantes e administradores.
 
 ####4.2.5 Manter Arquivo
-Utilizada por usuários e administradores, essa funcionalidade tem como objetivo a criação, edição e exclusão de um arquivo. Dessa maneira, os usuários são capazes de compartilhar arquivos que sejam relevantes para o tópico sendo discutido no chat.
+Utilizada por estudantes e administradores, essa funcionalidade tem como objetivo a criação, edição e exclusão de um arquivo. Dessa maneira, os estudantes são capazes de compartilhar arquivos que sejam relevantes para o tópico sendo discutido no chat.
 
 ####4.2.6 Buscar
-Essa funcionalidade é destinada para usuários e administradores, que poderão utiliza-la para procurar por salas de tópicos que sejam de seu interesse por meio do uso de palavras chaves.
+Essa funcionalidade é destinada para estudantes e administradores, que poderão utiliza-la para procurar por salas de tópicos que sejam de seu interesse por meio do uso de palavras chaves.
 
 ####4.2.7 Perguntar em Anônimo
-Usada somente por usuários essa funcionalidade permite que os alunos façam suas perguntas de forma a manter o anonimato, este modo é uma escolha de quem quiser perguntar e apesar de ser anonimo para todos os outros usuários, o administrador pode ver quem fez a pergunta.
+Usada somente por estudantes, essa funcionalidade permite que os alunos façam suas perguntas de forma a manter o anonimato, este modo é uma escolha de quem quiser perguntar e apesar de ser anonimo para todos os outros estudantes, o administrador pode ver quem fez a pergunta.
 
 ####4.2.8 Banir Usuários
-Usado somente por administradores, essa ferramente permite que o administrador da sala retire qualquer usuário da sala diretamente
+Usado somente por administradores, essa ferramente permite que o administrador da sala retire qualquer estudante da sala diretamente.
 
 ####4.2.9 Denunciar Pergunta
-Usada exclusivamente por usuários, essa funcionalidade permite que seja adicionado a pergunta um sinal indicando que a pergunta está fora do contexto atual da disciplina, sendo que muitos desses sinais podem indicar ao usuário perguntas fora de contexto. 
+Usada exclusivamente por estudantes, essa funcionalidade permite que seja adicionado a pergunta um sinal indicando que a pergunta está fora do contexto atual da disciplina, sendo que muitos desses sinais podem indicar ao estudante perguntas fora de contexto. 
 
 ####4.2.10 Favoritar Pergunta
-Usada exclusivamente por usuários, essa funcionalidade permite que o usuário que desejar  adicione um sinal positivo a uma pergunta, quanto mais a pergunta for favoritada, mais subirá na lista de perguntas de um determinado tópico de aula.
+Usada exclusivamente por estudantes, essa funcionalidade permite que o estudante que desejar  adicione um sinal positivo a uma pergunta, quanto mais a pergunta for favoritada, mais subirá na lista de perguntas de um determinado tópico de aula.
 
 ####4.2.11 Manter _Tags_
-Usada  por usuários e administradores, as tags ajudam a definir o tema da pergunta podendo posteriormente tanto os usuários como os administradores pesquisarem perguntas feitas pelas tags adicionadas nas mesmas.
+Usada  por estudantes e administradores, as _tags_ ajudam a definir o tema da pergunta podendo posteriormente tanto os estudantes como os administradores pesquisarem perguntas feitas pelas _tags_ adicionadas nas mesmas.
 
 ### 5. Visão Lógica
 
@@ -154,26 +154,26 @@ O diagrama de pacote do projeto é dividido da seguinte maneira:
 
 #### 5.2. Pacotes de Design Significativos no Ponto de Vista da Arquitetura
 
-#### 5.2.1 View(Visão)
-A view é responsável pela interação do usuário com o sistema, ou seja, com o backend do sistema. Por exemplo, a página principal da aplicação Owla será localizada na pasta View. Por uma padronização do rails, cada view é feita de maneira equivalente à uma model, que estará localizado na pasta Model.
+#### 5.2.1 _View_(Visão)
+A _view_ é responsável pela interação do estudante com o sistema, ou seja, com o _backend_ do sistema. Por exemplo, a página principal da aplicação Owla será localizada na pasta _View_. Por uma padronização do _rails_, cada _view_ é feita de maneira equivalente à uma _model_, que estará localizado na pasta _Model_.
 
-#### 5.2.2 Model(Modelo)
-Essa pasta tem como objetivo a abstração das entidades do mundo real utilizadas na plataforma. Por exemplo, um usuário no Owla deverá possuir inúmeros campos obrigatórios, como  nome e idade. Dessa maneira, essa pasta é responsável por armazenar uma entidade que faz a representação desse usuário no sistema. Essa pasta também é responsável pela comunicação com o banco de dados.
+#### 5.2.2 _Model_(Modelo)
+Essa pasta tem como objetivo a abstração das entidades do mundo real utilizadas na plataforma. Por exemplo, um usuário no Owla deverá possuir inúmeros campos obrigatórios, como  nome e idade. Dessa maneira, essa pasta é responsável por armazenar uma entidade que faz a representação desse estudante no sistema. Essa pasta também é responsável pela comunicação com o banco de dados.
 
-#### 5.2.3 Controller(Controladora)
-Essa pasta tem como objetivo fazer a conexão entre a view e a model, de maneira que são utilizados métodos para fazer tal interação. Por exemplo, um login é realizado na view, passando pelo método correspondente à tal ação na controller e finalmente chegando até a model, que fará a conexão com o banco de dados. Por padrão, cada controladora tem o padrão "_controller" no final do arquivo.
+#### 5.2.3 _Controller_(Controladora)
+Essa pasta tem como objetivo fazer a conexão entre a _view_ e a _model_, de maneira que são utilizados métodos para fazer tal interação. Por exemplo, um login é realizado na _view_, passando pelo método correspondente à tal ação na _controller_ e finalmente chegando até a _model_, que fará a conexão com o banco de dados. Por padrão, cada controladora tem o padrão "_controller_" no final do arquivo.
 
-#### 5.2.4 Database(Banco de Dados)
+#### 5.2.4 _Database_(Banco de Dados)
 
-Contém salvo as informações de todos os usuarios do software bem como as perguntas e respostas deles que serão utilizadas em algum momento, esse diretório não chega a ser utilizado pelo framework. O database contém as migrations, que controlam o versionamento do banco de dados atualizando as questões e  respostas, novos usuários e usuários excluidos. Durante o processo de desenvolvimento o database é muito importante pois armazena tudo que acontece na aplicação.
+Contém salvo as informações de todos os usuários do software bem como as perguntas e respostas deles que serão utilizadas em algum momento, esse diretório não chega a ser utilizado pelo _framework_. O _database_ contém as _migrations_, que controlam o versionamento do banco de dados atualizando as questões e  respostas, novos usuários e usuários excluídos. Durante o processo de desenvolvimento o _database_ é muito importante pois armazena tudo que acontece na aplicação.
 
-#### 5.2.5 Test(Teste)
+#### 5.2.5 _Test_(Teste)
 
-Contém arquivos de teste que serão usados em todo programa para realizar testes de aplicação e de controles de aplicação como os testes no login para ter certeza de que nenhum usuário será cadastrado incorretamente, testes nas perguntas e respostas para evitar qualquer tipo de problema futuro e testes em todas as outras funcionalidades ligadas direta ou indiretamente aos usuários.  
+Contém arquivos de teste que serão usados em todo programa para realizar testes de aplicação e de controles de aplicação como os testes no _login_ para ter certeza de que nenhum usuário será cadastrado incorretamente, testes nas perguntas e respostas para evitar qualquer tipo de problema futuro e testes em todas as outras funcionalidades ligadas direta ou indiretamente aos usuários.  
 
 ### 6. Tamanho e Desempenho
 
-A aplicação Owla objetiva atingir positivamente o maior número possível de usuários. De maneira que isso envolve diversos fatores como bom desempenho e rapidez no sistema, assim a construção do _software_ visa ser otimimzada para atender tais expectativas.
+A aplicação Owla objetiva atingir positivamente o maior número possível de estudantes. De maneira que isso envolve diversos fatores como bom desempenho e rapidez no sistema, assim a construção do _software_ visa ser otimizada para atender tais expectativas.
 
 ### 7. Qualidade
 
