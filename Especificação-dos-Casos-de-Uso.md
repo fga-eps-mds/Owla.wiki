@@ -15,18 +15,19 @@
 |  31/08/2016 | 0.9 | Casos de Uso: Buscar | Lucas Martins |
 |  31/08/2016 | 1.0 | Formatação do Documento | Lucas Martins |
 |  01/09/2016 | 1.1 | Casos de Uso: Realizar Cadastro | Thalissson Melo |
-|  01/09/2016 | 1.1 | Casos de Uso: Manter Sala | Thalissson Melo |
+|  01/09/2016 | 1.2 | Casos de Uso: Manter Sala | Thalissson Melo |
+|  01/09/2016 | 1.3 | Correções Gerais no Documento | Matheus Richard |
 
 
 ####UC 01 – Fazer Login
 ####1. FAZER LOGIN
 ####1.1 Descrição:
-Permite que o usuário cadastrado tenha acesso às informações que estão armazenadas à conta dele, como as perguntas que ele fez e os chats que ele está vinculado. Essa funcionalidade é utilizada por usuários e admnistradores. Qualquer usuário precisa de senha e login para acessar sua conta.
+Permite que o usuário cadastrado tenha acesso às informações que estão armazenadas à conta dele, como as perguntas que ele fez e os chats que ele está vinculado. Essa funcionalidade é utilizada por usuários e administradores. Qualquer usuário precisa de senha e _e-mail_ para acessar sua conta.
 ####1.2 Atores:
 Usuário 
-####2 FLUXO DE EVENTOS
+####2. FLUXO DE EVENTOS
 ####2.1 Fluxo Principal:
- Esse caso de uso tem seu inicio no momento em que o usuário digita nos devidos campos com seu e-mail e senha.
+ Esse caso de uso tem seu início no momento em que o usuário digita nos devidos campos com seu e-mail e senha.
 
 2.1.1 -  Usuário na Página inicial abre a página de login.
 2.1.2 – A pagina de login é aberta solicitando e-mail e senha já cadastrado.
@@ -39,18 +40,18 @@ Usuário
 ####2.2 – Fluxo de Exceções
 
 ####2.2.1 - Validação do E-mail
-No campo  2.1.3 campo de e-mail é validado, o e-mail tem q possuir “@” e um servidor válido, nesse mesmo passo a validação é feita a nível de banco de dados buscando os dados da conta. Não validado o sistema volta ao começo. Não validado o sistema volta ao tópico 2.1.2.
+No campo  2.1.3 campo de e-mail é validado, o e-mail tem que possuir “@” e um servidor válido, nesse mesmo passo a validação é feita a nível de banco de dados buscando os dados da conta. Não validado o sistema volta ao tópico 2.1.2.
 ####2.2.2 - Validação da Senha
-No campo 2.1.3 o campo de senha é validado, com base no banco de dados. Não validado o sistema volta ao tópico 2.1..
-####3 CONDIÇÕES PRÉVIAS
+No campo 2.1.3 o campo de senha é validado, com base no banco de dados. Não validado o sistema volta ao tópico 2.1.
+####3. CONDIÇÕES PRÉVIAS
 ####3.1. Estar cadastrado em uma sala:
-O usuário deve estar cadastrado em uma sala para ter acesso ao feed de mensagens e mantê-las.
+O usuário deve estar cadastrado em uma sala para ter acesso ao _feed_ de mensagens e mantê-las.
 
-####3 CONDIÇÕES PRÉVIAS
+####3. CONDIÇÕES PRÉVIAS
 ####3.1. Possuir um login
 Um usuário é obrigado a possuir um e-mail e uma senha para logar no seu perfil. 
 
-####4 CONDIÇÕES POSTERIORES
+####4. CONDIÇÕES POSTERIORES
 ####4.1 – Recuperação de E-mail e senha
 Os usuários podem vir a ter problemas caso esqueçam login e senha.
 
@@ -59,29 +60,29 @@ Os usuários podem vir a ter problemas caso esqueçam login e senha.
 ####1. MANTER PERGUNTA
 
 ####1.1 Descrição:
-Este caso de uso é executado por um usuário que esteja cadastrado em alguma sala. Nele, pode-se criar, visualizar, atualizar ou excluir uma pergunta.
+Este caso de uso é executado por um usuário que esteja cadastrado em alguma sala. Nele pode-se criar, visualizar, atualizar ou excluir uma pergunta.
 
 ####1.2 Atores:
 - Usuário
 
-####2 FLUXO DE EVENTOS
+####2. FLUXO DE EVENTOS
 
 ####2.1 Fluxo Principal: 
-Este caso de uso se inicia assim que um usuário entra em uma sala. Nela, é possível escrever uma nova pergunta, editar e/ou deletar uma pergunta previamente realizada pelo usuário, além de visualizar todas as suas perguntas no feed.
+Este caso de uso se inicia assim que um usuário entra em uma sala. Nela é possível escrever uma nova pergunta, editar e/ou deletar uma pergunta previamente realizada pelo usuário, além de visualizar todas as suas perguntas no _feed_.
 
-1. O usuário entra em uma sala
+1. O usuário entra em uma sala.
 
 2. O _feed_ onde o usuário pode visualizar as perguntas feitas por ele ou por outros usuários é renderizado.
 
-3. O usuário clica na barra de edição de texto para escrever uma pergunta
+3. O usuário clica na barra de edição de texto para escrever uma pergunta.
 
-4. O usuário escreve a nova pergunta
+4. O usuário escreve a nova pergunta.
 
-5. O usuário clica no botão 'Enviar Pergunta'
+5. O usuário clica no botão 'Enviar Pergunta'.
 
-6. A pergunta é enviada ao feed
+6. A pergunta é enviada ao _feed_.
 
-7. Ao clicar na pergunta enviada ao feed as seguintes opções aparecem para o usuário:
+7. Ao clicar na pergunta enviada ao _feed_ as seguintes opções aparecem para o usuário:
 
 	1. Editar Pergunta [FA_01]
 
@@ -95,30 +96,30 @@ Este caso de uso se inicia assim que um usuário entra em uma sala. Nela, é pos
 
 ####FA_01 – Editar Pergunta
 
-1. O usuário clica na opção 'Editar Pergunta'
+1. O usuário clica na opção 'Editar Pergunta'.
 
-2. A pergunta aparece na barra de edição de texto, editável
+2. A pergunta aparece na barra de edição de texto, editável.
 
-3. O usuário altera a pergunta como desejar
+3. O usuário altera a pergunta como desejar.
 
-4. O usuário clica no botão 'Enviar Pergunta'
+4. O usuário clica no botão 'Enviar Pergunta'.
 
-5. A nova pergunta é enviada ao feed
+5. A nova pergunta é enviada ao _feed_.
 
-6. O sistema prossegue para o passo 8 do Fluxo Principal
+6. O sistema prossegue para o Passo 8 do Fluxo Principal.
 
 ####FA_02 – Deletar Pergunta
 
-1. O usuário clica na opção 'Excluir Pergunta'
+1. O usuário clica na opção 'Excluir Pergunta'.
 
-2. A pergunta é excluída do feed
+2. A pergunta é excluída do _feed_.
 
-3. O sistema prossegue para o passo 8 do Fluxo Principal
+3. O sistema prossegue para o passo 8 do Fluxo Principal.
 
-####3 CONDIÇÕES PRÉVIAS
+####3. CONDIÇÕES PRÉVIAS
 
 ####3.1. Estar cadastrado em uma sala:
-O usuário deve estar cadastrado em uma sala para ter acesso ao feed de mensagens e mantê-las.
+O usuário deve estar cadastrado em uma sala para ter acesso ao _feed_ de mensagens e mantê-las.
 
 ####4 CONDIÇÕES POSTERIORES
 
@@ -138,22 +139,22 @@ Descrição: Este caso de uso se inicia quando o usuário deseja anexar um arqui
 ####1.2 Atores:
 - Usuário
 
-####2 FLUXO DE EVENTOS
+####2. FLUXO DE EVENTOS
 
 ####2.1 Fluxo Principal: 
-Este caso de uso se inicia quando o usuário deseja anexar um arquivo a uma pergunta e enviá-la para o feed
+Este caso de uso se inicia quando o usuário deseja anexar um arquivo a uma pergunta e enviá-la para o _feed_
 
-1. O usuário clica no botão 'Anexar Arquivo'
+1. O usuário clica no botão 'Anexar Arquivo'.
 
-2. Surge uma janela para escolha de arquivo
+2. Surge uma janela para escolha de arquivo.
 
-3. O usuário seleciona o arquivo desejado
+3. O usuário seleciona o arquivo desejado.
 
-4. O arquivo selecionado é carregado
+4. O arquivo selecionado é carregado.
 
-5. Ao fim do upload o usuário clica no botão 'Enviar mensagem'
+5. Ao fim do upload o usuário clica no botão 'Enviar mensagem'.
 
-6. O arquivo é anexado à mensagem e postado no feed
+6. O arquivo é anexado à mensagem e postado no feed.
 
 7. Ao clicar ao arquivo postado no feed o usuário pode:
 
@@ -169,44 +170,44 @@ Este caso de uso se inicia quando o usuário deseja anexar um arquivo a uma perg
 
 ####FA_01 – Visualizar arquivo
 
-1. Ao clicar na opção 'Visualizar Arquivo', o arquivo é carregado
+1. Ao clicar na opção 'Visualizar Arquivo', o arquivo é carregado.
 
-2. O arquivo é aberto para leitura do usuário
+2. O arquivo é aberto para leitura do usuário.
 
-3. Ao fechar o arquivo o usuário é redirecionado ao feed
-
-4. O caso de uso se encerra
-
-####FA_02 – Alterar arquivo
-
-1. Surge uma janela de seleção de arquivo
-
-2. O usuário escolhe o arquivo que irá substituir o antigo
-
-3. O arquivo selecionado é carregado
-
-4. Ao fim do upload o arquivo substitui o que anteriormente estava anexado à pergunta
-
-5. O usuário é redirecionado ao feed
-
-6. O caso de uso se encerra
-
-####FA_03 – Excluir arquivo
-
-1. Uma mensagem surge questionando se o usuário realmente deseja excluir o arquivo
-
-2. Caso o usuário confirme, o arquivo é excluído da mensagem
-
-3. O usuário é redirecionado ao feed 
+3. Ao fechar o arquivo o usuário é redirecionado ao feed.
 
 4. O caso de uso se encerra.
 
-####3 CONDIÇÕES PRÉVIAS
+####FA_02 – Alterar arquivo
+
+1. Surge uma janela de seleção de arquivo.
+
+2. O usuário escolhe o arquivo que irá substituir o antigo.
+
+3. O arquivo selecionado é carregado.
+
+4. Ao fim do upload o arquivo substitui o que anteriormente estava anexado à pergunta.
+
+5. O usuário é redirecionado ao feed.
+
+6. O caso de uso se encerra.
+
+####FA_03 – Excluir arquivo
+
+1. Uma mensagem surge questionando se o usuário realmente deseja excluir o arquivo.
+
+2. Caso o usuário confirme, o arquivo é excluído da mensagem.
+
+3. O usuário é redirecionado ao feed.
+
+4. O caso de uso se encerra.
+
+####3. CONDIÇÕES PRÉVIAS
 
 ####3.1. Estar cadastrado em uma sala:
 O usuário deve estar cadastrado em uma sala para fazer uma pergunta e anexar um arquivo a ela.
 
-####4 CONDIÇÕES POSTERIORES
+####4. CONDIÇÕES POSTERIORES
 
 ####4.1. Redirecionar ao _feed_ de mensagens
 Ao final do caso de uso o usuário é redirecionado ao feed de mensagens
@@ -221,23 +222,23 @@ Descrição: ste caso de uso tem como objetivo a busca por salas cujos tópicos 
 ####1.2 Atores:
 - Usuário
 
-####2 FLUXO DE EVENTOS
+####2. FLUXO DE EVENTOS
 
 ####2.1 Fluxo Principal: 
 
 Este caso de uso se inicia quando um usuário deseja buscar uma sala/pergunta por meio de palavras-chave
 
-1. Na página principal do Owla ou dentro de uma sala existe um campo para pesquisa. O usuário clica neste campo
+1. Na página principal do Owla ou dentro de uma sala existe um campo para pesquisa. O usuário clica neste campo.
 
-2. O usuário escreve as palavras-chave no campo para pesquisa
+2. O usuário escreve as palavras-chave no campo para pesquisa.
 
-3. O usuário clica no botão 'buscar'
+3. O usuário clica no botão 'buscar'.
 
-4. O sistema pesquisa pelas palavras-chave[FE_01]
+4. O sistema pesquisa pelas palavras-chave[FE_01].
 
-5. Uma lista com as salas/perguntas que contém as palavras-chave são mostradas ao usuários
+5. Uma lista com as salas/perguntas que contém as palavras-chave são mostradas ao usuários.
 
-6. O caso de uso se encerra
+6. O caso de uso se encerra.
 
 ####2.2 Fluxo de Exceção:
 
@@ -245,7 +246,7 @@ Este caso de uso se inicia quando um usuário deseja buscar uma sala/pergunta po
 
 O sistema verifica se as palavras-chave não constam na base de dados. O sistema retorna ao passo 2 do Fluxo Principal.
 
-####3 CONDIÇÕES PRÉVIAS
+####3. CONDIÇÕES PRÉVIAS
 
 ####3.1. Realizar Login
 Para pesquisar uma sala o usuário deve efetuar um login no sistema.
@@ -253,7 +254,7 @@ Para pesquisar uma sala o usuário deve efetuar um login no sistema.
 ####3.2. Estar cadastrado em uma sala
 Para pesquisar uma pergunta p usuário deve estar cadastrado em uma sala.
 
-####4 CONDIÇÕES POSTERIORES
+####4. CONDIÇÕES POSTERIORES
 
 ####4.1. Redirecionar a uma lista de resultados
 O usuário é redirecionado para uma página com salas/perguntas relacionadas às palavras-chave pesquisadas 
@@ -268,7 +269,7 @@ O caso de uso da Pergunta Anônima visa atender os usuários que pretendem fazer
 ####1.2 Atores:
 - Usuário
 
-####2 FLUXO DE EVENTOS
+####2. FLUXO DE EVENTOS
 
 ####2.1 Fluxo Principal: 
 Esse caso de uso é opcional ao usuário, sendo que se selecionada essa opção:
@@ -305,7 +306,7 @@ Esse caso de uso é opcional ao usuário, sendo que se selecionada essa opção:
 
 3. Encerra-se o caso de uso.
 
-####3 CONDIÇÕES PRÉVIAS
+####3. CONDIÇÕES PRÉVIAS
 
 ####3.1. Realizar _Login_:
 Para poder perguntar em anônimo o usuário deverá ter feito o _Login_ com a sua conta cadastrada.
@@ -313,7 +314,7 @@ Para poder perguntar em anônimo o usuário deverá ter feito o _Login_ com a su
 ####3.2. Cadastrar em Sala:
 Para perguntar em anônimo o usuário deve estar cadastrado em uma sala.
 
-####4 CONDIÇÕES POSTERIORES
+####4. CONDIÇÕES POSTERIORES
 
 ####4.1. Redirecionar a pergunta feita
 Encerrado o caso de uso “Perguntar em anônimo”, a aplicação irá redirecionar o usuário para a pergunta que ele fez.
@@ -328,7 +329,7 @@ Esse caso de uso só poderá ser realizado por um administrador, de maneira que 
 ####1.2 Atores:
 - Administrador
 
-####2 FLUXO DE EVENTOS
+####2. FLUXO DE EVENTOS
 
 ####2.1 Fluxo Principal: 
 Esse caso de uso é opcional, sendo é iniciado após o administrador selecionar a opção de banir usuário da sala.
@@ -341,7 +342,7 @@ Esse caso de uso é opcional, sendo é iniciado após o administrador selecionar
 
 4. Encerra-se o caso de uso.
 
-####3 CONDIÇÕES PRÉVIAS
+####3. CONDIÇÕES PRÉVIAS
 
 ####3.1. Realizar _Login_:
 Para poder banir um usuário, o administrador deverá estar previamente cadastrado e logado no sistema.
@@ -349,7 +350,7 @@ Para poder banir um usuário, o administrador deverá estar previamente cadastra
 ####3.2. Manter Sala: 
 Para banir algum usuário da sala, o administrador deverá ter criado a sala em questão.
 
-####4 CONDIÇÕES POSTERIORES
+####4. CONDIÇÕES POSTERIORES
 
 ####4.1. Redirecionar ao _feed_ de perguntas
 Ao final do caso de uso, o administrador será redirecionado para o _feed_ de perguntas da sua sala.
@@ -365,7 +366,7 @@ Esse caso de uso refere-se ao poder que possuem demais usuários de denunciar al
 - Usuário
 - Administrador
 
-####2 FLUXO DE EVENTOS
+####2. FLUXO DE EVENTOS
 
 ####2.1 Fluxo Principal: 
 Esse caso de uso é opcional, sendo que o usuário o inicia ao sinalizar na pergunta que deseja denunciar.
@@ -400,7 +401,7 @@ Esse caso de uso é opcional, sendo que o usuário o inicia ao sinalizar na perg
 
 4. Encerra-se caso de uso.
 
-####3 CONDIÇÕES PREVIAS
+####3. CONDIÇÕES PREVIAS
 
 ####3.1. Realizar _Login_
 O usuário deveŕa ter previamente feito _login_ no sistema para poder denunciar alguma pergunta.
@@ -425,7 +426,7 @@ Esse caso de uso refere-se a opção quando o usuário sinaliza as pergunta que 
 ####1.2 Atores:
 - Usuário
 
-####2 FLUXO DE EVENTOS
+####2. FLUXO DE EVENTOS
 
 ####2.1 Fluxo Principal: 
 Esse caso é opcional e se iniciará quando o usuário desejar favoritar uma pergunta.
@@ -438,7 +439,7 @@ Esse caso é opcional e se iniciará quando o usuário desejar favoritar uma per
 
 4. Encerra-se o caso de uso.
 
-####3 CONDIÇÕES PREVIAS
+####3. CONDIÇÕES PREVIAS
 
 ####3.1. Realizar _Login_
 Para favoritar uma pergunta o usuário deverá estar devidamente logado no sistema.
@@ -459,7 +460,7 @@ Esse caso de uso realizado por administradores e usuários será realizado logo 
 - Usuários
 - Administradores
 
-####2 FLUXO DE EVENTOS
+####2. FLUXO DE EVENTOS
 
 ####2.1 Fluxo Principal: 
 Esse caso de uso será iniciado após o caso de uso Realizar Pergunta.
@@ -470,7 +471,7 @@ Esse caso de uso será iniciado após o caso de uso Realizar Pergunta.
 
 3. Encerra-se o caso de uso.
 
-####3CONDIÇÕES PRÉVIAS
+####3. CONDIÇÕES PRÉVIAS
 
 ####3.1. Realizar _Login_
 Para que o usuario possa manter pergunta e manter as _tags_, deveŕa estar previamente logado no sistema.
@@ -478,17 +479,17 @@ Para que o usuario possa manter pergunta e manter as _tags_, deveŕa estar previ
 ####3.2. Manter Pergunta
 Para que sejam mantidas as _tags_, o administrador/usuário deverá manter primeiramente uma pergunta.
 
-####4 CONDIÇÕES POSTERIORES
+####4. CONDIÇÕES POSTERIORES
 
 ####4.1. Redirecionar ao _feed_ de perguntas
 Logo após mantidas a pergunta e a(s) _tag(s)_ o usuário/administrador será redirecionado para o _feed_ de perguntas da sala.
 
-####5 PONTOS DE EXTENSÃO 
+####5. PONTOS DE EXTENSÃO 
 
 ####5.1. Realizar pergunta
 Após mantidas as _tags_ o usuário terá a opção de Realizar uma nova pergunta.
 
-####UC 12 – Realizar Cadastro
+###UC 12 – Realizar Cadastro
 
 
 ####1. REALIZAR CADASTRO
@@ -500,10 +501,10 @@ Permite que usuários se cadastrem para possuir uma conta com a qual pode partic
 ####1.2 Atores:
 Usuário 
 
-####2 FLUXO DE EVENTOS
+####2. FLUXO DE EVENTOS
 
 ####2.1 Fluxo Principal:
- Esse caso de uso tem seu inicio no momento em que o usuário clica na pagina de login.
+ Esse caso de uso tem seu início no momento em que o usuário clica na pagina de login.
 
 2.1.1 -  Usuário na Página inicial abre a página de login.[FA_01]
 
@@ -525,7 +526,7 @@ Usuário
 ####FA_01 – Página de login
 1. O usuário na página inicial abre direto a pagina de cadastro.
 
-####3 CONDIÇÕES PRÉVIAS
+####3. CONDIÇÕES PRÉVIAS
 
 ####3.1. Ter um e-mail:
 
@@ -546,7 +547,7 @@ Administrador
 ####2 FLUXO DE EVENTOS
 ####2.1 Fluxo Principal:
 
- Esse caso de uso tem seu inicio no momento em que o usuário cria uma sala.
+ Esse caso de uso tem seu início no momento em que o usuário cria uma sala.
 
 2.1.1 -  O Usuário clica em criar sala na sua pagina de perfil.
 
@@ -592,7 +593,7 @@ Administrador
 
 1.  O administrador confirma a exclusão.
 
-####3 CONDIÇÕES PRÉVIAS
+####3. CONDIÇÕES PRÉVIAS
 
 ####3.1. Possuir Cadastro:
 
