@@ -18,7 +18,7 @@
 | 31/08/2016 | 1.2 | Adicionando Caso de Uso 11 - Favoritar Pergunta| Matheus Richard |
 | 01/09/2016 | 1.3 | Adicionando Caso de Uso 12 - Manter _Tag_| Matheus Richard |
 | 02/09/2016 | 1.4 | Corrigindo o Documento Como um Todo| Matheus Richard |
-| 02/09/2016 | 1.5 | Corrigindo o Documento Como um Todo| Matheus Richard |
+| 03/09/2016 | 1.5 | Corrigindo o Documento Como um Todo| Matheus Richard |
 ###Caso de Uso 01 - Realizar _Login_
 ####TC01 - Membro Válido
 - Descrição: O sistema verifica que os dados de _login_ inseridos existem no banco de dados.
