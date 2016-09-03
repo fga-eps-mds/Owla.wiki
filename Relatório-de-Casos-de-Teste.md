@@ -6,7 +6,8 @@
 | 03/09/2016 | 0.2 | Editando caso de uso 02 | Matheus Joranhezon |
 | 03/09/2016 | 0.3 | Editando caso de uso 07 | Matheus de Sousa Bernardo |
 | 03/09/2016 | 0.4 | Editando caso de uso 08 | Matheus de Sousa Bernardo |
-| 03/09/2016 | 0.2 | Editando caso de uso 03 | Matheus Joranhezon |
+| 03/09/2016 | 0.5 | Editando caso de uso 03 | Matheus Joranhezon |
+| 03/09/2016 | 0.6 | Editando caso de uso 04 | Matheus Richard |
 
 ##01 - Realizar Login
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
@@ -27,6 +28,12 @@
 | TC06 - Sala Válida | Os campos da sala foram preenchidos de maneira válida | A sala foi criada com sucesso | -------- | ------- |
 | TC07 - Sala Inválida | Os campos da sala foram preenchidas de maneira inválida | A sala não foi criada | ------ |
 | TC08 - Edição de Sala Inválida | Os campos de edição da sala foram preenchidos de maneira inválida | A sala não foi editada | ------ | ------ |
+
+##04 - Cadastrar em Sala
+| Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
+| ------------- | :-----: | ------------------ | :--------------: | ------ |
+| TC09 - Cadastrado com sucesso | Cadastro de sala com informações válidas | Cadastro bem-sucedido | ----- | ----- |
+| TC10 - Cadastrado com sucesso | Cadastro de sala com informações inválidas | Falha no cadastro | ----- | ----- |
 
 ##07 - Realizar Busca
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
