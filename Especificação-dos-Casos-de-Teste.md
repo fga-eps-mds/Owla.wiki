@@ -20,6 +20,7 @@
 | 02/09/2016 | 1.4 | Corrigindo o Documento Como um Todo| Matheus Richard |
 | 03/09/2016 | 1.5 | Corrigindo o Documento Como um Todo| Matheus Richard |
 | 03/09/2016 | 1.6 | Adicionando um caso de teste em Manter Sala | Matheus Joranhezon |
+| 03/09/2016 | 1.7 | Edição de Documento | Matheus Joranhezon |
 
 ###Caso de Uso 01 - Realizar _Login_
 
