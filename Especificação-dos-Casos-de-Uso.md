@@ -755,6 +755,7 @@ Esse caso de uso tem como funcionalidade o cadastro do membro em uma sala.
 Membro
 
 ####2. Fluxo de Eventos
+#####2.1. Fluxo Principal:
 O caso de uso se inicia quando o usuário deseja se cadastrar em uma sala.
 
 1.O usuário clica em Cadastrar em Sala.
