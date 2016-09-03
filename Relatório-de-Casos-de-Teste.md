@@ -27,7 +27,8 @@
 | TC06 - Sala Válida | A sala foi criada com os campo válidos | ------- | -------- |
 | TC07 - Sala Inválida | A sala foi criada com os campos inválidos | ----- | ------ |
 | TC08 - Edição de Sala Inválida | A sala foi editada utilizando campos inválidos | ------- | ------ |
-##Realizar Busca
+
+##07 - Realizar Busca
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
 | TC22 - Busca realizada com sucesso | Tópico pesquisado está no banco | Sistema retorna tópico pesquisado | ----- | ----- |
