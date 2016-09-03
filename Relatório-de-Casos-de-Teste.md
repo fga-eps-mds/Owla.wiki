@@ -8,6 +8,7 @@
 | 03/09/2016 | 0.4 | Editando caso de uso 08 | Matheus de Sousa Bernardo |
 | 03/09/2016 | 0.5 | Editando caso de uso 03 | Matheus Joranhezon |
 | 03/09/2016 | 0.6 | Editando caso de uso 04 | Matheus Richard |
+| 03/09/2016 | 0.7 | Editando caso de uso 05 | Matheus Richard |
 
 ##01 - Realizar Login
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
@@ -34,6 +35,16 @@
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
 | TC09 - Cadastrado com sucesso | Cadastro de sala com informações válidas | Cadastro bem-sucedido | ----- | ----- |
 | TC10 - Cadastrado com sucesso | Cadastro de sala com informações inválidas | Falha no cadastro | ----- | ----- |
+
+##05 - Manter Pergunta
+| Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
+| ------------- | :-----: | ------------------ | :--------------: | ------ |
+| TC11 - Pergunta criada com sucesso | Cadastro válido de pergunta | Cadastro bem-sucedido | ----- | ----- |
+| TC12 - Falha na criação de Pergunta |Cadastro inválido de pergunta | Falha no cadastro | ----- | ----- |
+| TC13 - Edição Feita com Sucesso | Edição válida de pergunta | Edição bem-sucedida | ----- | ----- |
+| TC14 - Falha na Edição | Edição inválida de pergunta | Falha na edição | ----- | ----- |
+| TC15 - Exclusão Feita com Sucesso | Exclusão válida de pergunta | Falha na edição | ----- | ----- |
+| TC16 - Falha na Exclusão | Exclusão inválida de pergunta | Falha na exclusão | ----- | ----- |
 
 ##07 - Realizar Busca
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
