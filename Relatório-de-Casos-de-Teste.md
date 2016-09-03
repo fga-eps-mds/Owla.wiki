@@ -6,22 +6,22 @@
 | 03/09/2016 | 0.2 | Editando caso de uso 02 | Matheus Joranhezon |
 | 03/09/2016 | 0.3 | Editando caso de uso 07 | Matheus de Sousa Bernardo |
 | 03/09/2016 | 0.4 | Editando caso de uso 08 | Matheus de Sousa Bernardo |
+| 03/09/2016 | 0.2 | Editando caso de uso 03 | Matheus Joranhezon |
 
-
-##Realizar Login
+##01 - Realizar Login
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
 | TC01 - Membro Válido | Login realizado com campos válidos | Login realizado com sucesso | ---- | ----- |
 | TC02 - Membro Inválido | Login realizado utilizando campos inválidos | Falha no Login | ------ |
 
-##Manter Membro
+##02 - Manter Membro
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
 | TC03 - Membro Cadastrado com Sucesso | Os campos para cadastro foram preenchidos de maneira válida | Membro cadastrado com sucesso | ----- | ----- |
 | TC04 - Erro no cadastro | Os campos para cadastro foram preenchidos de maneira inválida | Membro não foi cadastrado | ------ | ------ |
 | TC05 - Erro na Edição de Cadastro | Os campos para edição de um cadastro foram preenchidos de maneira válida | Membro não foi editado com sucesso | ------ | ------ |
 
-##Manter Sala
+##03 - Manter Sala
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
 | TC06 - Sala Válida | A sala foi criada com os campo válidos | ------- | -------- |
