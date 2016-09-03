@@ -21,6 +21,12 @@
 | TC04 - Erro no cadastro | Os campos para cadastro foram preenchidos de maneira inválida | Membro não foi cadastrado | ------ | ------ |
 | TC05 - Erro na Edição de Cadastro | Os campos para edição de um cadastro foram preenchidos de maneira válida | Membro não foi editado com sucesso | ------ | ------ |
 
+##Manter Sala
+| Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
+| ------------- | :-----: | ------------------ | :--------------: | ------ |
+| TC06 - Sala Válida | A sala foi criada com os campo válidos | ------- | -------- |
+| TC07 - Sala Inválida | A sala foi criada com os campos inválidos | ----- | ------ |
+| TC08 - Edição de Sala Inválida | A sala foi editada utilizando campos inválidos | ------- | ------ |
 ##Realizar Busca
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
