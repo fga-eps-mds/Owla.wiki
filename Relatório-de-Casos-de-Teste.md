@@ -9,6 +9,7 @@
 | 03/09/2016 | 0.5 | Editando caso de uso 03 | Matheus Joranhezon |
 | 03/09/2016 | 0.6 | Editando caso de uso 04 | Matheus Richard |
 | 03/09/2016 | 0.7 | Editando caso de uso 05 | Matheus Richard |
+| 03/09/2016 | 0.8 | Editando caso de uso 06 | Matheus Richard |
 
 ##01 - Realizar Login
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
@@ -45,6 +46,15 @@
 | TC14 - Falha na Edição | Edição inválida de pergunta | Falha na edição | ----- | ----- |
 | TC15 - Exclusão Feita com Sucesso | Exclusão válida de pergunta | Falha na edição | ----- | ----- |
 | TC16 - Falha na Exclusão | Exclusão inválida de pergunta | Falha na exclusão | ----- | ----- |
+
+##06 - Manter Arquivo
+| Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
+| ------------- | :-----: | ------------------ | :--------------: | ------ |
+| TC17 - Anexo de arquivo feito com sucesso | Anexo válido de arquivo | Anexo bem-sucedido | ----- | ----- |
+| TC18 - Exclusão de arquivo feito com sucesso | Exclusão válida de arquivo | Exclusão bem-sucedida | ----- | ----- |
+| TC19 - Alteração de arquivo | Alteração válida de arquivo | Alteração bem-sucedida | ----- | ----- |
+| TC20 - Falha no anexo de um arquivo | Anexo inválido de arquivo | Falha no anexo | ----- | ----- |
+| TC21 - Falha na edição de um arquivo | Edição inválida de anexo | Falha na edição | ----- | ----- |
 
 ##07 - Realizar Busca
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
