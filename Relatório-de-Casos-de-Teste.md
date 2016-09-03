@@ -10,6 +10,9 @@
 | 03/09/2016 | 0.6 | Editando caso de uso 04 | Matheus Richard |
 | 03/09/2016 | 0.7 | Editando caso de uso 05 | Matheus Richard |
 | 03/09/2016 | 0.8 | Editando caso de uso 06 | Matheus Richard |
+| 03/09/2016 | 0.9 | Editando caso de uso 09 | Lucas Martins |
+| 03/09/2016 | 1.0 | Editando caso de uso 10 | Lucas Martins |
+| 03/09/2016 | 1.1 | Editando caso de uso 11 | Lucas Martins |
 
 ##01 - Realizar Login
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
