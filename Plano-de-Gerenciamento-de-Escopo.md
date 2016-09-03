@@ -62,3 +62,5 @@ Por se tratar de um projeto ambicioso, algumas funcionalidades previstas para a 
 
 ## 9. Estrutura Analítica do Projeto
 
+![EAP](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/eap-owla.png)
+
