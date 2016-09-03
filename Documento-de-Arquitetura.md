@@ -108,36 +108,36 @@ Esse ator representa o usuário que possui as permissões que o usuário padrão
 
 #### 4.2 Especificação de Casos de Uso
 
-####4.2.1 Realizar Cadastro
-Essa função permite que uma pessoa afilie-se à plataforma, tornando-se um usuário, de maneira que seus dados serão guardados no banco de dados no sistema. Isso permite que o usuário salve suas informações relevantes, como os chats de matérias que ele está participando.
+####4.2.1 Manter Membro
+Essa função permite que uma pessoa cadastre-se na plataforma, tornando-se um membro, de maneira que seus dados serão guardados no banco de dados no sistema. Isso permite que o usuário salve suas informações relevantes, como os chats de matérias que ele está participando.
 
 ####4.2.2 Realizar Login 
-Tem como objetivo permitir que o usuário cadastrado tenha acesso às informações que estão armazenadas à conta dele, como as perguntas que ele fez e os chats que ele está vinculado. Essa funcionalidade é utilizada por membros e pelo moderador de sala.
+Tem como objetivo permitir que o membro cadastrado tenha acesso às informações que estão armazenadas à conta dele, como as perguntas que ele fez e os chats que ele está vinculado. Essa funcionalidade é utilizada por membros e pelo moderador de sala.
 
 ####4.2.3 Manter Sala
-Essa funcionalidade permite que o usuário crie uma sala relacionada à um tópico do qual ele gostaria de discutir. Além disso, ele tem o poder de editar as especificações da sala, como seu nome. O usuário que criou a sala torna-se o moderador de sala, possuindo o poder de excluir tal sala. Essa funcionalidade pode ser utilizada pelos membros e pelo moderador de sala.
+Essa funcionalidade permite que um membro crie uma sala relacionada à um tópico do qual ele gostaria de discutir. Além disso, ele tem o poder de editar as especificações da sala, como seu nome. O membro que criou a sala torna-se o moderador de sala, possuindo o poder de excluir tal sala. Essa funcionalidade pode ser utilizada pelos membros e pelo moderador de sala.
 
 ####4.2.4 Manter Pergunta
 Essa funcionalidade tem como objetivo a criação, edição e exclusão de uma pergunta. A pergunta pode ser feita por qualquer membro de sala cadastrado em qualquer sala que ele faça parte. Pode ser utilizada por membros e
 pelo moderador de sala.
 
 ####4.2.5 Manter Arquivo
-Utilizada por membros e moderadores de sala, essa funcionalidade tem como objetivo a criação, edição e exclusão de um arquivo. Dessa maneira, os usuários são capazes de compartilhar arquivos que sejam relevantes para o tópico sendo discutido no chat.
+Utilizada por membros e moderadores de sala, essa funcionalidade tem como objetivo a criação, edição e exclusão de um arquivo. Dessa maneira, os membros são capazes de compartilhar arquivos que sejam relevantes para o tópico sendo discutido no chat.
 
-####4.2.6 Buscar
+####4.2.6 Realizar Busca
 Essa funcionalidade é destinada para membros e moderadores de sala, que poderão utiliza-la para procurar por salas de tópicos que sejam de seu interesse por meio do uso de palavras chaves.
 
-####4.2.7 Perguntar em Anônimo
+####4.2.7 Perguntar em Anônimato
 Usada pelos membros e moderadores de sala, essa funcionalidade permite que os atores citados façam suas perguntas de forma a manter o anonimato, este modo é uma escolha de quem quiser perguntar e apesar de ser anonimo para todos os outros membros, o moderador pode ver quem fez a pergunta.
 
-####4.2.8 Banir Usuários
+####4.2.8 Banir Membro
 Usado somente por moderadores de sala, essa ferramente permite que o moderador da sala retire qualquer membro da sala diretamente.
 
 ####4.2.9 Denunciar Pergunta
 Usada exclusivamente por membros, essa funcionalidade permite que seja adicionado a pergunta um sinal indicando que a pergunta está fora do contexto atual da disciplina, sendo que muitos desses sinais podem indicar ao membro perguntas fora de contexto. 
 
-####4.2.10 Favoritar Pergunta
-Usada exclusivamente por membros, essa funcionalidade permite que o membro que desejar  adicione um sinal positivo a uma pergunta, quanto mais a pergunta for favoritada, mais subirá na lista de perguntas de um determinado tópico de aula.
+####4.2.10 Curtir Pergunta
+Usada exclusivamente por membros, essa funcionalidade permite que o membro que desejar  adicione um sinal positivo a uma pergunta, quanto mais a pergunta for curtida, mais subirá na lista de perguntas de um determinado tópico de aula.
 
 ####4.2.11 Manter _Tags_
 Usada  por membros e moderadores de sala, as _tags_ ajudam a definir o tema da pergunta podendo posteriormente tanto os membros como os moderadores de sala pesquisarem perguntas feitas pelas _tags_ adicionadas nas mesmas.
@@ -161,7 +161,7 @@ O diagrama de pacote do projeto é dividido da seguinte maneira:
 A _view_ é responsável pela interação do membro com o sistema, ou seja, com o _backend_ do sistema. Por exemplo, a página principal da aplicação Owla será localizada na pasta _View_. Por uma padronização do _rails_, cada _view_ é feita de maneira equivalente à uma _model_, que estará localizado na pasta _Model_.
 
 #### 5.2.2 _Model_(Modelo)
-Essa pasta tem como objetivo a abstração das entidades do mundo real utilizadas na plataforma. Por exemplo, um usuário no Owla deverá possuir inúmeros campos obrigatórios, como  nome e idade. Dessa maneira, essa pasta é responsável por armazenar uma entidade que faz a representação desse membro no sistema. Essa pasta também é responsável pela comunicação com o banco de dados.
+Essa pasta tem como objetivo a abstração das entidades do mundo real utilizadas na plataforma. Por exemplo, um membros no Owla deverá possuir inúmeros campos obrigatórios, como  nome e idade. Dessa maneira, essa pasta é responsável por armazenar uma entidade que faz a representação desse membro no sistema. Essa pasta também é responsável pela comunicação com o banco de dados.
 
 #### 5.2.3 _Controller_(Controladora)
 Essa pasta tem como objetivo fazer a conexão entre a _view_ e a _model_, de maneira que são utilizados métodos para fazer tal interação. Por exemplo, um login é realizado na _view_, passando pelo método correspondente à tal ação na _controller_ e finalmente chegando até a _model_, que fará a conexão com o banco de dados. Por padrão, cada controladora tem o padrão "_controller_" no final do arquivo.
