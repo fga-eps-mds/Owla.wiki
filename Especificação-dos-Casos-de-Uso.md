@@ -17,24 +17,36 @@
 |  01/09/2016 | 1.1 | Casos de Uso: Realizar Cadastro | Thalissson Melo |
 |  01/09/2016 | 1.2 | Casos de Uso: Manter Sala | Thalissson Melo |
 |  02/09/2016 | 1.3 | Correções Gerais no Documento | Matheus Richard |
+|  03/09/2016 | 1.4 | Formatação do Documento | Lucas Martins |
 
 
 ####UC 01 – Fazer Login
+
 ####1. FAZER LOGIN
+
 ####1.1 Descrição:
 Permite que o usuário cadastrado tenha acesso às informações que estão armazenadas à conta dele, como as perguntas que ele fez e os chats que ele está vinculado. Essa funcionalidade é utilizada por usuários e administradores. Qualquer usuário precisa de senha e _e-mail_ para acessar sua conta.
-####1.2 Atores:
-Usuário 
-####2. FLUXO DE EVENTOS
-####2.1 Fluxo Principal:
- Esse caso de uso tem seu início no momento em que o usuário digita nos devidos campos com seu e-mail e senha.
 
-2.1.1 -  Usuário na Página inicial abre a página de login.
-2.1.2 – A pagina de login é aberta solicitando e-mail e senha já cadastrado.
-2.1.3 - o usuário nos campos de login e senha digita as informações.
-2.1.4 - O sistema valida os campos de e-mail e senha.
-2.1.5 – O usuário é redirecionado para o seu perfil.
-2.1.6 - O caso de uso se encerra.
+####1.2 Atores:
+
+Usuário 
+
+####2. FLUXO DE EVENTOS
+
+####2.1 Fluxo Principal:
+Esse caso de uso tem seu início no momento em que o usuário digita nos devidos campos com seu e-mail e senha.
+
+1. Usuário na Página inicial abre a página de login.
+
+2. A pagina de login é aberta solicitando e-mail e senha já cadastrado.
+
+3. o usuário nos campos de login e senha digita as informações.
+
+4. O sistema valida os campos de e-mail e senha.
+
+5. O usuário é redirecionado para o seu perfil.
+
+6. O caso de uso se encerra.
 
 ####2.2 Fluxo Alternativo:
 ####2.2 – Fluxo de Exceções
@@ -54,6 +66,126 @@ Um usuário é obrigado a possuir um e-mail e uma senha para logar no seu perfil
 ####4. CONDIÇÕES POSTERIORES
 ####4.1 – Recuperação de E-mail e senha
 Os usuários podem vir a ter problemas caso esqueçam login e senha.
+
+
+###UC 02 – Realizar Cadastro
+
+
+####1. REALIZAR CADASTRO
+
+
+####1.1 Descrição:
+Permite que usuários se cadastrem para possuir uma conta com a qual pode participar de salas criadas por terceiros fazendo e respondendo perguntas nela, podendo também após o cadastro, criar sua própria sala. Essa funcionalidade é usada por usuários e qualquer usuário precisa criar uma senha e um e-mail para conseguir realizar o cadastro com sucesso.
+
+####1.2 Atores:
+Usuário 
+
+####2. FLUXO DE EVENTOS
+
+####2.1 Fluxo Principal:
+Esse caso de uso tem seu início no momento em que o usuário clica na pagina de login.
+
+1. Usuário na Página inicial abre a página de login.[FA_01]
+
+2. A pagina de login é aberta solicitando e-mail e senha já cadastrado.
+
+3. Na página de login o usuário clica no campo de cadastro abrindo a rota especifica.
+
+4. No campo de cadastro o usuário cria uma conta com e-mail e senha.
+
+5. O sistema valida os campos de e-mail e senha.
+
+6. o usuário é redirecionado para a página de login novamente.
+
+7. O caso de uso se encerra.
+
+####2.2 Fluxo Alternativo:
+
+####FA_01 – Página de login
+1. O usuário na página inicial abre direto a pagina de cadastro.
+
+####3. CONDIÇÕES PRÉVIAS
+
+####3.1. Ter um e-mail:
+
+Para poder se cadastrar o usuário precisa ter um e-mail válido.
+
+####4 CONDIÇÕES POSTERIORES
+
+####4.1. Usuário Cadastrado
+Após o cadastro o usuário poderá fazer perguntas e poderá responder perguntas também.
+
+####UC 03 – Manter Sala
+
+####1. MANTER SALA
+
+####1.1 Descrição:
+
+Permite que o usuário crie uma sala, se tornando o administrador da sala, pergunte e responda nela, remova usuários da sala e  excluir a sala, ou seja CRUD(Creat, Read, Update, Delete) da sala.
+####1.2 Atores:
+Usuário
+Administrador
+####2 FLUXO DE EVENTOS
+####2.1 Fluxo Principal:
+
+Esse caso de uso tem seu início no momento em que o usuário cria uma sala.
+
+1. O Usuário clica em criar sala na sua pagina de perfil.
+
+2. Após clicar em criar sala o usuário é redirecionado para pagina de criação.
+
+3. Na página de criação o usuário escolhe o nome da sala e clica em criar.
+
+4. Após clicar em criar o usuário confirma a criação.
+
+5. O sistema valida o nome.
+
+6. Qualquer outro usuário pode participar da sala.[FA_01]
+
+7. O administrador, que criou a sala pode banir qualquer pessoa da sala.[FA_02]
+
+8. O administrador pode excluir a sala.[FA_03]
+
+9. O caso de uso se encerra.
+
+####2.2 Fluxo Alternativo:
+####FA_01 – Página de login
+
+1. O usuário pesquisa pelo nome da sala.
+
+2. Após encontrar o usuário clica na sala.
+
+3. O usuário será redirecionado para a página da sala.
+
+4. O usuário clica em participar da sala.
+
+5. O usuário confirma a participação.
+
+####FA_02 – Página de login
+1. O administrador seleciona a pessoa.
+
+2. O administrador seleciona banir pessoa da sala.
+
+3. O administrador confirma o banimento.
+
+####FA_03 – Página de login
+
+1.  O administrador clica em excluir sala.
+
+2.  O administrador confirma a exclusão.
+
+####3. CONDIÇÕES PRÉVIAS
+
+####3.1. Possuir Cadastro:
+
+O usuário tem que estar cadastrado para criar sala.
+
+####4 CONDIÇÕES POSTERIORES
+
+####4.1. Poder de Administrador
+
+O usuário tem poder de administrador a sala criada.
+
 
 ###UC 04 - Manter Pergunta
 
@@ -488,119 +620,3 @@ Logo após mantidas a pergunta e a(s) _tag(s)_ o usuário/administrador será re
 
 ####5.1. Realizar pergunta
 Após mantidas as _tags_ o usuário terá a opção de Realizar uma nova pergunta.
-
-###UC 12 – Realizar Cadastro
-
-
-####1. REALIZAR CADASTRO
-
-
-####1.1 Descrição:
-Permite que usuários se cadastrem para possuir uma conta com a qual pode participar de salas criadas por terceiros fazendo e respondendo perguntas nela, podendo também após o cadastro, criar sua própria sala. Essa funcionalidade é usada por usuários e qualquer usuário precisa criar uma senha e um e-mail para conseguir realizar o cadastro com sucesso.
-
-####1.2 Atores:
-Usuário 
-
-####2. FLUXO DE EVENTOS
-
-####2.1 Fluxo Principal:
- Esse caso de uso tem seu início no momento em que o usuário clica na pagina de login.
-
-2.1.1 -  Usuário na Página inicial abre a página de login.[FA_01]
-
-2.1.2 - A pagina de login é aberta solicitando e-mail e senha já cadastrado.
-
-2.1.3 - Na página de login o usuário clica no campo de cadastro abrindo a rota especifica.
-
-2.1.4 - No campo de cadastro o usuário cria uma conta com e-mail e senha.
-
-2.1.5 - O sistema valida os campos de e-mail e senha.
-
-2.1.6 – o usuário é redirecionado para a página de login novamente.
-
-2.1.7 - O caso de uso se encerra.
-
-
-####2.2 Fluxo Alternativo:
-
-####FA_01 – Página de login
-1. O usuário na página inicial abre direto a pagina de cadastro.
-
-####3. CONDIÇÕES PRÉVIAS
-
-####3.1. Ter um e-mail:
-
-Para poder se cadastrar o usuário precisa ter um e-mail válido.
-
-####4 CONDIÇÕES POSTERIORES
-
-####4.1. Usuário Cadastrado
-Após o cadastro o usuário poderá fazer perguntas e poderá responder perguntas também.
-
-####UC 13 – Manter Sala
-####1. MANTER SALA
-####1.1 Descrição:
-Permite que o usuário crie uma sala, se tornando o administrador da sala, pergunte e responda nela, remova usuários da sala e  excluir a sala, ou seja CRUD(Creat, Read, Update, Delete) da sala.
-####1.2 Atores:
-Usuário
-Administrador
-####2 FLUXO DE EVENTOS
-####2.1 Fluxo Principal:
-
- Esse caso de uso tem seu início no momento em que o usuário cria uma sala.
-
-2.1.1 -  O Usuário clica em criar sala na sua pagina de perfil.
-
-2.1.2 -  Após clicar em criar sala o usuário é redirecionado para pagina de criação.
-
-2.1.3 – Na página de criação o usuário escolhe o nome da sala e clica em criar.
-
-2.1.4 – Após clicar em criar o usuário confirma a criação.
-
-2.1.5 – O sistema valida o nome.
-
-2.1.6 – Qualquer outro usuário pode participar da sala.[FA_01]
-
-2.1.7 – O administrador, que criou a sala pode banir qualquer pessoa da sala.[FA_02]
-
-2.1.8 – O administrador pode excluir a sala.[FA_03]
-
-2.1.9 - O caso de uso se encerra.
-
-####2.2 Fluxo Alternativo:
-####FA_01 – Página de login
-
-1. O usuário pesquisa pelo nome da sala.
-
-2. Após encontrar o usuário clica na sala.
-
-3. O usuário será redirecionado para a página da sala.
-
-4. O usuário clica em participar da sala.
-
-5. O usuário confirma a participação.
-
-####FA_02 – Página de login
-1. O administrador seleciona a pessoa.
-
-2. O administrador seleciona banir pessoa da sala.
-
-3. O administrador confirma o banimento.
-
-####FA_03 – Página de login
-
-1.  O administrador clica em excluir sala.
-
-1.  O administrador confirma a exclusão.
-
-####3. CONDIÇÕES PRÉVIAS
-
-####3.1. Possuir Cadastro:
-
-O usuário tem que estar cadastrado para criar sala.
-
-####4 CONDIÇÕES POSTERIORES
-
-####4.1. Poder de Administrador
-
-O usuário tem poder de administrador a sala criada.
