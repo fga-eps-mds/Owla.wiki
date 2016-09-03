@@ -24,9 +24,9 @@
 ##03 - Manter Sala
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
-| TC06 - Sala Válida | A sala foi criada com os campo válidos | ------- | -------- |
-| TC07 - Sala Inválida | A sala foi criada com os campos inválidos | ----- | ------ |
-| TC08 - Edição de Sala Inválida | A sala foi editada utilizando campos inválidos | ------- | ------ |
+| TC06 - Sala Válida | Os campos da sala foram preenchidos de maneira válida | A sala foi criada com sucesso | -------- | ------- |
+| TC07 - Sala Inválida | Os campos da sala foram preenchidas de maneira inválida | A sala não foi criada | ------ |
+| TC08 - Edição de Sala Inválida | Os campos de edição da sala foram preenchidos de maneira inválida | A sala não foi editada | ------ | ------ |
 
 ##07 - Realizar Busca
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
