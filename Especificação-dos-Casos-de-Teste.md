@@ -17,6 +17,7 @@
 | 31/08/2016 | 1.1 | Adicionando Caso de Uso 10 - Denunciar Pergunta| Matheus Joranhezon |
 | 31/08/2016 | 1.2 | Adicionando Caso de Uso 11 - Favoritar Pergunta| Matheus Richard |
 | 01/09/2016 | 1.3 | Adicionando Caso de Uso 12 - Manter _Tag_| Matheus Richard |
+| 02/09/2016 | 1.4 | Corrigindo o Documento Como um Todo| Matheus Richard |
 ###Caso de Uso 01 - Realizar _Login_
 ####TC01 - Usuário Válido
 - Descrição: O sistema verifica que os dados de _login_ inseridos existem no banco de dados.
@@ -34,12 +35,12 @@
 
 ####TC03 - Usuário cadastrado com sucessso
 - Descrição: O sistema testa a veracidade das informações fornecidas pelo usuário, cadastrando-o no sistema.
-- Pré-condições: Não utilizar informações que já estejam cadastradas no sistema, ou utilizar informações inválidas.
+- Pré-condições: O usuário inseriu informações válidas (senha e _e-mail_).
 - Pós-condições: O usuário poderá entrar em sua conta e usufruir das funcionalidades da plataforma.
 - Dados Necessários: Nome, E-mail, Senha.
 
 ####TC04 - Erro no cadastro
-- Descrição : O sistema aponta um inconsistência nas informações fornecidas pelo usuário, após uma validação prévia.
+- Descrição : O sistema aponta uma inconsistência nas informações fornecidas pelo usuário, após uma validação prévia.
 - Pré-condições: Utilizar informações cadastradas no sistema, ou utilizar informações inválidas.
 - Pós-condições: O usuário receberá uma mensagem de erro, informando-o de que seu cadastro não foi realizado com sucesso.
 - Dados Necessários: Nome, E-mail, Senha. 
@@ -184,17 +185,17 @@
 
 ###Caso de Uso 10 - Denunciar Pergunta
 
-####TC26 - Denuncia feita com sucesso
-- Descrição: A denuncia da pergunta foi feita com sucesso.
+####TC26 - Denúncia feita com sucesso
+- Descrição: A denúncia da pergunta foi feita com sucesso.
 - Pré-condição: O usuário deve estar logado, além de participar da sala cuja pergunta foi feita.
-- Pós-condição: O usuário será redirecionado ao feed, além de receber uma mensagem informando-o de que a denuncia foi feita com sucesso.
-- Dados Necessários: Conteúdo da denuncia.
+- Pós-condição: O usuário será redirecionado ao _feed_, além de receber uma mensagem informando-o de que a denúncia foi feita com sucesso.
+- Dados Necessários: Conteúdo da denúncia.
 
-####TC27 - Falha na denuncia
-- Descrição: Houve um erro ao se fazer a denuncia da pergunta, isso pode ser ocasionado por três motivos, sendo eles: o usuário não estava logado, o usuário não preencheu corretamente os campos obrigatórios, ou o usuário não faz parte da sala em que a pergunta está inserida.
+####TC27 - Falha na denúncia
+- Descrição: Houve um erro ao se fazer a denúncia da pergunta, isso pode ser ocasionado por três motivos, sendo eles: o usuário não estava logado, o usuário não preencheu corretamente os campos obrigatórios, ou o usuário não faz parte da sala em que a pergunta está inserida.
 - Pré-condição: O usuário não estava logado, o usuário não preencheu corretamente os campos obrigatórios, ou o usuário não faz parte da sala em que a pergunta está inserida.
-- Pós-condição: O usuário receberá uma mensagem informando-o do erro ocorrido ao se processar a denuncia.
-- Dados Necessários: Conteúdo da pergunta.
+- Pós-condição: O usuário receberá uma mensagem informando-o do erro ocorrido ao se processar a denúncia.
+- Dados Necessários: Conteúdo da denúncia.
 
 ###Caso de Uso 11 - Favoritar Pergunta
 
