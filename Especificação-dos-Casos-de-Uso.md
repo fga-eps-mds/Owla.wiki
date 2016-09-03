@@ -19,7 +19,7 @@
 |  02/09/2016 | 1.3 | Correções Gerais no Documento | Matheus Richard |
 |  03/09/2016 | 1.4 | Formatação do Documento | Lucas Martins |
 |  03/09/2016 | 1.5 | Correções Gerais no Documento| Matheus de Sousa Bernardo |
-
+|  03/09/2016 | 1.6 | Adicionando Caso de Uso: Cadastrar em Sala| Matheus Joranhezon |
 
 
 ####UC 01 – Realizar Login
@@ -744,3 +744,36 @@ Encerrado o caso de uso &quot;Manter Resposta&quot;, a aplicação irá redireci
   #### **5.1. Visualizar **** feed**
 
   Confirmada a denuncia, o usuario terá a opção de visualizar o _feed_ de Respotas da sala.
+
+###13 - Cadastrar em Sala 
+####1.CADASTRAR EM SALA 
+
+#####1.1.Descrição
+Esse caso de uso tem como funcionalidade o cadastro do membro em uma sala.
+
+#####1.2 – Atores :
+Membro
+
+####2. Fluxo de Eventos
+O caso de uso se inicia quando o usuário deseja se cadastrar em uma sala.
+
+1.O usuário clica em Cadastrar em Sala.
+2. O usuário é redirecionado para sala em que foi cadastrado.
+3. O caso de uso se encerra.
+
+####3. Condições Prévias
+#####3.1 Estar logado em sua conta:
+O usuário deve estar logado em sua conta para se cadastrar em uma sala.
+
+####4. Condições Posteriores
+#####4.1 Redirecionar ao feed da sala
+O usuário é redirecionado para o feed da sala..
+
+####5. Pontos de Extensão
+
+#####5.1 Realizar Pergunta
+Após se cadastrar na sala o usuário é capaz de fazer perguntar.
+#####5.2. Fazer Uploads de Arquivo
+O usuário pode fazer upload de arquivos na sala.
+#####5.3. Realizar Resposta
+O usuário pode responder à uma pergunta feita na sala. 
