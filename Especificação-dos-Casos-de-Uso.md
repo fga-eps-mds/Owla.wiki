@@ -21,21 +21,20 @@
 |  03/09/2016 | 1.5 | Correções Gerais no Documento| Matheus de Sousa Bernardo |
 |  03/09/2016 | 1.6 | Adicionando Caso de Uso: Cadastrar em Sala| Matheus Joranhezon |
 |  03/09/2016 | 1.7 | Adicionando Caso de Uso: Visualizar Atores| Matheus Joranhezon |
-
+|  03/09/2016 | 1.8 | Edições Gerais no Documento| Matheus Joranhezon |
 ####UC 01 – Realizar Login
 
-####1. FAZER LOGIN
 
-####1.1 Descrição:
+####1.1.1 Descrição:
 Permite que o usuário cadastrado tenha acesso às informações que estão armazenadas à conta dele, como as perguntas que ele fez e os chats que ele está vinculado. Essa funcionalidade é utilizada por usuários e administradores. Qualquer usuário precisa de senha e _e-mail_ para acessar sua conta.
 
-####1.2 Atores:
+####1.1.2 Atores:
 
 Usuário 
 
-####2. FLUXO DE EVENTOS
+####1.2. FLUXO DE EVENTOS
 
-####2.1 Fluxo Principal:
+####1.2.1 Fluxo Principal:
 Esse caso de uso tem seu início no momento em que o usuário digita nos devidos campos com seu e-mail e senha.
 
 1. Usuário na Página inicial abre a página de login.
@@ -50,41 +49,40 @@ Esse caso de uso tem seu início no momento em que o usuário digita nos devidos
 
 6. O caso de uso se encerra.
 
-####2.2 Fluxo Alternativo:
-####2.2 – Fluxo de Exceções
+####1.2.2 Fluxo Alternativo:
+####1.2.2 – Fluxo de Exceções
 
-####2.2.1 - Validação do E-mail
+####1.2.2.1 - Validação do E-mail
 No campo  2.1.3 campo de e-mail é validado, o e-mail tem que possuir “@” e um servidor válido, nesse mesmo passo a validação é feita a nível de banco de dados buscando os dados da conta. Não validado o sistema volta ao tópico 2.1.2.
 ####2.2.2 - Validação da Senha
 No campo 2.1.3 o campo de senha é validado, com base no banco de dados. Não validado o sistema volta ao tópico 2.1.
-####3. CONDIÇÕES PRÉVIAS
-####3.1. Estar cadastrado em uma sala:
+####1.3. CONDIÇÕES PRÉVIAS
+####1.3.1. Estar cadastrado em uma sala:
 O usuário deve estar cadastrado em uma sala para ter acesso ao _feed_ de mensagens e mantê-las.
 
-####3. CONDIÇÕES PRÉVIAS
-####3.1. Possuir um login
+####1.3. CONDIÇÕES PRÉVIAS
+####1.3.1. Possuir um login
 Um usuário é obrigado a possuir um e-mail e uma senha para logar no seu perfil. 
 
-####4. CONDIÇÕES POSTERIORES
-####4.1 – Recuperação de E-mail e senha
+####1.4. CONDIÇÕES POSTERIORES
+####1.4.1 – Recuperação de E-mail e senha
 Os usuários podem vir a ter problemas caso esqueçam login e senha.
 
 
 ###UC 02 – Manter Membro
 
 
-####1. REALIZAR CADASTRO
 
 
-####1.1 Descrição:
+####2.1.1 Descrição:
 Permite que usuários se cadastrem para possuir uma conta com a qual pode participar de salas criadas por terceiros fazendo e respondendo perguntas nela, podendo também após o cadastro, criar sua própria sala. Essa funcionalidade é usada por usuários e qualquer usuário precisa criar uma senha e um e-mail para conseguir realizar o cadastro com sucesso.
 
-####1.2 Atores:
+####2.1.2 Atores:
 Usuário 
 
-####2. FLUXO DE EVENTOS
+####2.2. FLUXO DE EVENTOS
 
-####2.1 Fluxo Principal:
+####2.2.1 Fluxo Principal:
 Esse caso de uso tem seu início no momento em que o usuário clica na pagina de login.
 
 1. Usuário na Página inicial abre a página de login.[FA_01]
@@ -101,34 +99,33 @@ Esse caso de uso tem seu início no momento em que o usuário clica na pagina de
 
 7. O caso de uso se encerra.
 
-####2.2 Fluxo Alternativo:
+####2.2.2 Fluxo Alternativo:
 
 ####FA_01 – Página de login
 1. O usuário na página inicial abre direto a pagina de cadastro.
 
-####3. CONDIÇÕES PRÉVIAS
+####2.3. CONDIÇÕES PRÉVIAS
 
-####3.1. Ter um e-mail:
+####2.3.1. Ter um e-mail:
 
 Para poder se cadastrar o usuário precisa ter um e-mail válido.
 
-####4 CONDIÇÕES POSTERIORES
+####2.4 CONDIÇÕES POSTERIORES
 
-####4.1. Usuário Cadastrado
+####2.4.1. Usuário Cadastrado
 Após o cadastro o usuário poderá fazer perguntas e poderá responder perguntas também.
 
 ####UC 03 – Manter Sala
 
-####1. MANTER SALA
 
-####1.1 Descrição:
+####3.1.1 Descrição:
 
 Permite que o usuário crie uma sala, se tornando o administrador da sala, pergunte e responda nela, remova usuários da sala e  excluir a sala, ou seja CRUD(Creat, Read, Update, Delete) da sala.
-####1.2 Atores:
+####3.1.2 Atores:
 Usuário
 Administrador
-####2 FLUXO DE EVENTOS
-####2.1 Fluxo Principal:
+####3.2 FLUXO DE EVENTOS
+####3.2.1 Fluxo Principal:
 
 Esse caso de uso tem seu início no momento em que o usuário cria uma sala.
 
@@ -150,7 +147,7 @@ Esse caso de uso tem seu início no momento em que o usuário cria uma sala.
 
 9. O caso de uso se encerra.
 
-####2.2 Fluxo Alternativo:
+####3.2.2 Fluxo Alternativo:
 ####FA_01 – Página de login
 
 1. O usuário pesquisa pelo nome da sala.
@@ -176,32 +173,31 @@ Esse caso de uso tem seu início no momento em que o usuário cria uma sala.
 
 2.  O administrador confirma a exclusão.
 
-####3. CONDIÇÕES PRÉVIAS
+####3.3. CONDIÇÕES PRÉVIAS
 
-####3.1. Possuir Cadastro:
+####3.3.1. Possuir Cadastro:
 
 O usuário tem que estar cadastrado para criar sala.
 
-####4 CONDIÇÕES POSTERIORES
+####3.4 CONDIÇÕES POSTERIORES
 
-####4.1. Poder de Administrador
+####3.4.1. Poder de Administrador
 
 O usuário tem poder de administrador a sala criada.
 
 
 ###UC 04 - Manter Pergunta
 
-####1. MANTER PERGUNTA
 
-####1.1 Descrição:
+####4.1.1 Descrição:
 Este caso de uso é executado por um usuário que esteja cadastrado em alguma sala. Nele pode-se criar, visualizar, atualizar ou excluir uma pergunta.
 
-####1.2 Atores:
+####4.1.2 Atores:
 - Usuário
 
-####2. FLUXO DE EVENTOS
+####4.2. FLUXO DE EVENTOS
 
-####2.1 Fluxo Principal: 
+####4.2.1 Fluxo Principal: 
 Este caso de uso se inicia assim que um usuário entra em uma sala. Nela é possível escrever uma nova pergunta, editar e/ou deletar uma pergunta previamente realizada pelo usuário, além de visualizar todas as suas perguntas no _feed_.
 
 1. O usuário entra em uma sala.
@@ -226,7 +222,7 @@ Este caso de uso se inicia assim que um usuário entra em uma sala. Nela é poss
 
 9. Caso o usuário continue na sala o caso de uso é reiniciado
 
-####2.2 Fluxo Alternativo:
+####4.2.2 Fluxo Alternativo:
 
 ####FA_01 – Editar Pergunta
 
@@ -250,32 +246,32 @@ Este caso de uso se inicia assim que um usuário entra em uma sala. Nela é poss
 
 3. O sistema prossegue para o passo 8 do Fluxo Principal.
 
-####3. CONDIÇÕES PRÉVIAS
+####4.3. CONDIÇÕES PRÉVIAS
 
-####3.1. Estar cadastrado em uma sala:
+####4.3.1. Estar cadastrado em uma sala:
 O usuário deve estar cadastrado em uma sala para ter acesso ao _feed_ de mensagens e mantê-las.
 
-####4 CONDIÇÕES POSTERIORES
+####4.4 CONDIÇÕES POSTERIORES
 
-####4.1. Manter Pergunta
+####4.4.1. Manter Pergunta
 Ao final do caso de uso, se o usuário ainda estiver na sala, o caso de uso é reiniciado. 
 
-####4.2. Redirecionar para a página principal
+####4.4.2. Redirecionar para a página principal
 Ao sair da sala o usuário é redirecionado para a página inicial do Owla.
 
 ###UC 05 - Manter Arquivo
 
-####1. MANTER ARQUIVO
+####5.1. MANTER ARQUIVO
 
-####1.1 Descrição:
+####5.1.1 Descrição:
 Descrição: Este caso de uso se inicia quando o usuário deseja anexar um arquivo a uma pergunta. O usuário pode também visualizar um arquivo já anexado a uma pergunta,  alterá-lo ou excluí-lo.
 
-####1.2 Atores:
+####5.1.2 Atores:
 - Usuário
 
-####2. FLUXO DE EVENTOS
+####5.2. FLUXO DE EVENTOS
 
-####2.1 Fluxo Principal: 
+####5.2.1 Fluxo Principal: 
 Este caso de uso se inicia quando o usuário deseja anexar um arquivo a uma pergunta e enviá-la para o _feed_
 
 1. O usuário clica no botão 'Anexar Arquivo'.
@@ -300,7 +296,7 @@ Este caso de uso se inicia quando o usuário deseja anexar um arquivo a uma perg
 
 8. O caso de uso se encerra
 
-####2.2 Fluxo Alternativo:
+####5.2.2 Fluxo Alternativo:
 
 ####FA_01 – Visualizar arquivo
 
@@ -336,29 +332,28 @@ Este caso de uso se inicia quando o usuário deseja anexar um arquivo a uma perg
 
 4. O caso de uso se encerra.
 
-####3. CONDIÇÕES PRÉVIAS
+####5.3. CONDIÇÕES PRÉVIAS
 
-####3.1. Estar cadastrado em uma sala:
+####5.3.1. Estar cadastrado em uma sala:
 O usuário deve estar cadastrado em uma sala para fazer uma pergunta e anexar um arquivo a ela.
 
-####4. CONDIÇÕES POSTERIORES
+####5.4. CONDIÇÕES POSTERIORES
 
-####4.1. Redirecionar ao _feed_ de mensagens
+####5.4.1. Redirecionar ao _feed_ de mensagens
 Ao final do caso de uso o usuário é redirecionado ao feed de mensagens
 
 ###UC 06 - Realizar Busca
 
-####1. BUSCAR
 
-####1.1 Descrição:
+####6.1.1 Descrição:
 Descrição: ste caso de uso tem como objetivo a busca por salas cujos tópicos interessem o usuário, ou por perguntas que contenham um assunto ou uma tag que também seja de seu interesse. Essa busca é realizada por meio de palavras chave.
 
-####1.2 Atores:
+####6.1.2 Atores:
 - Usuário
 
-####2. FLUXO DE EVENTOS
+####6.2. FLUXO DE EVENTOS
 
-####2.1 Fluxo Principal: 
+####6.2.1 Fluxo Principal: 
 
 Este caso de uso se inicia quando um usuário deseja buscar uma sala/pergunta por meio de palavras-chave
 
@@ -374,38 +369,37 @@ Este caso de uso se inicia quando um usuário deseja buscar uma sala/pergunta po
 
 6. O caso de uso se encerra.
 
-####2.2 Fluxo de Exceção:
+####6.2.2 Fluxo de Exceção:
 
 ####FE_01 – Palavras-chave não encontradas
 
 O sistema verifica se as palavras-chave não constam na base de dados. O sistema retorna ao passo 2 do Fluxo Principal.
 
-####3. CONDIÇÕES PRÉVIAS
+####6.3. CONDIÇÕES PRÉVIAS
 
-####3.1. Realizar Login
+####6.3.1. Realizar Login
 Para pesquisar uma sala o usuário deve efetuar um login no sistema.
 
-####3.2. Estar cadastrado em uma sala
+####6.3.2. Estar cadastrado em uma sala
 Para pesquisar uma pergunta p usuário deve estar cadastrado em uma sala.
 
-####4. CONDIÇÕES POSTERIORES
+####6.4. CONDIÇÕES POSTERIORES
 
-####4.1. Redirecionar a uma lista de resultados
+####6.4.1. Redirecionar a uma lista de resultados
 O usuário é redirecionado para uma página com salas/perguntas relacionadas às palavras-chave pesquisadas 
 
 ###UC 07 - Perguntar em Anonimato
 
-####1. PERGUNTAR EM Anonimato
 
-####1.1 Descrição:
+####7.1.1 Descrição:
 O caso de uso da Pergunta Anônima visa atender os usuários que pretendem fazer algum tipo de questionamento sem que sejam identificados.
  
-####1.2 Atores:
+####7.1.2 Atores:
 - Usuário
 
-####2. FLUXO DE EVENTOS
+####7.2. FLUXO DE EVENTOS
 
-####2.1 Fluxo Principal: 
+####7.2.1 Fluxo Principal: 
 Esse caso de uso é opcional ao usuário, sendo que se selecionada essa opção:
 
 1. Cadastrado em uma sala, o usuário irá selecionar o _link_ para fazer uma pergunta.
@@ -424,7 +418,7 @@ Esse caso de uso é opcional ao usuário, sendo que se selecionada essa opção:
 
 6. Encerra-se o caso de uso.
 
-####2.2 Fluxo Alternativo:
+####7.2.2 Fluxo Alternativo:
 
 ####FA_01 – Fazer outra pergunta
 1. O usuário seleciona o _link_ para perguntar novamente
@@ -440,32 +434,30 @@ Esse caso de uso é opcional ao usuário, sendo que se selecionada essa opção:
 
 3. Encerra-se o caso de uso.
 
-####3. CONDIÇÕES PRÉVIAS
+####7.3. CONDIÇÕES PRÉVIAS
 
-####3.1. Realizar _Login_:
+####7.3.1. Realizar _Login_:
 Para poder perguntar em anônimo o usuário deverá ter feito o _Login_ com a sua conta cadastrada.
 
-####3.2. Cadastrar em Sala:
+####7.3.2. Cadastrar em Sala:
 Para perguntar em anônimo o usuário deve estar cadastrado em uma sala.
 
-####4. CONDIÇÕES POSTERIORES
+####7.4. CONDIÇÕES POSTERIORES
 
-####4.1. Redirecionar a pergunta feita
+####7.4.1. Redirecionar a pergunta feita
 Encerrado o caso de uso “Perguntar em anônimo”, a aplicação irá redirecionar o usuário para a pergunta que ele fez.
 
 ###UC 08 - Banir Membro
 
-####1. BANIR USUÁRIOS
-
-####1.1 Descrição:
+####8.1.1 Descrição:
 Esse caso de uso só poderá ser realizado por um moderador de sala, de maneira que o administrador poderá remover qualquer usuário da sala criada.
 
-####1.2 Atores:
+####8.1.2 Atores:
 - Moderador de sala
 
-####2. FLUXO DE EVENTOS
+####8.2. FLUXO DE EVENTOS
 
-####2.1 Fluxo Principal: 
+####8.2.1 Fluxo Principal: 
 Esse caso de uso é opcional, sendo é iniciado após o administrador selecionar a opção de banir usuário da sala.
 
 1. No _feed_ de perguntas da sala, o administrador visualiza o usuário que deseja banir.
@@ -476,33 +468,31 @@ Esse caso de uso é opcional, sendo é iniciado após o administrador selecionar
 
 4. Encerra-se o caso de uso.
 
-####3. CONDIÇÕES PRÉVIAS
+####8.3. CONDIÇÕES PRÉVIAS
 
-####3.1. Realizar _Login_:
+####8.3.1. Realizar _Login_:
 Para poder banir um usuário, o administrador deverá estar previamente cadastrado e logado no sistema.
 
-####3.2. Manter Sala: 
+####8.3.2. Manter Sala: 
 Para banir algum usuário da sala, o administrador deverá ter criado a sala em questão.
 
-####4. CONDIÇÕES POSTERIORES
+####8.4. CONDIÇÕES POSTERIORES
 
-####4.1. Redirecionar ao _feed_ de perguntas
+####8.4.1. Redirecionar ao _feed_ de perguntas
 Ao final do caso de uso, o administrador será redirecionado para o _feed_ de perguntas da sua sala.
 
 ###UC 09 - Denunciar Pergunta
 
-####1. DENUNCIAR PERGUNTA
-
-####1.1 Descrição: 
+####9.1.1 Descrição: 
 Esse caso de uso refere-se ao poder que possuem demais usuários de denunciar alguma pergunta feita por outro usuário. De maneira que o usuário irá sinalizar na pergunta que deseja denunciar.
 
-####1.2 Atores:
+####9.1.2 Atores:
 - Usuário
 - Administrador
 
-####2. FLUXO DE EVENTOS
+####9.2. FLUXO DE EVENTOS
 
-####2.1 Fluxo Principal: 
+####9.2.1 Fluxo Principal: 
 Esse caso de uso é opcional, sendo que o usuário o inicia ao sinalizar na pergunta que deseja denunciar.
 
 1. O usuário visualiza no _feed_ a pergunta que deseja denunciar.
@@ -517,7 +507,7 @@ Esse caso de uso é opcional, sendo que o usuário o inicia ao sinalizar na perg
 
 4. Encerra-se o caso de uso.
 
-####2.2 Fluxo Alternativo: 
+####9.2.2 Fluxo Alternativo: 
 
 ####FA01 – Cancelar Denuncia:
 1. O usuário clica no _link_ para cancelar denuncia.
@@ -535,34 +525,33 @@ Esse caso de uso é opcional, sendo que o usuário o inicia ao sinalizar na perg
 
 4. Encerra-se caso de uso.
 
-####3. CONDIÇÕES PREVIAS
+####9.3. CONDIÇÕES PREVIAS
 
-####3.1. Realizar _Login_
+####9.3.1. Realizar _Login_
 O usuário deveŕa ter previamente feito _login_ no sistema para poder denunciar alguma pergunta.
 
-####4 CONDIÇÕES POSTERIORES
+####9.4 CONDIÇÕES POSTERIORES
 
-####4.1. Redirecionar para a pergunta
+####9.4.1. Redirecionar para a pergunta
 Após confirmada a denuncia a aplicação redireciona o usuario para a pergunta a qual ele denunciou.
 
-####5 PONTOS DE EXTENSÃO
+####9.5 PONTOS DE EXTENSÃO
 
-####5.1. Visualizar _feed_
+####9.5.1. Visualizar _feed_
 Confirmada a denuncia, o usuario terá a opção de visualizar o _feed_ de perguntas da sala.
 
 ###UC 10 - Curtir Pergunta
 
-####1. FAVORITAR PERGUNTA
 
-####1.1 Descrição: 
+####10.1.1 Descrição: 
 Esse caso de uso refere-se a opção quando o usuário sinaliza as pergunta que mais lhe interessam.
 
-####1.2 Atores:
+####10.1.2 Atores:
 - Usuário
 
-####2. FLUXO DE EVENTOS
+####10.2. FLUXO DE EVENTOS
 
-####2.1 Fluxo Principal: 
+####10.2.1 Fluxo Principal: 
 Esse caso é opcional e se iniciará quando o usuário desejar favoritar uma pergunta.
 
 1. No _feed_ de perguntas, o usuário irá visualizar a pergunta que for de seu interesse.
@@ -573,30 +562,29 @@ Esse caso é opcional e se iniciará quando o usuário desejar favoritar uma per
 
 4. Encerra-se o caso de uso.
 
-####3. CONDIÇÕES PREVIAS
+####10.3. CONDIÇÕES PREVIAS
 
-####3.1. Realizar _Login_
+####10.3.1. Realizar _Login_
 Para favoritar uma pergunta o usuário deverá estar devidamente logado no sistema.
 
-####4. CONDIÇÕES POSTERIORES
+####10.4. CONDIÇÕES POSTERIORES
 
-####4.1. Visualizar _feed_ 
+####10.4.1. Visualizar _feed_ 
 Após o usuário ter favoritado uma pergunta, este será redirecionado para o _feed_ de perguntas daquela sala.
 
 ###UC 11 - Manter _Tags_
 
-####1. MANTER _TAGS_
 
-####1.1 Descrição: 
+####11.1.1 Descrição: 
 Esse caso de uso realizado por administradores e usuários será realizado logo após os mesmos terem registrado alguma pergunta na sala, estas _tags_ serão usadas para uma posterior busca por assunto.
 
-####1.2 Atores:
-- Usuários
-- Administradores
+####11.1.2 Atores:
+- Membro
+- Moderador de Sala
 
-####2. FLUXO DE EVENTOS
+####11.2. FLUXO DE EVENTOS
 
-####2.1 Fluxo Principal: 
+####11.2.1 Fluxo Principal: 
 Esse caso de uso será iniciado após o caso de uso Realizar Pergunta.
 
 1. O usuario irá detalhar, logo após a pergunta que deseja fazer, o assunto da pergunta e temas relacionados.
@@ -605,39 +593,38 @@ Esse caso de uso será iniciado após o caso de uso Realizar Pergunta.
 
 3. Encerra-se o caso de uso.
 
-####3. CONDIÇÕES PRÉVIAS
+####11.3. CONDIÇÕES PRÉVIAS
 
-####3.1. Realizar _Login_
+####11.3.1. Realizar _Login_
 Para que o usuario possa manter pergunta e manter as _tags_, deveŕa estar previamente logado no sistema.
 
-####3.2. Manter Pergunta
+####11.3.2. Manter Pergunta
 Para que sejam mantidas as _tags_, o administrador/usuário deverá manter primeiramente uma pergunta.
 
-####4. CONDIÇÕES POSTERIORES
+####11.4. CONDIÇÕES POSTERIORES
 
-####4.1. Redirecionar ao _feed_ de perguntas
+####11.4.1. Redirecionar ao _feed_ de perguntas
 Logo após mantidas a pergunta e a(s) _tag(s)_ o usuário/administrador será redirecionado para o _feed_ de perguntas da sala.
 
-####5. PONTOS DE EXTENSÃO 
+####11.5. PONTOS DE EXTENSÃO 
 
-####5.1. Realizar pergunta
+####11.5.1. Realizar pergunta
 Após mantidas as _tags_ o usuário terá a opção de Realizar uma nova pergunta.
 
 ### **UC 12 – Manter Resposta**
 
-#### **1. Manter Resposta**
 
-#### **1.1 Descrição:**
+#### **12.1.1 Descrição:**
 
 O caso de uso Manter Resposta visa atender membros de sala que gostariam de responder uma pergunta.
 
-#### **1.2 Atores:**
+#### **12.1.2 Atores:**
 
 - Membro
 
-#### **2. FLUXO DE EVENTOS**
+#### **12.2. FLUXO DE EVENTOS**
 
-#### **2.1 Fluxo Principal:**
+#### **12.2.1 Fluxo Principal:**
 
 Esse caso de uso é opcional ao usuário, sendo que se selecionada essa opção:
 
@@ -650,7 +637,7 @@ Esse caso de uso é opcional ao usuário, sendo que se selecionada essa opção:
   3. Retornar ao _feed_ da sala[FA\_03]
 5. Encerra-se o caso de uso.
 
-#### **2.2 Fluxo Alternativo:**
+#### **12.2.2 Fluxo Alternativo:**
 
 #### **FA\_01 – Fazer outra pergunta**
 
@@ -670,38 +657,36 @@ Esse caso de uso é opcional ao usuário, sendo que se selecionada essa opção:
 2. O usuário retorna para o _feed_ contendo as perguntas feitas na sala.
 3. Encerra-se o caso de uso.
 
-#### **3. CONDIÇÕES PRÉVIAS**
+#### **12.3. CONDIÇÕES PRÉVIAS**
 
-#### **3.1. Realizar **** Login ****:**
+#### **12.3.1. Realizar **** Login ****:**
 
 Para poder perguntar em anônimo o usuário deverá ter feito o _Login_ com a sua conta cadastrada.
 
-#### **3.2. Cadastrar em Sala:**
+#### **12.3.2. Cadastrar em Sala:**
 
 Para perguntar em anônimo o usuário deve estar cadastrado em uma sala.
 
-#### **4. CONDIÇÕES POSTERIORES**
+#### **12.4. CONDIÇÕES POSTERIORES**
 
-#### **4.1. Redirecionar a pergunta feita**
+#### **12.4.1. Redirecionar a pergunta feita**
 
 Encerrado o caso de uso &quot;Manter Resposta&quot;, a aplicação irá redirecionar o membro para a resposta que ele fez.
 
   ### **UC 13 - Denunciar Resposta**
 
-  #### **1. DENUNCIAR Respota**
-
-  #### **1.1 Descrição:**
+  #### **13.1.1 Descrição:**
 
   Esse caso de uso refere-se ao poder que possuem demais usuários de denunciar alguma Respota feita por outro usuário. De maneira que o usuário irá sinalizar na Respota que deseja denunciar.
 
-  #### **1.2 Atores:**
+  #### **13.1.2 Atores:**
 
-  - Usuário
-  - Administrador
+  - Membro
+  - Moderador de Sala
 
-  #### **2. FLUXO DE EVENTOS**
+  #### **13.2. FLUXO DE EVENTOS**
 
-  #### **2.1 Fluxo Principal:**
+  #### **13.2.1 Fluxo Principal:**
 
   Esse caso de uso é opcional, sendo que o usuário o inicia ao sinalizar na Respota que deseja denunciar.
 
@@ -712,7 +697,7 @@ Encerrado o caso de uso &quot;Manter Resposta&quot;, a aplicação irá redireci
     2. [FA02] Confirmar a denuncia.
   4. Encerra-se o caso de uso.
 
-  #### **2.2 Fluxo Alternativo:**
+  #### **13.2.2 Fluxo Alternativo:**
 
   #### **FA01 – Cancelar Denuncia:**
 
@@ -727,80 +712,79 @@ Encerrado o caso de uso &quot;Manter Resposta&quot;, a aplicação irá redireci
   3. O moderador da sala recebe uma notificação que houve uma Respota denunciada em sua sala.
   4. Encerra-se caso de uso.
 
-  #### **3. CONDIÇÕES PREVIAS**
+  #### **13.3. CONDIÇÕES PREVIAS**
 
-  #### **3.1. Realizar **** Login**
+  #### **13.3.1. Realizar **** Login**
 
   O usuário deveŕa ter previamente feito _login_ no sistema para poder denunciar alguma Respota.
 
-  #### **4 CONDIÇÕES POSTERIORES**
+  #### **13.4 CONDIÇÕES POSTERIORES**
 
-  #### **4.1. Redirecionar para a Respota**
+  #### **13.4.1. Redirecionar para a Respota**
 
   Após confirmada a denuncia a aplicação redireciona o usuario para a Respota a qual ele denunciou.
 
-  #### **5 PONTOS DE EXTENSÃO**
+  #### **13.5 PONTOS DE EXTENSÃO**
 
-  #### **5.1. Visualizar **** feed**
+  #### **13.5.1. Visualizar **** feed**
 
   Confirmada a denuncia, o usuario terá a opção de visualizar o _feed_ de Respotas da sala.
 
-###13 - Cadastrar em Sala 
-####1.CADASTRAR EM SALA 
+###UC14 - Cadastrar em Sala  
 
-#####1.1.Descrição
+#####14.1.1.Descrição
 Esse caso de uso tem como funcionalidade o cadastro do membro em uma sala.
 
-#####1.2 – Atores :
+#####14.1.2 – Atores :
 Membro
 
-####2. Fluxo de Eventos
-#####2.1. Fluxo Principal:
+####14.2. Fluxo de Eventos
+#####14.2.1. Fluxo Principal:
 O caso de uso se inicia quando o usuário deseja se cadastrar em uma sala.
 
 1.O usuário clica em Cadastrar em Sala.
 2. O usuário é redirecionado para sala em que foi cadastrado.
 3. O caso de uso se encerra.
 
-####3. Condições Prévias
-#####3.1 Estar logado em sua conta:
+####14.3. Condições Prévias
+#####14.3.1 Estar logado em sua conta:
 O usuário deve estar logado em sua conta para se cadastrar em uma sala.
 
-####4. Condições Posteriores
-#####4.1 Redirecionar ao feed da sala
+####14.4. Condições Posteriores
+#####14.4.1 Redirecionar ao feed da sala
 O usuário é redirecionado para o feed da sala..
 
-####5. Pontos de Extensão
+####14.5. Pontos de Extensão
 
-#####5.1 Realizar Pergunta
+#####14.5.1 Realizar Pergunta
 Após se cadastrar na sala o usuário é capaz de fazer perguntar.
-#####5.2. Fazer Uploads de Arquivo
+#####14.5.2. Fazer Uploads de Arquivo
 O usuário pode fazer upload de arquivos na sala.
-#####5.3. Realizar Resposta
+#####14.5.3. Realizar Resposta
 O usuário pode responder à uma pergunta feita na sala. 
 
 
-###UC14 - Visualizar Atores
+###UC15 - Visualizar Atores
 
-#####14.1.1.Descrição
+#####15.1.1.Descrição
 Essa funcionalidade é utilizada para que o moderador de sala possa visualizar os membros que estão cadastrados em sua sala.
 
-#####14.1.2.Atores
+#####15.1.2.Atores
 Moderador de Sala
 
-####14.2.Fluxo de Eventos
-#####14.2.1 Fluxo Principal:
+####15.2.Fluxo de Eventos
+#####15.2.1 Fluxo Principal:
 O caso se uso se inicia quando o moderador de sala quer visualizar os membros que estão cadastrados na sala
 
 1.Moderador clica em “Visualizar Membros”
 2.Moderador é redirecionado para a página em que mostra os membros que estão cadastrados na sala.
 
-####14.3.Condições Prévias
-#####14.3.1.Estar logado em sua conta
+####15.3.Condições Prévias
+#####15.3.1.Estar logado em sua conta
 O moderador de sala que quiser visualizar os membros da sala deve estar logado em sua conta.
-#####14.3.2.Ser Moderador da Sala
+#####15.3.2.Ser Moderador da Sala
 O usuário que quiser visualizar os membros deve ser o moderador de sala da sala em questão.
 
-####14.4.Condições Posteriores
-#####14.4.1 Visualizar Membros
+####15.4.Condições Posteriores
+#####15.4.1 Visualizar Membros
 O moderador da sala é redirecionado para uma página que mostra as informações dos membros de sala
