@@ -4,6 +4,9 @@
 | ---- | :----: | --------- | :---: |
 | 03/09/2016 | 0.1 | Editando caso de uso 01 | Matheus Joranhezon |
 | 03/09/2016 | 0.2 | Editando caso de uso 02 | Matheus Joranhezon |
+| 03/09/2016 | 0.3 | Editando caso de uso 07 | Matheus de Sousa Bernardo |
+| 03/09/2016 | 0.4 | Editando caso de uso 08 | Matheus de Sousa Bernardo |
+
 
 ##Realizar Login
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
@@ -17,3 +20,15 @@
 | TC03 - Membro Cadastrado com Sucesso | Os campos para cadastro foram preenchidos de maneira válida | Membro cadastrado com sucesso | ----- | ----- |
 | TC04 - Erro no cadastro | Os campos para cadastro foram preenchidos de maneira inválida | Membro não foi cadastrado | ------ | ------ |
 | TC05 - Erro na Edição de Cadastro | Os campos para edição de um cadastro foram preenchidos de maneira válida | Membro não foi editado com sucesso | ------ | ------ |
+
+##Realizar Busca
+| Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
+| ------------- | :-----: | ------------------ | :--------------: | ------ |
+| TC22 - Busca realizada com sucesso | Tópico pesquisado está no banco | Sistema retorna tópico pesquisado | ----- | ----- |
+|TC23 - Falha na busca| Tópico pesquisado não está no banco | Sistema retorna mensagem explicando que não existe o tópico | ------ | ------ |
+
+##Perguntar em Anônimo
+| Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
+| ------------- | :-----: | ------------------ | :--------------: | ------ |
+| TC24 - Pergunta em anônimo feita com sucesso| Membro faz pergunta em modo anônimo  | Mensagem é postada no feed de maneira anônima | ----- | ----- |
+|TC25 - Falha na pergunta em anônimo| Membro não faz pergunta em modo anônimo | Sistema retorna mensagem de erro | ------ | ------ |
