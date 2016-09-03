@@ -22,9 +22,13 @@
 |  03/09/2016 | 1.6 | Adicionando Caso de Uso: Cadastrar em Sala| Matheus Joranhezon |
 |  03/09/2016 | 1.7 | Adicionando Caso de Uso: Visualizar Atores| Matheus Joranhezon |
 |  03/09/2016 | 1.8 | Edições Gerais no Documento| Matheus Joranhezon |
+|  03/09/2016 | 1.9 | Adicionando link no Documento| Matheus Joranhezon |
 
 ------------------------------------------------------------------------------------------
 * [UC01 - Realizar Login](#uc-01--realizar-login)
+* [UC02 - Manter Membro](#uc-02--manter-membro)
+* [UC03 - Manter Sala](#uc-03--manter-sala)
+* [UC04 - Manter Pergunta](#uc-04---manter-pergunta)
 ------------------------------------------------------------------------------------------
 
 ####UC 01 – Realizar Login
