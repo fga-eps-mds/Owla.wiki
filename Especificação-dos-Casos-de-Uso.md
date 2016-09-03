@@ -20,7 +20,7 @@
 |  03/09/2016 | 1.4 | Formatação do Documento | Lucas Martins |
 |  03/09/2016 | 1.5 | Correções Gerais no Documento| Matheus de Sousa Bernardo |
 |  03/09/2016 | 1.6 | Adicionando Caso de Uso: Cadastrar em Sala| Matheus Joranhezon |
-
+|  03/09/2016 | 1.7 | Adicionando Caso de Uso: Visualizar Atores| Matheus Joranhezon |
 
 ####UC 01 – Realizar Login
 
@@ -778,3 +778,29 @@ Após se cadastrar na sala o usuário é capaz de fazer perguntar.
 O usuário pode fazer upload de arquivos na sala.
 #####5.3. Realizar Resposta
 O usuário pode responder à uma pergunta feita na sala. 
+
+
+###UC14 - Visualizar Atores
+
+#####14.1.1.Descrição
+Essa funcionalidade é utilizada para que o moderador de sala possa visualizar os membros que estão cadastrados em sua sala.
+
+#####14.1.2.Atores
+Moderador de Sala
+
+####14.2.Fluxo de Eventos
+#####14.2.1 Fluxo Principal:
+O caso se uso se inicia quando o moderador de sala quer visualizar os membros que estão cadastrados na sala
+
+1.Moderador clica em “Visualizar Membros”
+2.Moderador é redirecionado para a página em que mostra os membros que estão cadastrados na sala.
+
+####14.3.Condições Prévias
+#####14.3.1.Estar logado em sua conta
+O moderador de sala que quiser visualizar os membros da sala deve estar logado em sua conta.
+#####14.3.2.Ser Moderador da Sala
+O usuário que quiser visualizar os membros deve ser o moderador de sala da sala em questão.
+
+####14.4.Condições Posteriores
+#####14.4.1 Visualizar Membros
+O moderador da sala é redirecionado para uma página que mostra as informações dos membros de sala
