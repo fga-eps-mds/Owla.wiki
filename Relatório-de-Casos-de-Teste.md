@@ -8,4 +8,4 @@
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
 | TC01 - Membro Válido | Login realizado com campos válidos | Login realizado com sucesso | ---- | ----- |
-| TC02 - Membro Inválido | Login realizado utilizando campos inválidos | ----- | ------ |
+| TC02 - Membro Inválido | Login realizado utilizando campos inválidos | Falha no Login | ------ |
