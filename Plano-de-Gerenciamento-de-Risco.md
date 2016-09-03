@@ -4,8 +4,9 @@
 
 | Data | Versão | Descrição | Autor |
 | ---- | :----: | --------- | :---: |
-| 31/08 | 0.1 | Identificação dos riscos | Vítor Barbosa |
-|01/09/2016|0.2|Objetivo e Definição de Probabilidade e Impacto dos Riscos|Jéssica Cristina|
+| 31/08/2016 | 0.1 | Identificação dos riscos | Vítor Barbosa |
+|01/09/2016|0.2|Objetivo e Definição de Probabilidade e Impacto dos Riscos|Jéssica Cristina |
+| 03/09/2016 | 0.3 | Adição do tópico de técnicas para o planejamento e adicionado os riscos restantes | Victor Navarro |
 
 ------------------------------------
 
@@ -35,15 +36,24 @@ A probabilidade da ocorrência do risco acontecer ao projeto foi dividida em cin
 
 ## 3. Técnicas para o Planejamento de Resposta ao Risco
 
+As técnicas a serem aplicadas ao projeto com o objetivo de dar uma resposta ao risco que possa vir a acontecer são quatro: evitar, transferir, mitigar e aceitar. Abaixo, então explanadas de forma mais detalhada cada técnica.
+
+| Técnica | Definição |
+| :-----: | :-------: |
+| Evitar | Consiste em alterar o planejamento do projeto de forma a evitar que alguns riscos possam acontecer. |
+| Transferir | Consiste em realizar a transferência tanto do risco quanto da resposta associada a este para um outro núcleo do projeto. É importante ressaltar que esta técnica não elimina o risco causado. |
+| Mitigar | Consiste em tentar reduzir a consequência de um risco de um nível crítico para um nível que seja aceitável nos temos do projeto. |
+| Aceitar | Consiste em aceitar a ocorrência do risco, não alterando o planejamento do projeto e nem tentando reduzir as consequências deste risco. |
+
 ## 4. Identificação dos riscos
 
 | Risco | Efeito | Probabilidade | Impacto | Ação | Estratégia |
 | :--: | :--: | :--: | :--: | :--: | :--: |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
+| Baixo domínio sobre a tecnologia | Implementações incorretas, necessitando de refatorações e aumentando o custo do projeto | Média | Alto | Treinamentos constantes sobre os diversos aspectos da tecnologia empregada | Mitigar |
+| Saída de um integrante da equipe de desenvolvimento | Sobrecarga de trabalho para os demais membros | Média | Alto | Encorajamento e comunicação constante entre a equipe | Mitigar |
+| Saída de um integrante da equipe de gerência | Sobrecarga de trabalho para os demais membros | Baixa | Alto | Compensação com os membros restantes | Aceitar |
+| Baixo entendimento do escopo do projeto | Desenvolvimento do produto incorreto | Baixa | Alto | Comunicação constante entre os membros para manter o alinhamento da equipe | Mitigar |
+| Funcionalidades com maior dificuldade que o esperado | Aumento do tempo de desenvolvimento do projeto, aumentando o custo | Alta | Alto | Estudo prévio sobre as tecnologias mais desafiadoras relativas ao projeto | Mitigar |
 | Baixa compreensão e aplicação da metodologia | Desenvolvimento mal orientado, levando a retrabalho e aumento de custo e tempo | Alta | Alto | Alinhamento sobre os objetivos de cada metodologia, bem como suas práticas | Mitigar |
 | Baixa motivação de ambas as equipes | Desenvolvimento atrasado, aumentando custo e tempo do projeto | Média | Alto | Observação por parte da equipe de gerência de cada indivíduo da equipe de desenvolvimento, de forma a fornecer todo suporte necessário | Mitigar |
 | Não respeito aos prazos e cronogramas | Atraso no desenvolvimento das atividades e entregas | Alta | Alto | Comunicação constante entre os membros para manter o alinhamento as atividades e datas de entrega. | Mitigar |
