@@ -623,7 +623,7 @@ Logo após mantidas a pergunta e a(s) _tag(s)_ o usuário/administrador será re
 ####5.1. Realizar pergunta
 Após mantidas as _tags_ o usuário terá a opção de Realizar uma nova pergunta.
 
-### **UC XX – Manter Resposta**
+### **UC 12 – Manter Resposta**
 
 #### **1. Manter Resposta**
 
