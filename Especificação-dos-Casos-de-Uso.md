@@ -622,3 +622,66 @@ Logo após mantidas a pergunta e a(s) _tag(s)_ o usuário/administrador será re
 
 ####5.1. Realizar pergunta
 Após mantidas as _tags_ o usuário terá a opção de Realizar uma nova pergunta.
+
+### **UC XX – Manter Resposta**
+
+#### **1. Manter Resposta**
+
+#### **1.1 Descrição:**
+
+O caso de uso Manter Resposta visa atender membros de sala que gostariam de responder uma pergunta.
+
+#### **1.2 Atores:**
+
+- Membro
+
+#### **2. FLUXO DE EVENTOS**
+
+#### **2.1 Fluxo Principal:**
+
+Esse caso de uso é opcional ao usuário, sendo que se selecionada essa opção:
+
+1. Cadastrado em uma sala, o usuário irá selecionar o _link_ para fazer uma pergunta.
+2. O usuário tem a opção de responder uma pergunta com um campo de texto.
+3. Digita a sua resposta e envia.
+4. Após enviar a resposta poderá:
+  1. Fazer outra pergunta[FA\_01]
+  2. Fazer outra Resposta[FA\_02]
+  3. Retornar ao _feed_ da sala[FA\_03]
+5. Encerra-se o caso de uso.
+
+#### **2.2 Fluxo Alternativo:**
+
+#### **FA\_01 – Fazer outra pergunta**
+
+1. O usuário seleciona o _link_ para perguntar novamente
+2. Selecionado o _link_, o usuário retorna ao campo para perguntar.
+3. Encerra-se o caso de uso de uso.
+
+**FA\_02 – Fazer outra resposta**
+
+1. O Membro digita novamente no campo de resposta.
+
+1. O Membro enviar a resposta.
+
+#### **FA\_03 – Retornar ao **** feed**
+
+1. O usuário seleciona o _link_ para retornar ao _feed_ da sala.
+2. O usuário retorna para o _feed_ contendo as perguntas feitas na sala.
+3. Encerra-se o caso de uso.
+
+#### **3. CONDIÇÕES PRÉVIAS**
+
+#### **3.1. Realizar **** Login ****:**
+
+Para poder perguntar em anônimo o usuário deverá ter feito o _Login_ com a sua conta cadastrada.
+
+#### **3.2. Cadastrar em Sala:**
+
+Para perguntar em anônimo o usuário deve estar cadastrado em uma sala.
+
+#### **4. CONDIÇÕES POSTERIORES**
+
+#### **4.1. Redirecionar a pergunta feita**
+
+Encerrado o caso de uso &quot;Manter Resposta&quot;, a aplicação irá redirecionar o membro para a resposta que ele fez.
