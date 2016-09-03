@@ -18,9 +18,11 @@
 |  01/09/2016 | 1.2 | Casos de Uso: Manter Sala | Thalissson Melo |
 |  02/09/2016 | 1.3 | Correções Gerais no Documento | Matheus Richard |
 |  03/09/2016 | 1.4 | Formatação do Documento | Lucas Martins |
+|  03/09/2016 | 1.5 | Correções Gerais no Documento| Matheus de Sousa Bernardo |
 
 
-####UC 01 – Fazer Login
+
+####UC 01 – Realizar Login
 
 ####1. FAZER LOGIN
 
@@ -68,7 +70,7 @@ Um usuário é obrigado a possuir um e-mail e uma senha para logar no seu perfil
 Os usuários podem vir a ter problemas caso esqueçam login e senha.
 
 
-###UC 02 – Realizar Cadastro
+###UC 02 – Manter Membro
 
 
 ####1. REALIZAR CADASTRO
@@ -344,7 +346,7 @@ O usuário deve estar cadastrado em uma sala para fazer uma pergunta e anexar um
 ####4.1. Redirecionar ao _feed_ de mensagens
 Ao final do caso de uso o usuário é redirecionado ao feed de mensagens
 
-###UC 06 - Busacar
+###UC 06 - Realizar Busca
 
 ####1. BUSCAR
 
@@ -391,9 +393,9 @@ Para pesquisar uma pergunta p usuário deve estar cadastrado em uma sala.
 ####4.1. Redirecionar a uma lista de resultados
 O usuário é redirecionado para uma página com salas/perguntas relacionadas às palavras-chave pesquisadas 
 
-###UC 07 - Perguntar em Anônimo
+###UC 07 - Perguntar em Anonimato
 
-####1. PERGUNTAR EM ANÔNIMO
+####1. PERGUNTAR EM Anonimato
 
 ####1.1 Descrição:
 O caso de uso da Pergunta Anônima visa atender os usuários que pretendem fazer algum tipo de questionamento sem que sejam identificados.
@@ -451,15 +453,15 @@ Para perguntar em anônimo o usuário deve estar cadastrado em uma sala.
 ####4.1. Redirecionar a pergunta feita
 Encerrado o caso de uso “Perguntar em anônimo”, a aplicação irá redirecionar o usuário para a pergunta que ele fez.
 
-###UC 08 - Banir Usuários
+###UC 08 - Banir Membro
 
 ####1. BANIR USUÁRIOS
 
 ####1.1 Descrição:
-Esse caso de uso só poderá ser realizado por um administrador, de maneira que o administrador poderá remover qualquer usuário da sala criada.
+Esse caso de uso só poderá ser realizado por um moderador de sala, de maneira que o administrador poderá remover qualquer usuário da sala criada.
 
 ####1.2 Atores:
-- Administrador
+- Moderador de sala
 
 ####2. FLUXO DE EVENTOS
 
@@ -548,7 +550,7 @@ Após confirmada a denuncia a aplicação redireciona o usuario para a pergunta 
 ####5.1. Visualizar _feed_
 Confirmada a denuncia, o usuario terá a opção de visualizar o _feed_ de perguntas da sala.
 
-###UC 10 - Favoritar Pergunta
+###UC 10 - Curtir Pergunta
 
 ####1. FAVORITAR PERGUNTA
 
