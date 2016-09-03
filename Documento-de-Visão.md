@@ -24,6 +24,7 @@
 | 23/08/2016 | 1.8 | Editando "4.2 - Resumo dos Recursos" | Matheus Joranhezon |
 | 23/08/2016 | 1.9 | Editando "1.4 - Visão Geral" | Matheus Joranhezon |
 | 24/08/2016 | 2.0 | Formatação de tabelas | Lucas Martins |
+| 03/09/2016 | 2.1 | Revisões e ajustes | Álax Alves |
 
 
 
@@ -296,21 +297,21 @@ A plataforma tem como objetivo a facilitação da interação entre alunos e pro
 #### 4.2. Resumo dos recursos
 | Beneficio para o cliente | Recursos de Suporte |
 |--------------------------|---------------------|
-|Interação entre alunos e professores ampliada | Feed em tempo real para que o professor possa visualizar as dúvidas presentes nos alunos, de maneira que a aula não seja interrompida. Além disso, existe a possibilidade dos próprios colegas de classe responder tal dúvida. |
+|Interação entre alunos e professores ampliada | _Feed_ em tempo real para que o professor possa visualizar as dúvidas presentes nos alunos, de maneira que a aula não seja interrompida. Além disso, existe a possibilidade dos próprios colegas de classe responder tal dúvida. |
 | Salas de livre acesso |  As salas são de livre acesso para qualquer usuário cadastrado, de maneira que a integração e compartilhamento de informações é ampliado. |
-| Prioridade para perguntas relevantes | Os usuários são capazes de dar prioridade para perguntas populares, por meio de um sistema de like. Por meio desse sistema as perguntas mais relevantes são elevadas ao topo do feed, para maior facilidade de visualização. |
+| Prioridade para perguntas relevantes | Os usuários são capazes de dar prioridade para perguntas populares, por meio de um sistema de _like_. Por meio desse sistema as perguntas mais relevantes são elevadas ao topo do feed, para maior facilidade de visualização. |
 | Sistema de pesquisa | Por meio desse sistema, os alunos serão capazes de pesquisar assuntos de seu interesse por meio de palavras chave. |
 
 ### 5. Recursos do Produto
 
-- Feed com dúvidas postadas por estudantes e outros usuários do sistema
+- _Feed_ com dúvidas postadas por estudantes e outros usuários do sistema
 - Salas abertas para incentivar a colaboração entre alunos
-- Ordenar as perguntas por like
+- Ordenar as perguntas por _like_
 - Possibilidade de ter um moderador
-- Capacidade de replica em comentários de perguntas
+- Capacidade de réplica em comentários de perguntas
 - Possibilidade de anexar arquivos
-- Sistema de tags em perguntas para maior filtragem
-- Denuncia de perguntas para maior moderação
+- Sistema de _tags_ em perguntas para maior filtragem
+- Denúncia de perguntas para maior moderação
 - Sistema de busca de perguntas
 
 ### 6. Restrições
@@ -320,16 +321,16 @@ A proposta do serviço ofertado que é abrangida nesse documento, Owla, envolve 
 
 ### 7. Intervalos de Qualidade
 #### 7.1. Restrições de Implementação
-O modelo arquitetural a ser utilizado no projeto será o padrão MVC (Model - View – Controller), já que este é característico do framework Rails da linguagem de programação Ruby - que foi optada para a implementação do sistema.
+O modelo arquitetural a ser utilizado no projeto será o padrão MVC (_Model - View – Controller_), já que este é característico do _framework_ _Rails_ da linguagem de programação _Ruby_ - que foi optada para a implementação do sistema.
 
 #### 7.2. Requisitos do Sistema
-O sistema poderá ser acessado em computadores pessoais - notebook, desktop – utilizando-se  de um serviço de internet. Sendo uma aplicação Web compatível com os principais sistemas operacionais (Linux, Mac, Windows), acessada através do browser ou então através do navegador de um dispositivo móvel.
+O sistema poderá ser acessado em computadores pessoais - _notebook_, _desktop_ – utilizando-se  de um serviço de internet. Sendo uma aplicação _Web_ compatível com os principais sistemas operacionais (_Linux, Mac, Windows_), acessada através do _browser_ ou então através do navegador de um dispositivo móvel.
 
-#### 7.3. Requisitos de Design
-O sistema deverá possuir meios que implementam uma arquitetura que facilitará a concepção de um software que irá utilizar recursos em tempo real.
+#### 7.3. Requisitos de _Design_
+O sistema deverá possuir meios que implementam uma arquitetura que facilitará a concepção de um _software_ que irá utilizar recursos em tempo real.
 
 #### 7.4. Requisitos de Portabilidade    
-O sistema será disponibilizado em formato de site, que modo que será melhor acessado através dos navegadores Google Chrome e/ou Firefox. Ademais, devido as características flexíveis apresentadas pela aplicação, o sistema será acessível também via browser no celular.
+O sistema será disponibilizado em formato de site, que modo que será melhor acessado através dos navegadores _Google_ _Chrome_ e/ou _Firefox_. Ademais, devido as características flexíveis apresentadas pela aplicação, o sistema será acessível também via _browser_ no celular.
 
 #### 7.5. Requisitos de Confiabilidade
 O sistema deve se comprometer em apresentar informações confiáveis para o usuário do sistema, entretanto dependerá diretamente dos demais usuários, uma vez que o conteúdo apresentado será de autoria destes.
