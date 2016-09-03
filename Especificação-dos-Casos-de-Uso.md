@@ -685,3 +685,62 @@ Para perguntar em anônimo o usuário deve estar cadastrado em uma sala.
 #### **4.1. Redirecionar a pergunta feita**
 
 Encerrado o caso de uso &quot;Manter Resposta&quot;, a aplicação irá redirecionar o membro para a resposta que ele fez.
+
+  ### **UC 13 - Denunciar Resposta**
+
+  #### **1. DENUNCIAR Respota**
+
+  #### **1.1 Descrição:**
+
+  Esse caso de uso refere-se ao poder que possuem demais usuários de denunciar alguma Respota feita por outro usuário. De maneira que o usuário irá sinalizar na Respota que deseja denunciar.
+
+  #### **1.2 Atores:**
+
+  - Usuário
+  - Administrador
+
+  #### **2. FLUXO DE EVENTOS**
+
+  #### **2.1 Fluxo Principal:**
+
+  Esse caso de uso é opcional, sendo que o usuário o inicia ao sinalizar na Respota que deseja denunciar.
+
+  1. O usuário visualiza no _feed_ a Respota que deseja denunciar.
+  2. O usuário clica no _link_ para denunciar.
+  3. O usuário recebe uma confirmação da denuncia:
+    1. [FA01] Cancelar a denuncia.
+    2. [FA02] Confirmar a denuncia.
+  4. Encerra-se o caso de uso.
+
+  #### **2.2 Fluxo Alternativo:**
+
+  #### **FA01 – Cancelar Denuncia:**
+
+  1. O usuário clica no _link_ para cancelar denuncia.
+  2. Retorna ao caminho da Respota.
+  3. Encerra-se o caso de uso.
+
+  #### **FA02 – Confirmar denuncia.**
+
+  1. O usuario clica no _link_ para confirmar denuncia.
+  2. A Respota fica sinalizada como uma Respota denunciada.
+  3. O moderador da sala recebe uma notificação que houve uma Respota denunciada em sua sala.
+  4. Encerra-se caso de uso.
+
+  #### **3. CONDIÇÕES PREVIAS**
+
+  #### **3.1. Realizar **** Login**
+
+  O usuário deveŕa ter previamente feito _login_ no sistema para poder denunciar alguma Respota.
+
+  #### **4 CONDIÇÕES POSTERIORES**
+
+  #### **4.1. Redirecionar para a Respota**
+
+  Após confirmada a denuncia a aplicação redireciona o usuario para a Respota a qual ele denunciou.
+
+  #### **5 PONTOS DE EXTENSÃO**
+
+  #### **5.1. Visualizar **** feed**
+
+  Confirmada a denuncia, o usuario terá a opção de visualizar o _feed_ de Respotas da sala.
