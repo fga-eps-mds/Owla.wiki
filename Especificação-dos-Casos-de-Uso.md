@@ -16,7 +16,7 @@
 |  31/08/2016 | 1.0 | Formatação do Documento | Lucas Martins |
 |  01/09/2016 | 1.1 | Casos de Uso: Realizar Cadastro | Thalissson Melo |
 |  01/09/2016 | 1.2 | Casos de Uso: Manter Sala | Thalissson Melo |
-|  01/09/2016 | 1.3 | Correções Gerais no Documento | Matheus Richard |
+|  02/09/2016 | 1.3 | Correções Gerais no Documento | Matheus Richard |
 
 
 ####UC 01 – Fazer Login
