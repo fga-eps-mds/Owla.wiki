@@ -67,3 +67,24 @@
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
 | TC24 - Pergunta em anônimo feita com sucesso| Membro faz pergunta em modo anônimo  | Mensagem é postada no feed de maneira anônima | ----- | ----- |
 |TC25 - Falha na pergunta em anônimo| Membro não faz pergunta em modo anônimo | Sistema retorna mensagem de erro | ------ | ------ |
+##09 - Denunciar Pergunta
+| Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
+| ------------- | :-----: | ------------------ | :--------------: | ------ |
+| TC26 - Denúncia feita com sucesso | Tentativa de efetuar denúncia | Denúncia realizada com sucesso | ----- | ----- |
+| TC27 - Falha na Denuncia | Tentativa de denúncia por usuário não logado, ou não cadastrado em sala, ou com campos inválidos | Denúncia não realizada | ----- | ----- |
+
+##10 - Favoritar Pergunta
+| Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
+| ------------- | :-----: | ------------------ | :--------------: | ------ |
+| TC28 - Pergunta Favoritada com Sucesso | Tentativa de favoritar pergunta | Pergunta favoritada com sucesso | ----- | ----- |
+| TC29 - Falha ao Favoritar Pergunta | Tentativa de favoritar pergunta por usuário não logado ou não cadastrado em sala| Pergunta não favoritada | ----- | ----- |
+
+##11 - Manter _Tag_
+| Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
+| ------------- | :-----: | ------------------ | :--------------: | ------ |
+| TC30 - _Tag_ adicionada com sucesso | Tentativa de inclusão de _tag_ em uma pergunta | Tag adicionada com sucesso | ----- | ----- |
+| TC31 - Falha na adição de _Tag_ | Tentativa de adição de _tag_ por usuário não logado, ou não cadastrado em sala, ou com campos inválidos | _Tag_ não adicionada | ----- | ----- |
+| TC32 - Edição de _Tag_ feita com sucesso | Campos de edição de uma _tag_ preenchidos corretamente | _Tag_ editada com sucesso | ----- | ----- |
+| TC33 - Falha na Edição de _Tag_ | Campos de edição de uma _tag_ preenchidos incorretamente | Edição de _Tag_ não realizada | ----- | ----- |
+| TC34 - Exclusão de _Tag_ feita com sucesso | Solicitação de exclusão de _tag_ do Banco de Dados | _Tag_ excluida com sucesso | ----- | ----- |
+| TC35 - Falha na Exclusão de _Tag_ | Tentativa de exclusão de _tag_ por usuário não logado ou não cadastrado em sala | _Tag_ não excluida | ----- | ----- |
