@@ -15,6 +15,7 @@
 | 03/09/2016 | 1.1 | Editando caso de uso 11 | Lucas Martins |
 | 03/09/2016 | 1.2 | Editando caso de uso 15 | Matheus Joranhezon |
 | 04/09/2016 | 1.3 | Editando Manter Membro e Manter Sala | Matheus Joranhezon |
+| 04/09/2016 | 1.4 | Adicionando caso de uso Banir Membro | Matheus Joranhezon |
 
 
 ##01 - Realizar Login
@@ -41,13 +42,8 @@
 | TC11 - Exclusão de Sala feita com Sucesso | O moderador excluiu a sala e todo o conteúdo presente nela | A sala foi excluída com sucesso | ------ | ------ |
 
 
-##04 - Cadastrar em Sala
-| Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
-| ------------- | :-----: | ------------------ | :--------------: | ------ |
-| TC09 - Cadastrado com sucesso | Cadastro de sala com informações válidas | Cadastro bem-sucedido | ----- | ----- |
-| TC10 - Cadastrado com sucesso | Cadastro de sala com informações inválidas | Falha no cadastro | ----- | ----- |
 
-##05 - Manter Pergunta
+##04 - Manter Pergunta
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
 | TC11 - Pergunta criada com sucesso | Cadastro válido de pergunta | Cadastro bem-sucedido | ----- | ----- |
@@ -57,7 +53,7 @@
 | TC15 - Exclusão Feita com Sucesso | Exclusão válida de pergunta | Falha na edição | ----- | ----- |
 | TC16 - Falha na Exclusão | Exclusão inválida de pergunta | Falha na exclusão | ----- | ----- |
 
-##06 - Manter Arquivo
+##05 - Manter Arquivo
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
 | TC17 - Anexo de arquivo feito com sucesso | Anexo válido de arquivo | Anexo bem-sucedido | ----- | ----- |
@@ -66,17 +62,24 @@
 | TC20 - Falha no anexo de um arquivo | Anexo inválido de arquivo | Falha no anexo | ----- | ----- |
 | TC21 - Falha na edição de um arquivo | Edição inválida de anexo | Falha na edição | ----- | ----- |
 
-##07 - Realizar Busca
+##06 - Realizar Busca
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
 | TC22 - Busca realizada com sucesso | Tópico pesquisado está no banco | Sistema retorna tópico pesquisado | ----- | ----- |
 |TC23 - Falha na busca| Tópico pesquisado não está no banco | Sistema retorna mensagem explicando que não existe o tópico | ------ | ------ |
 
-##08 - Perguntar em Anônimo
+##07 - Perguntar em Anônimo
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
 | TC24 - Pergunta em anônimo feita com sucesso| Membro faz pergunta em modo anônimo  | Mensagem é postada no feed de maneira anônima | ----- | ----- |
 |TC25 - Falha na pergunta em anônimo| Membro não faz pergunta em modo anônimo | Sistema retorna mensagem de erro | ------ | ------ |
+
+##08 - Banir Membro
+| Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
+| ------------- | :-----: | ------------------ | :--------------: | ------ |
+| TCXX - Membro Banido com Sucesso | O moderador de sala excluiu o membro da sala. | O membro foi excluído da sala | ----- | ------ |
+
+
 ##09 - Denunciar Pergunta
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
@@ -98,6 +101,12 @@
 | TC33 - Falha na Edição de _Tag_ | Campos de edição de uma _tag_ preenchidos incorretamente | Edição de _Tag_ não realizada | ----- | ----- |
 | TC34 - Exclusão de _Tag_ feita com sucesso | Solicitação de exclusão de _tag_ do Banco de Dados | _Tag_ excluida com sucesso | ----- | ----- |
 | TC35 - Falha na Exclusão de _Tag_ | Tentativa de exclusão de _tag_ por usuário não logado ou não cadastrado em sala | _Tag_ não excluida | ----- | ----- |
+
+##14 - Cadastrar em Sala
+| Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
+| ------------- | :-----: | ------------------ | :--------------: | ------ |
+| TC09 - Cadastrado com sucesso | Cadastro de sala com informações válidas | Cadastro bem-sucedido | ----- | ----- |
+| TC10 - Cadastrado com sucesso | Cadastro de sala com informações inválidas | Falha no cadastro | ----- | ----- |
 
 ##15 - Visualizar Autores
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
