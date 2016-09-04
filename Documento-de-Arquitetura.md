@@ -142,6 +142,10 @@ Usada exclusivamente por membros, essa funcionalidade permite que o membro que d
 ####4.2.11 Manter _Tags_
 Usada  por membros e moderadores de sala, as _tags_ ajudam a definir o tema da pergunta podendo posteriormente tanto os membros como os moderadores de sala pesquisarem perguntas feitas pelas _tags_ adicionadas nas mesmas.
 
+####4.2.12 Manter Resposta
+
+####4.2.13
+
 ### 5. Visão Lógica
 
 #### 5.1 Visão Geral
