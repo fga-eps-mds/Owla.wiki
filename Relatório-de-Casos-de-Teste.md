@@ -16,6 +16,9 @@
 | 03/09/2016 | 1.2 | Editando caso de uso 15 | Matheus Joranhezon |
 | 04/09/2016 | 1.3 | Editando Manter Membro e Manter Sala | Matheus Joranhezon |
 | 04/09/2016 | 1.4 | Adicionando caso de uso Banir Membro | Matheus Joranhezon |
+| 04/09/2016 | 1.5 | Editando caso de uso 12 | Lucas Martins |
+| 04/09/2016 | 1.5 | Editando caso de uso 13 | Lucas Martins |
+| 04/09/2016 | 1.6 | Editando caso de uso 10 | Lucas Martins |
 
 
 ##01 - Realizar Login
