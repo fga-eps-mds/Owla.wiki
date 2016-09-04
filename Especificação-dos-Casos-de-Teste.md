@@ -24,6 +24,9 @@
 | 03/09/2016 | 1.8 | Edição de Documento | Matheus Joranhezon |
 | 03/09/2016 | 1.9 | Adicionando Caso de Uso Banir Membro | Matheus Joranhezon |
 | 03/09/2016 | 2.0 | Adicionando Caso de Uso Visualizar Autores | Matheus Joranhezon |
+| 03/09/2016 | 2.1 | Correções Ortográficas | Lucas Martins |
+| 03/09/2016 | 2.2 | Adicionando Caso de Uso Manter Resposta | Lucas Martins |
+| 03/09/2016 | 2.3 | Adicionando Caso de Uso Denunciar Resposta | Lucas Martins |
 
 ###Caso de Uso 01 - Realizar _Login_
 
