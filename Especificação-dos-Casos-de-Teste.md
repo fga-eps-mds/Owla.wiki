@@ -21,6 +21,7 @@
 | 03/09/2016 | 1.5 | Corrigindo o Documento Como um Todo| Matheus Richard |
 | 03/09/2016 | 1.6 | Adicionando um caso de teste em Manter Sala | Matheus Joranhezon |
 | 03/09/2016 | 1.7 | Edição de Documento | Matheus Joranhezon |
+| 03/09/2016 | 1.8 | Edição de Documento | Matheus Joranhezon |
 
 ###Caso de Uso 01 - Realizar _Login_
 
@@ -90,21 +91,8 @@
 - Dados Necessários: Matéria, Tópico.
 
 
-###Caso de Uso 04 - Cadastrar em Sala
 
-####TC11 - Cadastrado com sucesso
-- Descrição: O membro pode se cadastrar em quaisquer salas criadas na plataforma, independente se o assunto se relaciona com a área que ele estuda.
-- Pré-condições: O membro deve estar logado em sua conta previamente. A sala deve ter sido criada antecipadamente por outro membro.
-- Pós-condições: O membro poderá fazer perguntas, fazer _upload_ arquivos, curtir perguntas, etc.
-- Dados Necessários: N/A.
-
-####TC12 - Falha no Cadastro
-- Descrição: O membro não conseguiu se cadastrar em uma sala. Isso acontece quando o membro não está logado em sua conta.
-- Pré-condição: O membro não está logado em sua conta.
-- Pós-condição: O membro receberá uma mensagem de erro, informando-o que ele não está logado.
-- Dados Necessários: N/A.
-
-###Caso de Uso 05 - Manter Pergunta
+###Caso de Uso 04 - Manter Pergunta
 
 ####TC13 - Pergunta criada com sucesso
 - Descrição: O sistema verifica se o membro preencheu corretamente todos os campos.
@@ -142,7 +130,7 @@
 - Pós-condição: O membro receberá uma mensagem de erro, informando-o da falha na exclusão.
 - Dados Necessários: N/A.
 
-###Caso de Uso 06 - Manter Arquivo
+###Caso de Uso 05 - Manter Arquivo
 
 ####TC19 - Anexo de arquivo feito com sucesso
 - Descrição: O sistema anexou o arquivo à mensagem com sucesso.
@@ -174,7 +162,7 @@
 - Pós-condição: Uma mensagem de erro é demonstrada para o membro, de maneira à informa-lo sobre o erro.
 - Dados Necessários: N/A
 
-###Caso de Uso 07 - Buscar
+###Caso de Uso 06 - Buscar
 
 ####TC24 - Busca realizada com sucesso
 - Descrição: O sistema foi capaz de encontrar salas relacionadas ao assunto que o membro procurou.
@@ -188,7 +176,7 @@
 - Pós-condição: O membro é redirecionado até uma página que o informa da falta de salas sobre o assunto pesquisado.
 - Dados Necessários: PalavraChave.
 
-###Caso de Uso 08 - Perguntar em Anônimo
+###Caso de Uso 07 - Perguntar em Anônimo
 
 ####TC26 - Pergunta em anônimo feita com sucesso.
 - Descrição: O membro fez uma pergunta em anônimo com sucesso.
@@ -202,7 +190,7 @@
 - Pós-condição: O membro receberá uma mensagem de erro informando-o sobre o problema.
 - Dados Necessários:  Conteúdo da pergunta, _Tag_(s).
 
-###Caso de Uso 10 - Denunciar Pergunta
+###Caso de Uso 08 - Denunciar Pergunta
 
 ####TC28 - Denúncia feita com sucesso
 - Descrição: A denúncia da pergunta foi feita com sucesso.
@@ -216,7 +204,7 @@
 - Pós-condição: O membro receberá uma mensagem informando-o do erro ocorrido ao se processar a denúncia.
 - Dados Necessários: Conteúdo da denúncia.
 
-###Caso de Uso 11 - Favoritar Pergunta
+###Caso de Uso 10 - Favoritar Pergunta
 
 ####TC30 - Pergunta Favoritada com Sucesso
 - Descrição: A pergunta foi favoritada com sucesso.
@@ -230,7 +218,7 @@
 - Pós-condição: O membro receberá uma mensagem informando-o que a pergunta não pôde ser favoritada. 
 - Dados Necessários: N/A.
 
-###Caso de Uso 12 - Manter _Tag_
+###Caso de Uso 11 - Manter _Tag_
 
 ####TC32 - _Tag_ Adicionada com Sucesso
 - Descrição: A _tag_ foi adicionada com sucesso.
@@ -266,4 +254,18 @@
 - Descrição: O sistema avaliou a requisição do membro e não pôde excluir a _tag_. 
 - Pré-condição: O membro não está logado ou não está mantendo a pergunta a qual a _tag_ pertence.
 - Pós-condição: O membro receberá uma mensagem de erro, informando-o da falha na exclusão.
+- Dados Necessários: N/A.
+
+###Caso de Uso 14 - Cadastrar em Sala
+
+####TC11 - Cadastrado com sucesso
+- Descrição: O membro pode se cadastrar em quaisquer salas criadas na plataforma, independente se o assunto se relaciona com a área que ele estuda.
+- Pré-condições: O membro deve estar logado em sua conta previamente. A sala deve ter sido criada antecipadamente por outro membro.
+- Pós-condições: O membro poderá fazer perguntas, fazer _upload_ arquivos, curtir perguntas, etc.
+- Dados Necessários: N/A.
+
+####TC12 - Falha no Cadastro
+- Descrição: O membro não conseguiu se cadastrar em uma sala. Isso acontece quando o membro não está logado em sua conta.
+- Pré-condição: O membro não está logado em sua conta.
+- Pós-condição: O membro receberá uma mensagem de erro, informando-o que ele não está logado.
 - Dados Necessários: N/A.
