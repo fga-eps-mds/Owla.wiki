@@ -29,6 +29,26 @@
 | 03/09/2016 | 2.3 | Adicionando Caso de Uso Denunciar Resposta | Lucas Martins |
 | 03/09/2016 | 2.4 | Adicionando Numeração Casos de Teste | Matheus Joranhezon |
 
+----------------------------------------------------------------------------------
+
+* [UC01 - Realizar Login](t#caso-de-uso-01---realizar-login)
+* [UC02 - Manter Membro](#caso-de-uso-02---manter-membro)
+* [UC03 - Manter Sala](#caso-de-uso-03---manter-sala)
+* [UC04 - Manter Pergunta](#caso-de-uso-04---manter-pergunta)
+* [UC05 - Manter Arquivo](#caso-de-uso-05---manter-arquivo)
+* [UC06 - Realizar Busca](#caso-de-uso-06---realizar-busca)
+* [UC07 - Perguntar em Anonimato](#caso-de-uso-07---perguntar-em-anonimato)
+* [UC08 - Banir Membro](#caso-de-uso-08---banir-membro)
+* [UC09 - Denunciar Pergunta](#caso-de-uso-09---denunciar-pergunta)
+* [UC10 - Favoritar Pergunta](#caso-de-uso-10---curtir-pergunta)
+* [UC11 - Manter Tags](#caso-de-uso-11---manter-tag)
+* [UC12 - Manter Resposta](#caso-de-uso-12---manter-resposta)
+* [UC13 - Manter Resposta](#caso-de-uso-13---denunciar-resposta)
+* [UC14 - Cadastrar em Sala](#caso-de-uso-14---cadastrar-em-sala)
+* [UC15 - Visualizar Autores](#uc15--visualizar-autores)
+
+----------------------------------------------------------------------------------
+
 
 ###Caso de Uso 01 - Realizar _Login_
 
@@ -341,9 +361,9 @@
 - Pós-condição: O membro receberá uma mensagem de erro, informando-o que ele não está logado.
 - Dados Necessários: N/A.
 
-###UC48 – Visualizar Autores
+###UC15 – Visualizar Autores
 
-####TCXX – Autores visualizados com sucesso
+####TC48 – Autores visualizados com sucesso
 - Descrição: O moderador  foi capaz de acessar a sala de .
 - Pré-condições: O moderador de sala deve estar logado em sua conta.
 - Pós-condições: O moderador pode banir membros da sala.
