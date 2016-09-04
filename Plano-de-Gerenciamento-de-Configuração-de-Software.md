@@ -43,7 +43,7 @@ A política de branches seguirá o esquema a seguir:
 
 Primeiramente, haverão dois repositórios: o primeiro é o repositório oficial do projeto, que será mantido pela equipe de gestão; já o segundo é o repositório que será utilizado pela equipe de desenvolvimento, que será criado a partir de um _fork_ do repositório oficial. Além destes repositórios, cada membro da equipe terá um repositório local do projeto.
 
-A política de branches que será utilizada no decorrer do projeto seguirá o modelo descrito na imagem acima: para cada funcionalidade a ser implementada será criada uma _branch_ a partir da _branch master_, que estará em constante atualização com a _branch master_ do repositório _fork_. 
+A política de branches que será utilizada no decorrer do projeto seguirá o modelo descrito na imagem acima: para cada funcionalidade a ser implementada será criada uma _branch_ a partir da _branch devel_, que estará em constante atualização com a _branch master_ do repositório _fork_. 
 
 Assim que cada funcionalidade for completada, será aberto um _pull request_ (feito pela equipe de desenvolvimento) da branch correspondente à funcionalidade para a branch devel, para que esta seja aprovada. Caso esta seja de fato aprovada, será aberto outro _pull request_ (por parte da equipe de gestão) a partir da _branch devel_ do repositório _fork_ para a _branch devel_ do repositório oficial, para que as funcionalidades implementadas sejam integradas ao repositório oficial.
 
