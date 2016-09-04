@@ -182,16 +182,16 @@
 - Pós-condição: O membro é redirecionado até uma página que o informa da falta de salas sobre o assunto pesquisado.
 - Dados Necessários: PalavraChave.
 
-###Caso de Uso 07 - Perguntar em Anônimo
+###Caso de Uso 07 - Perguntar em Anonimato
 
 ####TC26 - Pergunta em anônimo feita com sucesso.
-- Descrição: O membro fez uma pergunta em anônimo com sucesso.
+- Descrição: O membro fez uma pergunta em anonimato com sucesso.
 - Pré-condição: O membro deve estar logado e dentro de uma sala.
 - Pós-condição: A mensagem será postada no feed de maneira anônima.
 - Dados Necessários:  Conteúdo da pergunta, _Tag_(s).
 
-####TC27 - Falha na pergunta em anônimo
-- Descrição: O membro não foi capaz de fazer a pergunta em anônimo pois preencheu os campos obrigatórios de maneira insatisfatória. Além disso, o membro pode não estar cadastrado na sala ou não logado.
+####TC27 - Falha na pergunta em anonimato
+- Descrição: O membro não foi capaz de fazer a pergunta em anonimato pois preencheu os campos obrigatórios de maneira insatisfatória. Além disso, o membro pode não estar cadastrado na sala ou não logado.
 - Pré-condição: O membro não está logado, não preencheu os campos obrigatórios de maneira satisfatória ou não está cadastrado na sala.
 - Pós-condição: O membro receberá uma mensagem de erro informando-o sobre o problema.
 - Dados Necessários:  Conteúdo da pergunta, _Tag_(s).
@@ -218,18 +218,18 @@
 - Pós-condição: O membro receberá uma mensagem informando-o do erro ocorrido ao se processar a denúncia.
 - Dados Necessários: Conteúdo da denúncia.
 
-###Caso de Uso 10 - Favoritar Pergunta
+###Caso de Uso 10 - Curtir Pergunta
 
-####TC30 - Pergunta Favoritada com Sucesso
-- Descrição: A pergunta foi favoritada com sucesso.
+####TC30 - Pergunta Curtida com Sucesso
+- Descrição: A pergunta foi Curtida com sucesso.
 - Pré-condição: O membro deve estar logado e cadastrado na sala em que a pergunta foi feita.
-- Pós-condição: O membro receberá uma mensagem informando-o que a pergunta foi favoritada com sucesso. 
+- Pós-condição: O membro receberá uma mensagem informando-o que a pergunta foi curtida com sucesso. 
 - Dados Necessários: N/A.
 
-####TC31 - Falha Favoritação de Pergunta 
-- Descrição: A pergunta não pôde ser favoritada.
+####TC31 - Falha ao curtir Pergunta 
+- Descrição: A pergunta não pôde ser curtida.
 - Pré-condição: O membro não está logado ou cadastrado na sala em que a pergunta foi feita.
-- Pós-condição: O membro receberá uma mensagem informando-o que a pergunta não pôde ser favoritada. 
+- Pós-condição: O membro receberá uma mensagem informando-o que a pergunta não pôde ser curtida. 
 - Dados Necessários: N/A.
 
 ###Caso de Uso 11 - Manter _Tag_
