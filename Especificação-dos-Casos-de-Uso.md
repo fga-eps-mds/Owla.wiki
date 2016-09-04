@@ -20,10 +20,11 @@
 |  03/09/2016 | 1.4 | Formatação do Documento | Lucas Martins |
 |  03/09/2016 | 1.5 | Correções Gerais no Documento| Matheus de Sousa Bernardo |
 |  03/09/2016 | 1.6 | Adicionando Caso de Uso: Cadastrar em Sala| Matheus Joranhezon |
-|  03/09/2016 | 1.7 | Adicionando Caso de Uso: Visualizar Atores| Matheus Joranhezon |
+|  03/09/2016 | 1.7 | Adicionando Caso de Uso: Visualizar Autores| Matheus Joranhezon |
 |  03/09/2016 | 1.8 | Edições Gerais no Documento| Matheus Joranhezon |
 |  03/09/2016 | 1.9 | Adicionando link no Documento| Matheus Joranhezon |
 |  03/09/2016 | 2.0 | Adicionando link no Documento| Matheus Joranhezon |
+|  03/09/2016 | 2.1 | Revisão de Ortografia| Lucas Martins |
 
 ------------------------------------------------------------------------------------------
 * [UC01 - Realizar Login](#uc-01--realizar-login)
@@ -40,7 +41,7 @@
 * [UC12 - Manter Resposta](#uc-12--manter-resposta)
 * [UC13 - Manter Resposta]()
 * [UC14 - Cadastrar em Sala](#uc14---cadastrar-em-sala)
-* [UC15 - Visualizar Atores](#uc15---visualizar-atores)
+* [UC15 - Visualizar Autores](#uc15---visualizar-autores)
 ------------------------------------------------------------------------------------------
 
 ####UC 01 – Realizar Login
@@ -785,7 +786,7 @@ O usuário pode fazer upload de arquivos na sala.
 O usuário pode responder à uma pergunta feita na sala. 
 
 
-###UC15 - Visualizar Atores
+###UC15 - Visualizar Autores
 
 #####15.1.1.Descrição
 Essa funcionalidade é utilizada para que o moderador de sala possa visualizar os membros que estão cadastrados em sua sala.
