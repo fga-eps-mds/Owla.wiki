@@ -143,8 +143,17 @@ Usada exclusivamente por membros, essa funcionalidade permite que o membro que d
 Usada  por membros e moderadores de sala, as _tags_ ajudam a definir o tema da pergunta podendo posteriormente tanto os membros como os moderadores de sala pesquisarem perguntas feitas pelas _tags_ adicionadas nas mesmas.
 
 ####4.2.12 Manter Resposta
+Esta função permite que membros cadastrados em uma sala possam responder perguntas, além de visualizar as respostas dos outros membros. Também é possível a edição e a exclusão das respostas.
 
-####4.2.13
+####4.2.13 Denunciar Resposta
+Por meio desta função, os membros podem denunciar respostas consideradas inadequadas ou fora de contexto.
+Um grande número de denúncias podem indicar uma resposta inapropriada para aquela sala.
+
+####4.2.14 Visualizar Autores
+Esta funcionalidade é de uso exclusivo do moderador de sala. Ela permite a visualização dos autores de todas as perguntas e respostas daquela sala, inclusive as realizadas em anonimato.
+
+####4.2.15 Cadastrar em Sala
+Permite que qualquer membro da plataforma se torne membro de uma sala previamente criada, podendo, assim, visualizar o _feed_, perguntar e responder.
 
 ### 5. Visão Lógica
 
