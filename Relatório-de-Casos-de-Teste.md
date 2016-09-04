@@ -21,35 +21,36 @@
 | 04/09/2016 | 1.6 | Editando caso de uso 10 | Lucas Martins |
 | 04/09/2016 | 1.7 | Editando numeração dos casos de teste | Matheus Joranhezon |
 | 04/09/2016 | 1.8 | Adicionando links | Matheus Joranhezon |
+| 05/09/2016 | 1.9 | Revisão Geral| Matheus de Sousa Bernardo |
 
 ------------------------------------------------------------------------------------
 
-* [UC01 - Realizar Login](#01---realizar-login)
-* [UC02 - Manter Membro](#02---manter-membro)
-* [UC03 - Manter Sala](#03---manter-sala)
-* [UC04 - Manter Pergunta](#04---manter-pergunta)
-* [UC05 - Manter Arquivo](#05---manter-arquivo)
-* [UC06 - Realizar Busca](#06---realizar-busca)
-* [UC07 - Perguntar em Anonimato](#07---perguntar-em-an%C3%B4nimo)
-* [UC08 - Banir Membro](#08---banir-membro)
-* [UC09 - Denunciar Pergunta](#09---denunciar-pergunta)
-* [UC10 - Favoritar Pergunta](#10---curtir-pergunta)
-* [UC11 - Manter Tags](#11---manter-tag)
-* [UC12 - Manter Resposta](#12---manter-resposta)
-* [UC13 - Manter Resposta](#13---denunciar-resposta)
-* [UC14 - Cadastrar em Sala](#14---cadastrar-em-sala)
-* [UC15 - Visualizar Autores](#15---visualizar-autores)
+* [UC01 - Realizar Login](#1-uc01---realizar-login)
+* [UC02 - Manter Membro](#2-uc02---manter-membro)
+* [UC03 - Manter Sala](#3-uc03---manter-sala)
+* [UC04 - Manter Pergunta](#4-uc04---manter-pergunta)
+* [UC05 - Manter Arquivo](#5-uc05---manter-arquivo)
+* [UC06 - Realizar Busca](#6-uc06---realizar-busca)
+* [UC07 - Perguntar em Anonimato](#7-uc07---perguntar-em-an%C3%B4nimoo)
+* [UC08 - Banir Membro](#8-uc08---banir-membro)
+* [UC09 - Denunciar Pergunta](#9-uc09---denunciar-pergunta)
+* [UC10 - Favoritar Pergunta](#10-uc10---curtir-pergunta)
+* [UC11 - Manter Tags](#11-uc11---manter-tag)
+* [UC12 - Manter Resposta](#12-uc12---manter-resposta)
+* [UC13 - Manter Resposta](#13-uc13---denunciar-resposta)
+* [UC14 - Cadastrar em Sala](#14-uc14---cadastrar-em-sala)
+* [UC15 - Visualizar Autores](#15-uc15---visualizar-autores)
 
 ------------------------------------------------------------------------------------
 
 
-##01 - Realizar Login
+##1. UC01 - Realizar Login
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
 | TC01 - Membro Válido | Login realizado com campos válidos | Login realizado com sucesso | ---- | ----- |
 | TC02 - Membro Inválido | Login realizado utilizando campos inválidos | Falha no Login | ------ |
 
-##02 - Manter Membro
+##2. UC02 - Manter Membro
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
 | TC03 - Membro Cadastrado com Sucesso | Os campos para cadastro foram preenchidos de maneira válida | Membro cadastrado com sucesso | ----- | ----- |
@@ -57,7 +58,7 @@
 | TC05 - Erro na Edição de Cadastro | Os campos para edição de um cadastro foram preenchidos de maneira inválida | Membro não foi editado com sucesso | ------ | ------ |
 | TC06 - Edição de Cadastro feito com Sucesso | Os campos para edição de um cadastro foram preenchidos de maneira válida | Membro foi editado com sucesso | ------ | ------ |
 
-##03 - Manter Sala
+##3. UC03 - Manter Sala
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
 | TC07 - Sala Válida | Os campos da sala foram preenchidos de maneira válida | A sala foi criada com sucesso | -------- | ------- |
@@ -68,7 +69,7 @@
 
 
 
-##04 - Manter Pergunta
+##4. UC04 - Manter Pergunta
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
 | TC12 - Pergunta criada com sucesso | Cadastro válido de pergunta | Cadastro bem-sucedido | ----- | ----- |
@@ -78,7 +79,7 @@
 | TC16 - Exclusão Feita com Sucesso | Exclusão válida de pergunta | Falha na edição | ----- | ----- |
 | TC17 - Falha na Exclusão | Exclusão inválida de pergunta | Falha na exclusão | ----- | ----- |
 
-##05 - Manter Arquivo
+##5. UC05 - Manter Arquivo
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
 | TC18 - Anexo de arquivo feito com sucesso | Anexo válido de arquivo | Anexo bem-sucedido | ----- | ----- |
@@ -87,47 +88,47 @@
 | TC21 - Falha no anexo de um arquivo | Anexo inválido de arquivo | Falha no anexo | ----- | ----- |
 | TC22 - Falha na edição de um arquivo | Edição inválida de anexo | Falha na edição | ----- | ----- |
 
-##06 - Realizar Busca
+##6. UC06 - Realizar Busca
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
 | TC23 - Busca realizada com sucesso | Tópico pesquisado está no banco | Sistema retorna tópico pesquisado | ----- | ----- |
 |TC24 - Falha na busca| Tópico pesquisado não está no banco | Sistema retorna mensagem explicando que não existe o tópico | ------ | ------ |
 
-##07 - Perguntar em Anônimo
+##7. UC07 - Perguntar em Anônimo
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
 | TC25 - Pergunta em anônimo feita com sucesso| Membro faz pergunta em modo anônimo  | Mensagem é postada no feed de maneira anônima | ----- | ----- |
 |TC26 - Falha na pergunta em anônimo| Membro não faz pergunta em modo anônimo | Sistema retorna mensagem de erro | ------ | ------ |
 
-##08 - Banir Membro
+##8. UC08 - Banir Membro
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
 | TC27 - Membro Banido com Sucesso | O moderador de sala excluiu o membro da sala. | O membro foi excluído da sala | ----- | ------ |
 
 
-##09 - Denunciar Pergunta
+##9. UC09 - Denunciar Pergunta
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
 | TC28 - Denúncia feita com sucesso | Tentativa de efetuar denúncia | Denúncia realizada com sucesso | ----- | ----- |
 | TC29 - Falha na Denuncia | Tentativa de denúncia por usuário não logado, ou não cadastrado em sala, ou com campos inválidos | Denúncia não realizada | ----- | ----- |
 
-##10 - Curtir Pergunta
+##10. UC10 - Curtir Pergunta
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
 | TC30 - Pergunta curtida com Sucesso | Tentativa de curtir pergunta | Pergunta curtida com sucesso | ----- | ----- |
 | TC31 - Falha ao curtir pergunta | Tentativa de curtir pergunta por usuário não logado ou não cadastrado em sala| Pergunta não curtida | ----- | ----- |
 
-##11 - Manter _Tag_
+##11. UC11 - Manter _Tag_
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
 | TC32 - _Tag_ adicionada com sucesso | Tentativa de inclusão de _tag_ em uma pergunta | Tag adicionada com sucesso | ----- | ----- |
 | TC33 - Falha na adição de _Tag_ | Tentativa de adição de _tag_ por usuário não logado, ou não cadastrado em sala, ou com campos inválidos | _Tag_ não adicionada | ----- | ----- |
 | TC34 - Edição de _Tag_ feita com sucesso | Campos de edição de uma _tag_ preenchidos corretamente | _Tag_ editada com sucesso | ----- | ----- |
 | TC35 - Falha na Edição de _Tag_ | Campos de edição de uma _tag_ preenchidos incorretamente | Edição de _Tag_ não realizada | ----- | ----- |
-| TC36 - Exclusão de _Tag_ feita com sucesso | Solicitação de exclusão de _tag_ do Banco de Dados | _Tag_ excluida com sucesso | ----- | ----- |
-| TC37 - Falha na Exclusão de _Tag_ | Tentativa de exclusão de _tag_ por usuário não logado ou não cadastrado em sala | _Tag_ não excluida | ----- | ----- |
+| TC36 - Exclusão de _Tag_ feita com sucesso | Solicitação de exclusão de _tag_ do Banco de Dados | _Tag_ excluída com sucesso | ----- | ----- |
+| TC37 - Falha na Exclusão de _Tag_ | Tentativa de exclusão de _tag_ por usuário não logado ou não cadastrado em sala | _Tag_ não excluída | ----- | ----- |
 
-##12 - Manter Resposta
+##12. UC12 - Manter Resposta
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
 | TC38 - Resposta efetuada com sucesso | Cadastro válido de resposta | Resposta bem-sucedida | ----- | ----- |
@@ -137,19 +138,19 @@
 | TC42 - Exclusão Feita com Sucesso | Exclusão válida de resposta | Exclusão bem-sucedida | ----- | ----- |
 | TC43 - Falha na Exclusão | Exclusão inválida de resposta | Falha na exclusão | ----- | ----- |
 
-##13 - Denunciar Resposta
+##12. UC13 - Denunciar Resposta
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
 | TC44 - Denúncia efetuada com sucesso | Tentativa de efetuar denúncia | Denúncia realizada com sucesso | ----- | ----- |
 | TC45 - Falha na denúncia | Tentativa de denúncia por usuário não logado, ou não cadastrado em sala, ou com campos inválidos | Denúncia não realizada | ----- | ----- |
 
-##14 - Cadastrar em Sala
+##14. UC14 - Cadastrar em Sala
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
 | TC46 - Cadastrado com sucesso | Cadastro de sala com informações válidas | Cadastro bem-sucedido | ----- | ----- |
 | TC47 - Falha no cadastro | Cadastro de sala com informações inválidas | Falha no cadastro | ----- | ----- |
 
-##15 - Visualizar Autores
+##15. UC15 - Visualizar Autores
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
 | TC48- Autores visualizados com sucesso | Opção de visualizar autores aparece e funciona com sucesso. | Autores visualizados com sucesso | ------ | ------ |
