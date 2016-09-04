@@ -39,7 +39,7 @@
 * [UC10 - Favoritar Pergunta](#uc-10---curtir-pergunta)
 * [UC11 - Manter Tags](#uc-11---manter-tags)
 * [UC12 - Manter Resposta](#uc-12--manter-resposta)
-* [UC13 - Manter Resposta]()
+* [UC13 - Manter Resposta](uc-13---denunciar-resposta)
 * [UC14 - Cadastrar em Sala](#uc14---cadastrar-em-sala)
 * [UC15 - Visualizar Autores](#uc15---visualizar-autores)
 ------------------------------------------------------------------------------------------
