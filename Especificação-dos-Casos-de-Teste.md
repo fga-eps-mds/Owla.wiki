@@ -184,7 +184,7 @@
 
 ###Caso de Uso 07 - Perguntar em Anonimato
 
-####TC26 - Pergunta em anônimo feita com sucesso.
+####TC26 - Pergunta em anonimato feita com sucesso.
 - Descrição: O membro fez uma pergunta em anonimato com sucesso.
 - Pré-condição: O membro deve estar logado e dentro de uma sala.
 - Pós-condição: A mensagem será postada no feed de maneira anônima.
