@@ -25,8 +25,10 @@
 | 29/08/2016 | 1.9 | Editando "7 - Qualidade" | Álax Alves |
 | 30/08/2016 | 2.0 | Editando "4 - Especificação de Casos de Uso" | Thalisson Barreto |
 | 31/08/2016 | 2.1 | Editando "4 - Especificação de Casos de Uso" | Álax Alves |
-| 02/09/2016 | 2.2 |  Correções ortográficas em todo o documento | Álax Alves |
-| 03/09/2016 | 2.3 |  Correções no documento em geral | Matheus Joranhezon |
+| 02/09/2016 | 2.2 | Correções ortográficas em todo o documento | Álax Alves |
+| 03/09/2016 | 2.3 | Correções no documento em geral | Matheus Joranhezon |
+| 03/09/2016 | 2.4 | Edições no documento | Lucas Martins |
+| 03/09/2016 | 2.5 | Adição de Especificações de Casos de Uso | Lucas Martins |
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
