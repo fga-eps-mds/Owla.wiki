@@ -13,6 +13,7 @@
 | 03/09/2016 | 0.9 | Editando caso de uso 09 | Lucas Martins |
 | 03/09/2016 | 1.0 | Editando caso de uso 10 | Lucas Martins |
 | 03/09/2016 | 1.1 | Editando caso de uso 11 | Lucas Martins |
+| 03/09/2016 | 1.2 | Editando caso de uso 15 | Matheus Joranhezon |
 
 ##01 - Realizar Login
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
@@ -91,3 +92,9 @@
 | TC33 - Falha na Edição de _Tag_ | Campos de edição de uma _tag_ preenchidos incorretamente | Edição de _Tag_ não realizada | ----- | ----- |
 | TC34 - Exclusão de _Tag_ feita com sucesso | Solicitação de exclusão de _tag_ do Banco de Dados | _Tag_ excluida com sucesso | ----- | ----- |
 | TC35 - Falha na Exclusão de _Tag_ | Tentativa de exclusão de _tag_ por usuário não logado ou não cadastrado em sala | _Tag_ não excluida | ----- | ----- |
+
+##15 - Visualizar Autores
+| Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
+| ------------- | :-----: | ------------------ | :--------------: | ------ |
+| TCXX- Autores visualizados com sucesso | Opção de visualizar autores aparece e funciona com sucesso. | Autores visualizados com sucesso | :--------------: | ------ |
+| TCXX - Incapaz de visualizar autores | Opção de visualizar autores não aparece para membros de sala. | Membros de sala não conseguem ver os autores de mensagens anônimas | :--------------: | ------ |
