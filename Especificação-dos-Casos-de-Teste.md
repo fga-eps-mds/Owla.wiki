@@ -29,29 +29,30 @@
 | 03/09/2016 | 2.3 | Adicionando Caso de Uso Denunciar Resposta | Lucas Martins |
 | 03/09/2016 | 2.4 | Adicionando Numeração Casos de Teste | Matheus Joranhezon |
 | 03/09/2016 | 2.5 | Adicionando Links | Matheus Joranhezon |
+| 04/09/2016 | 2.6 | Revisão Geral | Matheus de Sousa Bernardo |
 
 ----------------------------------------------------------------------------------
 
-* [UC01 - Realizar Login](t#caso-de-uso-01---realizar-login)
-* [UC02 - Manter Membro](#caso-de-uso-02---manter-membro)
-* [UC03 - Manter Sala](#caso-de-uso-03---manter-sala)
-* [UC04 - Manter Pergunta](#caso-de-uso-04---manter-pergunta)
-* [UC05 - Manter Arquivo](#caso-de-uso-05---manter-arquivo)
-* [UC06 - Realizar Busca](#caso-de-uso-06---realizar-busca)
-* [UC07 - Perguntar em Anonimato](#caso-de-uso-07---perguntar-em-anonimato)
-* [UC08 - Banir Membro](#caso-de-uso-08---banir-membro)
-* [UC09 - Denunciar Pergunta](#caso-de-uso-09---denunciar-pergunta)
-* [UC10 - Favoritar Pergunta](#caso-de-uso-10---curtir-pergunta)
-* [UC11 - Manter Tags](#caso-de-uso-11---manter-tag)
-* [UC12 - Manter Resposta](#caso-de-uso-12---manter-resposta)
-* [UC13 - Manter Resposta](#caso-de-uso-13---denunciar-resposta)
-* [UC14 - Cadastrar em Sala](#caso-de-uso-14---cadastrar-em-sala)
-* [UC15 - Visualizar Autores](#uc15--visualizar-autores)
+* [UC01 - Realizar Login](#1-uc01---realizar-login)
+* [UC02 - Manter Membro](#2-uc02---manter-membro)
+* [UC03 - Manter Sala](#3-uc03---manter-sala)
+* [UC04 - Manter Pergunta](#4-uc04---manter-pergunta)
+* [UC05 - Manter Arquivo](#5-uc05---manter-arquivo)
+* [UC06 - Realizar Busca](#6-uc06---realizar-busca)
+* [UC07 - Perguntar em Anonimato](#7-uc07---perguntar-em-anonimato)
+* [UC08 - Banir Membro](#8-uc08---banir-membro)
+* [UC09 - Denunciar Pergunta](#9-uc09---denunciar-pergunta)
+* [UC10 - Favoritar Pergunta](#10-uc10---curtir-pergunta)
+* [UC11 - Manter Tags](#11-uc11---manter-tag)
+* [UC12 - Manter Resposta](#12-uc12---manter-resposta)
+* [UC13 - Manter Resposta](#13-uc13---denunciar-resposta)
+* [UC14 - Cadastrar em Sala](#14-uc14---cadastrar-em-sala)
+* [UC15 - Visualizar Autores](#15-uc15--visualizar-autores)
 
 ----------------------------------------------------------------------------------
 
 
-###Caso de Uso 01 - Realizar _Login_
+###1. UC01 - Realizar _Login_
 
 ####TC01 - Membro Válido
 - Descrição: O sistema verifica que os dados de _login_ inseridos existem no banco de dados.
@@ -65,7 +66,7 @@
 - Pós-condições: O membro receberá um aviso de que não está cadastrado no sistema, ou que preencheu os campos de forma incorreta.
 - Dados Necessários: Nome, E-mail, Senha.
 
-###Caso de Uso 02 - Manter Membro
+###2. UC02 - Manter Membro
 
 ####TC03 - Membro cadastrado com sucessso
 - Descrição: O sistema testa a veracidade das informações fornecidas pelo membro, cadastrando-o no sistema.
@@ -92,7 +93,7 @@
 - Dados Necessários: Nome, E-mail, Senha.
 
 
-###Caso de Uso 03 - Manter Sala
+###3. UC03 - Manter Sala
 
 ####TC07 - Sala Válida
 - Descrição: O sistema verifica que membro preencheu corretamente todos os campos.
@@ -124,7 +125,7 @@
 - Pós-condições: O moderador será redirecionado para a página inicial da plataforma, com uma mensagem informando-o de que a sala foi excluida com sucesso.
 - Dados Necessários: N/A.
 
-###Caso de Uso 04 - Manter Pergunta
+###4. UC04 - Manter Pergunta
 
 ####TC12 - Pergunta criada com sucesso
 - Descrição: O sistema verifica se o membro preencheu corretamente todos os campos.
@@ -162,7 +163,7 @@
 - Pós-condição: O membro receberá uma mensagem de erro, informando-o da falha na exclusão.
 - Dados Necessários: N/A.
 
-###Caso de Uso 05 - Manter Arquivo
+###5. UC05 - Manter Arquivo
 
 ####TC18 - Anexo de arquivo feito com sucesso
 - Descrição: O sistema anexou o arquivo à mensagem com sucesso.
@@ -194,7 +195,7 @@
 - Pós-condição: Uma mensagem de erro é demonstrada para o membro, de maneira à informa-lo sobre o erro.
 - Dados Necessários: N/A
 
-###Caso de Uso 06 - Realizar Busca
+###6. UC06 - Realizar Busca
 
 ####TC23 - Busca realizada com sucesso
 - Descrição: O sistema foi capaz de encontrar salas relacionadas ao assunto que o membro procurou.
@@ -208,7 +209,7 @@
 - Pós-condição: O membro é redirecionado até uma página que o informa da falta de salas sobre o assunto pesquisado.
 - Dados Necessários: PalavraChave.
 
-###Caso de Uso 07 - Perguntar em Anonimato
+###7. UC07 - Perguntar em Anonimato
 
 ####TC25 - Pergunta em anonimato feita com sucesso.
 - Descrição: O membro fez uma pergunta em anonimato com sucesso.
@@ -222,7 +223,7 @@
 - Pós-condição: O membro receberá uma mensagem de erro informando-o sobre o problema.
 - Dados Necessários:  Conteúdo da pergunta, _Tag_(s).
 
-###Caso de Uso 08 - Banir Membro
+###8. UC08 - Banir Membro
 
 ####TC27 - Membro Banido com sucesso
 - Descrição: O moderador de sala excluiu um membro de sala com sucesso.
@@ -230,7 +231,7 @@
 - Pós-condição: O moderador receberá uma mensagem na tela mostrando que o membro foi excluido da sala, sendo redirecionado para o feed.
 - Dados Necessários: N/A.
 
-###Caso de Uso 09 - Denunciar Pergunta
+###9. UC09 - Denunciar Pergunta
 
 ####TC28 - Denúncia feita com sucesso
 - Descrição: A denúncia da pergunta foi feita com sucesso.
@@ -244,7 +245,7 @@
 - Pós-condição: O membro receberá uma mensagem informando-o do erro ocorrido ao se processar a denúncia.
 - Dados Necessários: Conteúdo da denúncia.
 
-###Caso de Uso 10 - Curtir Pergunta
+###10. UC10 - Curtir Pergunta
 
 ####TC30 - Pergunta Curtida com Sucesso
 - Descrição: A pergunta foi Curtida com sucesso.
@@ -258,7 +259,7 @@
 - Pós-condição: O membro receberá uma mensagem informando-o que a pergunta não pôde ser curtida. 
 - Dados Necessários: N/A.
 
-###Caso de Uso 11 - Manter _Tag_
+###11. UC11 - Manter _Tag_
 
 ####TC32 - _Tag_ Adicionada com Sucesso
 - Descrição: A _tag_ foi adicionada com sucesso.
@@ -296,7 +297,7 @@
 - Pós-condição: O membro receberá uma mensagem de erro, informando-o da falha na exclusão.
 - Dados Necessários: N/A.
 
-###Caso de Uso 12 - Manter Resposta
+###12. UC12 - Manter Resposta
 
 ####TC38 - Resposta efetuada com sucesso
 - Descrição: O sistema verifica se o membro preencheu corretamente todos os campos.
@@ -334,7 +335,7 @@
 - Pós-condição: O membro receberá uma mensagem de erro, informando-o da falha na exclusão.
 - Dados Necessários: N/A.
 
-###Caso de Uso 13 - Denunciar Resposta
+###13. UC13 - Denunciar Resposta
 
 ####TC44 - Denúncia efetuada com sucesso
 - Descrição: A denúncia da resposta foi efetudada com sucesso.
@@ -348,7 +349,7 @@
 - Pós-condição: O membro receberá uma mensagem informando-o do erro ocorrido ao se processar a denúncia.
 - Dados Necessários: Conteúdo da denúncia.
 
-###Caso de Uso 14 - Cadastrar em Sala
+###14. UC14 - Cadastrar em Sala
 
 ####TC46 - Cadastrado com sucesso
 - Descrição: O membro pode se cadastrar em quaisquer salas criadas na plataforma, independente se o assunto se relaciona com a área que ele estuda.
@@ -362,7 +363,7 @@
 - Pós-condição: O membro receberá uma mensagem de erro, informando-o que ele não está logado.
 - Dados Necessários: N/A.
 
-###UC15 – Visualizar Autores
+###15. UC15 – Visualizar Autores
 
 ####TC48 – Autores visualizados com sucesso
 - Descrição: O moderador  foi capaz de acessar a sala de .
