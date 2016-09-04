@@ -270,6 +270,58 @@
 - Pós-condição: O membro receberá uma mensagem de erro, informando-o da falha na exclusão.
 - Dados Necessários: N/A.
 
+###Caso de Uso 12 - Manter Resposta
+
+####TCXX - Resposta efetuada com sucesso
+- Descrição: O sistema verifica se o membro preencheu corretamente todos os campos.
+- Pré-condição: Deve existir uma pergunta a ser respondida, o membro deve estar cadastrado, logado e precisa fazer parte de uma sala.
+- Pós-condição: A resposta será vinculada à respectiva pergunta e postada no _feed_. 
+- Dados Necessários:  Conteúdo da resposta.
+
+####TCXX - Falha ao efetuar resposta
+- Descrição: O membro não preencheu corretamente todos os campos ou não está cadastrado na sala. 
+- Pré-condição: Não existe pergunta referente a esta resposta, o membro não está logado ou inseriu informações inválidas.
+- Pós-condição: O membro receberá uma mensagem de erro, informando-o de que não preencheu corretamente os campos.
+- Dados Necessários: N/A.
+
+####TCXX - Edição Feita com Sucesso
+- Descrição: O membro preencheu corretamente os campos desejados e o sistema atualizou a resposta. 
+- Pré-condição: O membro está logado e cadastrado em uma sala, efetuou uma resposta anteriormente e inseriu informações válidas para edição.
+- Pós-condição: O membro receberá uma mensagem confirmando o sucesso da edição realizada.
+- Dados Necessários: Conteúdo da resposta.
+
+####TCXX - Falha na Edição
+- Descrição: O membro não preencheu corretamente os campos e o sistema não pôde atualizar a resposta. 
+- Pré-condição: O membro está logado, efetuou uma resposta anteriormente mas não inseriu informações válidas.
+- Pós-condição: O membro receberá uma mensagem de erro, informando-o da falha na edição realizada.
+- Dados Necessários: N/A.
+
+####TCXX - Exclusão Feita com Sucesso
+- Descrição: O sistema verificará a escolha do membro e apagará a resposta selecionada do banco de dados. 
+- Pré-condição: O membro está logado e efetuou uma resposta anteriormente.
+- Pós-condição: O membro receberá uma mensagem confirmando o sucesso da exclusão realizada.
+- Dados Necessários: N/A.
+
+####TCXX - Falha na Exclusão
+- Descrição: O sistema avaliou a requisição do membro e não pôde excluir a resposta. 
+- Pré-condição: O membro não está logado ou não está mantendo a resposta que desejou excluir.
+- Pós-condição: O membro receberá uma mensagem de erro, informando-o da falha na exclusão.
+- Dados Necessários: N/A.
+
+###Caso de Uso 13 - Denunciar Resposta
+
+####TCXX - Denúncia efetuada com sucesso
+- Descrição: A denúncia da resposta foi efetudada com sucesso.
+- Pré-condição: O membro deve estar logado e cadastrado na sala cuja resposta foi feita.
+- Pós-condição: O membro será redirecionado ao _feed_, e receberá uma mensagem informando que a denúncia foi feita com sucesso.
+- Dados Necessários: Conteúdo da denúncia.
+
+####TCXX - Falha na denúncia
+- Descrição: Houve um erro ao denunciar a resposta. Três motivos podem causar isso, sendo eles: o membro não estava logado, o membro não preencheu corretamente os campos obrigatórios, ou o membro não está cadastrado na sala em que a resposta foi feita.
+- Pré-condição: O membro não estava logado, o membro não preencheu corretamente os campos obrigatórios, ou o membro não está cadastrado na sala em que a resposta foi feita.
+- Pós-condição: O membro receberá uma mensagem informando-o do erro ocorrido ao se processar a denúncia.
+- Dados Necessários: Conteúdo da denúncia.
+
 ###Caso de Uso 14 - Cadastrar em Sala
 
 ####TC11 - Cadastrado com sucesso
