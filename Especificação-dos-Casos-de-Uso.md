@@ -695,20 +695,19 @@ Para perguntar em anônimo o usuário deve estar cadastrado em uma sala.
 
 Encerrado o caso de uso &quot;Manter Resposta&quot;, a aplicação irá redirecionar o membro para a resposta que ele fez.
 
-  ### **UC 13 - Denunciar Resposta**
+### UC 13 - Denunciar Resposta
 
-  #### **13.1.1 Descrição:**
-
+#### 13.1.1 Descrição:
   Esse caso de uso refere-se ao poder que possuem demais usuários de denunciar alguma Respota feita por outro usuário. De maneira que o usuário irá sinalizar na Respota que deseja denunciar.
 
-  #### **13.1.2 Atores:**
+#### 13.1.2 Atores:
 
   - Membro
   - Moderador de Sala
 
-  #### **13.2. FLUXO DE EVENTOS**
+####13.2. FLUXO DE EVENTOS
 
-  #### **13.2.1 Fluxo Principal:**
+#### 13.2.1 Fluxo Principal:
 
   Esse caso de uso é opcional, sendo que o usuário o inicia ao sinalizar na Respota que deseja denunciar.
 
@@ -719,36 +718,35 @@ Encerrado o caso de uso &quot;Manter Resposta&quot;, a aplicação irá redireci
     2. [FA02] Confirmar a denuncia.
   4. Encerra-se o caso de uso.
 
-  #### **13.2.2 Fluxo Alternativo:**
+#### 13.2.2 Fluxo Alternativo:
 
-  #### **FA01 – Cancelar Denuncia:**
+#### FA01 – Cancelar Denuncia:
 
   1. O usuário clica no _link_ para cancelar denuncia.
   2. Retorna ao caminho da Respota.
   3. Encerra-se o caso de uso.
 
-  #### **FA02 – Confirmar denuncia.**
+#### FA02 – Confirmar denuncia.
 
   1. O usuario clica no _link_ para confirmar denuncia.
   2. A Respota fica sinalizada como uma Respota denunciada.
   3. O moderador da sala recebe uma notificação que houve uma Respota denunciada em sua sala.
   4. Encerra-se caso de uso.
 
-  #### **13.3. CONDIÇÕES PREVIAS**
+#### 13.3. CONDIÇÕES PREVIAS
 
-  #### **13.3.1. Realizar **** Login**
+#### 13.3.1. Realizar Login
 
   O usuário deveŕa ter previamente feito _login_ no sistema para poder denunciar alguma Respota.
+#### 13.4 CONDIÇÕES POSTERIORES
 
-  #### **13.4 CONDIÇÕES POSTERIORES**
-
-  #### **13.4.1. Redirecionar para a Respota**
+####13.4.1. Redirecionar para a Respota
 
   Após confirmada a denuncia a aplicação redireciona o usuario para a Respota a qual ele denunciou.
 
-  #### **13.5 PONTOS DE EXTENSÃO**
+####13.5 PONTOS DE EXTENSÃO
 
-  #### **13.5.1. Visualizar **** feed**
+####13.5.1. Visualizar feed
 
   Confirmada a denuncia, o usuario terá a opção de visualizar o _feed_ de Respotas da sala.
 
