@@ -162,7 +162,7 @@
 - Pós-condição: Uma mensagem de erro é demonstrada para o membro, de maneira à informa-lo sobre o erro.
 - Dados Necessários: N/A
 
-###Caso de Uso 06 - Buscar
+###Caso de Uso 06 - Realizar Busca
 
 ####TC24 - Busca realizada com sucesso
 - Descrição: O sistema foi capaz de encontrar salas relacionadas ao assunto que o membro procurou.
@@ -190,7 +190,7 @@
 - Pós-condição: O membro receberá uma mensagem de erro informando-o sobre o problema.
 - Dados Necessários:  Conteúdo da pergunta, _Tag_(s).
 
-###Caso de Uso 08 - Denunciar Pergunta
+###Caso de Uso 09 - Denunciar Pergunta
 
 ####TC28 - Denúncia feita com sucesso
 - Descrição: A denúncia da pergunta foi feita com sucesso.
