@@ -71,7 +71,7 @@
 ####TC07 - Sala Válida
 - Descrição: O sistema verifica que membro preencheu corretamente todos os campos.
 - Pré-condições: O membro deve estar logado em sua conta previamente.
-- Pós-condições: O membro poderá fazer perguntas, fazer _upload_ de arquivos, curtir perguntas, etc. Além disso, é possível que outros membros se cadastrem na sala criada.
+- Pós-condições: O membro poderá fazer perguntas, fazer _upload_ de arquivos, curtir perguntas, etc. Além disso, é possível que outros membros se cadastrem na sala criada. Além disso, o membro se tornará o moderador da sala.
 - Dados Necessários: Matéria, Tópico.
 
 ####TC08 - Sala Inválida
@@ -82,17 +82,21 @@
 
 ####TC09 - Edição de Sala Inválida
 - Descrição: Ao mudar as informações de uma sala, o membro preencheu as informações de maneira incorreta.
-- Pré-condições: O membro está logado no sistema e inseriu informações inválidas na edição.
-- Pós-condições: O membro receberá uma mensagem informando-o do erro.
+- Pré-condições: O membro está logado no sistema e inseriu informações inválidas na edição, além disso, o membro deve ser o moderador de sala.
+- Pós-condições: O moderador receberá uma mensagem informando-o do erro.
 - Dados Necessários: Matéria, Tópico.
 
 ####TC10 - Edição de Sala feita com Sucesso
-- Descrição: A sala foi editada utilizando campos válidos
-- Pré-condições: O membro está logado no sistema e inseriu informações válidas na edição.
-- Pós-condições: O membro será redirecionado para dentro da sala
+- Descrição: A sala foi editada utilizando campos válidos.
+- Pré-condições: O membro está logado no sistema e inseriu informações válidas na edição, além disso, o membro deve ser o moderador de sala.
+- Pós-condições: O moderador será redirecionado para dentro da sala
 - Dados Necessários: Matéria, Tópico.
 
-
+####TC11- Exclusão de Sala feita com Sucesso.
+- Descrição : O moderador de sala excluiu a sala com sucesso.
+- Pré-condições: O moderador está logado no sistema.
+- Pós-condições: O moderador será redirecionado para a página inicial da plataforma, com uma mensagem informando-o de que a sala foi excluida com sucesso.
+- Dados Necessários: N/A.
 
 ###Caso de Uso 04 - Manter Pergunta
 
