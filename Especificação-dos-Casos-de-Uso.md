@@ -23,12 +23,25 @@
 |  03/09/2016 | 1.7 | Adicionando Caso de Uso: Visualizar Atores| Matheus Joranhezon |
 |  03/09/2016 | 1.8 | Edições Gerais no Documento| Matheus Joranhezon |
 |  03/09/2016 | 1.9 | Adicionando link no Documento| Matheus Joranhezon |
+|  03/09/2016 | 2.0 | Adicionando link no Documento| Matheus Joranhezon |
 
 ------------------------------------------------------------------------------------------
 * [UC01 - Realizar Login](#uc-01--realizar-login)
 * [UC02 - Manter Membro](#uc-02--manter-membro)
 * [UC03 - Manter Sala](#uc-03--manter-sala)
 * [UC04 - Manter Pergunta](#uc-04---manter-pergunta)
+* [UC05 - Manter Arquivo](#uc-05---manter-arquivo)
+* [UC06 - Realizar Busca](#uc-06---realizar-busca)
+* [UC06 - Realizar Busca](#uc-06---realizar-busca)
+* [UC07 - Perguntar em Anonimato](#uc-07---perguntar-em-anonimato)
+* [UC08 - Banir Membro](#uc-08---banir-membro)
+* [UC09 - Denunciar Pergunta](#uc-09---denunciar-pergunta)
+* [UC10 - Favoritar Pergunta](#uc-10---curtir-pergunta)
+* [UC11 - Manter Tags](#uc-11---manter-tags)
+* [UC12 - Manter Resposta](#uc-12--manter-resposta)
+* [UC13 - Manter Resposta]()
+* [UC14 - Cadastrar em Sala](#uc14---cadastrar-em-sala)
+* [UC15 - Visualizar Atores](#uc15---visualizar-atores)
 ------------------------------------------------------------------------------------------
 
 ####UC 01 – Realizar Login
@@ -549,7 +562,7 @@ Após confirmada a denuncia a aplicação redireciona o usuario para a pergunta 
 ####9.5.1. Visualizar _feed_
 Confirmada a denuncia, o usuario terá a opção de visualizar o _feed_ de perguntas da sala.
 
-###UC 10 - Curtir Pergunta
+###UC 10 - Favoritar Pergunta
 
 
 ####10.1.1 Descrição: 
