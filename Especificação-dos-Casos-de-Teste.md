@@ -27,6 +27,8 @@
 | 03/09/2016 | 2.1 | Correções Ortográficas | Lucas Martins |
 | 03/09/2016 | 2.2 | Adicionando Caso de Uso Manter Resposta | Lucas Martins |
 | 03/09/2016 | 2.3 | Adicionando Caso de Uso Denunciar Resposta | Lucas Martins |
+| 03/09/2016 | 2.4 | Adicionando Numeração Casos de Teste | Matheus Joranhezon |
+
 
 ###Caso de Uso 01 - Realizar _Login_
 
@@ -103,37 +105,37 @@
 
 ###Caso de Uso 04 - Manter Pergunta
 
-####TC13 - Pergunta criada com sucesso
+####TC12 - Pergunta criada com sucesso
 - Descrição: O sistema verifica se o membro preencheu corretamente todos os campos.
 - Pré-condição: O membro deve estar cadastrado, logado e precisa fazer parte de uma sala.
 - Pós-condição: O membro poderá receber respostas e curtidas em sua pergunta. 
 - Dados Necessários:  Conteúdo da pergunta, _Tag_(s).
 
-####TC14 - Falha na Criação de Pergunta
+####TC13 - Falha na Criação de Pergunta
 - Descrição: O membro não preencheu corretamente todos os campos ou não está cadastrado na sala. 
 - Pré-condição: O membro está logado e inseriu informações inválidas.
 - Pós-condição: O membro receberá uma mensagem de erro, informando-o de que não preencheu corretamente os campos.
 - Dados Necessários: N/A.
 
-####TC15 - Edição Feita com Sucesso
+####TC14 - Edição Feita com Sucesso
 - Descrição: O membro preencheu corretamente os campos desejados e o sistema atualizou a pergunta. 
 - Pré-condição: O membro está logado, fez uma pergunta previamente e inseriu informações válidas.
 - Pós-condição: O membro receberá uma mensagem confirmando o sucesso da edição realizada.
 - Dados Necessários: Conteúdo da pergunta.
 
-####TC16 - Falha na Edição
+####TC15 - Falha na Edição
 - Descrição: O membro não preencheu corretamente os campos e o sistema não pôde atualizar a pergunta. 
 - Pré-condição: O membro está logado, fez uma pergunta previamente e não inseriu informações válidas.
 - Pós-condição: O membro receberá uma mensagem de erro, informando-o da falha na edição realizada.
 - Dados Necessários: N/A.
 
-####TC17 - Exclusão Feita com Sucesso
+####TC16 - Exclusão Feita com Sucesso
 - Descrição: O sistema verificará a escolha do membro e apagará a pergunta selecionada do banco de dados. 
 - Pré-condição: O membro está logado e fez uma pergunta previamente.
 - Pós-condição: O membro receberá uma mensagem confirmando o sucesso da exclusão realizada.
 - Dados Necessários: N/A.
 
-####TC18 - Falha na Exclusão
+####TC17 - Falha na Exclusão
 - Descrição: O sistema avaliou a requisição do membro e não pôde excluir a pergunta. 
 - Pré-condição: O membro não está logado ou não está mantendo a pergunta que desejou excluir.
 - Pós-condição: O membro receberá uma mensagem de erro, informando-o da falha na exclusão.
@@ -141,31 +143,31 @@
 
 ###Caso de Uso 05 - Manter Arquivo
 
-####TC19 - Anexo de arquivo feito com sucesso
+####TC18 - Anexo de arquivo feito com sucesso
 - Descrição: O sistema anexou o arquivo à mensagem com sucesso.
 - Pré-condição: O membro deve estar logado e cadastrado em uma sala.
 - Pós-condição: O membro poderá enviar a mensagem com o arquivo anexado.
 - Dados Necessários: N/A
 
-####TC20 - Exclusão de arquivo feito com sucesso
+####TC19 - Exclusão de arquivo feito com sucesso
 - Descrição: O sistema apaga o arquivo anexado à mensagem.
 - Pré-condição: O membro deve estar logado, cadastrado em uma sala, além de ser o proprietário da mensagem a qual o arquivo está anexado.
 - Pós-condição: O membro é redirecionado ao feed.
 - Dados Necessários: N/A
 
-####TC21 - Alteração de arquivo
+####TC20 - Alteração de arquivo
 - Descrição: O sistema substitui o arquivo anexado anteriormente pelo novo arquivo que o membro forneceu.
 - Pré-condição: O membro deve estar logado, cadastrado em uma sala, além de ser o proprietário da mensagem a qual o arquivo está anexado.
 - Pós-condição: O membro é redirecionado ao feed.
 - Dados Necessários: N/A
 
-####TC22 - Falha no anexo de um arquivo
+####TC21 - Falha no anexo de um arquivo
 - Descrição: O sistema não foi capaz de anexar o arquivo à mensagem, devido à uma falha ocorrida no upload.
 - Pré-condição: O membro deve estar logado e cadastrado em uma sala.
 - Pós-condição: Uma mensagem de erro é demonstrada para o membro, de maneira à informa-lo sobre o erro.
 - Dados Necessários: N/A
 
-####TC23 - Falha na edição de um arquivo.
+####TC22 - Falha na edição de um arquivo.
 - Descrição: O sistema não foi capaz de anexar o novo arquivo à mensagem, devido à uma falha ocorrida no upload.
 - Pré-condição: O membro deve estar logado e cadastrado em uma sala.
 - Pós-condição: Uma mensagem de erro é demonstrada para o membro, de maneira à informa-lo sobre o erro.
@@ -173,13 +175,13 @@
 
 ###Caso de Uso 06 - Realizar Busca
 
-####TC24 - Busca realizada com sucesso
+####TC23 - Busca realizada com sucesso
 - Descrição: O sistema foi capaz de encontrar salas relacionadas ao assunto que o membro procurou.
 - Pré-condição: O membro deve estar logado. Além disso, uma sala relacionada ao tópico pesquisado deve ter sido criada previamente.
 - Pós-condição: O membro é redirecionado até uma página com as salas relacionadas ao tópico.
 - Dados Necessários: PalavraChave.
 
-####TC25 - Falha na busca
+####TC24 - Falha na busca
 - Descrição: Não foi possível encontrar páginas relacionadas à palavra chave que o membro forneceu.
 - Pré-condição: O membro deve estar logado. Além disso, não devem existir salas relacionadas ao tópico pesquisado.
 - Pós-condição: O membro é redirecionado até uma página que o informa da falta de salas sobre o assunto pesquisado.
@@ -187,13 +189,13 @@
 
 ###Caso de Uso 07 - Perguntar em Anonimato
 
-####TC26 - Pergunta em anonimato feita com sucesso.
+####TC25 - Pergunta em anonimato feita com sucesso.
 - Descrição: O membro fez uma pergunta em anonimato com sucesso.
 - Pré-condição: O membro deve estar logado e dentro de uma sala.
 - Pós-condição: A mensagem será postada no feed de maneira anônima.
 - Dados Necessários:  Conteúdo da pergunta, _Tag_(s).
 
-####TC27 - Falha na pergunta em anonimato
+####TC26 - Falha na pergunta em anonimato
 - Descrição: O membro não foi capaz de fazer a pergunta em anonimato pois preencheu os campos obrigatórios de maneira insatisfatória. Além disso, o membro pode não estar cadastrado na sala ou não logado.
 - Pré-condição: O membro não está logado, não preencheu os campos obrigatórios de maneira satisfatória ou não está cadastrado na sala.
 - Pós-condição: O membro receberá uma mensagem de erro informando-o sobre o problema.
@@ -201,7 +203,7 @@
 
 ###Caso de Uso 08 - Banir Membro
 
-####TCXX - Membro Banido com sucesso
+####TC27 - Membro Banido com sucesso
 - Descrição: O moderador de sala excluiu um membro de sala com sucesso.
 - Pré-condição: O membro deve estar logado em sua conta, além disso, ele deve ser o moderador de sala.
 - Pós-condição: O moderador receberá uma mensagem na tela mostrando que o membro foi excluido da sala, sendo redirecionado para o feed.
@@ -275,37 +277,37 @@
 
 ###Caso de Uso 12 - Manter Resposta
 
-####TCXX - Resposta efetuada com sucesso
+####TC38 - Resposta efetuada com sucesso
 - Descrição: O sistema verifica se o membro preencheu corretamente todos os campos.
 - Pré-condição: Deve existir uma pergunta a ser respondida, o membro deve estar cadastrado, logado e precisa fazer parte de uma sala.
 - Pós-condição: A resposta será vinculada à respectiva pergunta e postada no _feed_. 
 - Dados Necessários:  Conteúdo da resposta.
 
-####TCXX - Falha ao efetuar resposta
+####TC39 - Falha ao efetuar resposta
 - Descrição: O membro não preencheu corretamente todos os campos ou não está cadastrado na sala. 
 - Pré-condição: Não existe pergunta referente a esta resposta, o membro não está logado ou inseriu informações inválidas.
 - Pós-condição: O membro receberá uma mensagem de erro, informando-o de que não preencheu corretamente os campos.
 - Dados Necessários: N/A.
 
-####TCXX - Edição Feita com Sucesso
+####TC40 - Edição Feita com Sucesso
 - Descrição: O membro preencheu corretamente os campos desejados e o sistema atualizou a resposta. 
 - Pré-condição: O membro está logado e cadastrado em uma sala, efetuou uma resposta anteriormente e inseriu informações válidas para edição.
 - Pós-condição: O membro receberá uma mensagem confirmando o sucesso da edição realizada.
 - Dados Necessários: Conteúdo da resposta.
 
-####TCXX - Falha na Edição
+####TC41 - Falha na Edição
 - Descrição: O membro não preencheu corretamente os campos e o sistema não pôde atualizar a resposta. 
 - Pré-condição: O membro está logado, efetuou uma resposta anteriormente mas não inseriu informações válidas.
 - Pós-condição: O membro receberá uma mensagem de erro, informando-o da falha na edição realizada.
 - Dados Necessários: N/A.
 
-####TCXX - Exclusão Feita com Sucesso
+####TC42 - Exclusão Feita com Sucesso
 - Descrição: O sistema verificará a escolha do membro e apagará a resposta selecionada do banco de dados. 
 - Pré-condição: O membro está logado e efetuou uma resposta anteriormente.
 - Pós-condição: O membro receberá uma mensagem confirmando o sucesso da exclusão realizada.
 - Dados Necessários: N/A.
 
-####TCXX - Falha na Exclusão
+####TC43 - Falha na Exclusão
 - Descrição: O sistema avaliou a requisição do membro e não pôde excluir a resposta. 
 - Pré-condição: O membro não está logado ou não está mantendo a resposta que desejou excluir.
 - Pós-condição: O membro receberá uma mensagem de erro, informando-o da falha na exclusão.
@@ -313,13 +315,13 @@
 
 ###Caso de Uso 13 - Denunciar Resposta
 
-####TCXX - Denúncia efetuada com sucesso
+####TC44 - Denúncia efetuada com sucesso
 - Descrição: A denúncia da resposta foi efetudada com sucesso.
 - Pré-condição: O membro deve estar logado e cadastrado na sala cuja resposta foi feita.
 - Pós-condição: O membro será redirecionado ao _feed_, e receberá uma mensagem informando que a denúncia foi feita com sucesso.
 - Dados Necessários: Conteúdo da denúncia.
 
-####TCXX - Falha na denúncia
+####TC45 - Falha na denúncia
 - Descrição: Houve um erro ao denunciar a resposta. Três motivos podem causar isso, sendo eles: o membro não estava logado, o membro não preencheu corretamente os campos obrigatórios, ou o membro não está cadastrado na sala em que a resposta foi feita.
 - Pré-condição: O membro não estava logado, o membro não preencheu corretamente os campos obrigatórios, ou o membro não está cadastrado na sala em que a resposta foi feita.
 - Pós-condição: O membro receberá uma mensagem informando-o do erro ocorrido ao se processar a denúncia.
@@ -327,19 +329,19 @@
 
 ###Caso de Uso 14 - Cadastrar em Sala
 
-####TC11 - Cadastrado com sucesso
+####TC46 - Cadastrado com sucesso
 - Descrição: O membro pode se cadastrar em quaisquer salas criadas na plataforma, independente se o assunto se relaciona com a área que ele estuda.
 - Pré-condições: O membro deve estar logado em sua conta previamente. A sala deve ter sido criada antecipadamente por outro membro.
 - Pós-condições: O membro poderá fazer perguntas, fazer _upload_ arquivos, curtir perguntas, etc.
 - Dados Necessários: N/A.
 
-####TC12 - Falha no Cadastro
+####TC47 - Falha no Cadastro
 - Descrição: O membro não conseguiu se cadastrar em uma sala. Isso acontece quando o membro não está logado em sua conta.
 - Pré-condição: O membro não está logado em sua conta.
 - Pós-condição: O membro receberá uma mensagem de erro, informando-o que ele não está logado.
 - Dados Necessários: N/A.
 
-###UC15 – Visualizar Autores
+###UC48 – Visualizar Autores
 
 ####TCXX – Autores visualizados com sucesso
 - Descrição: O moderador  foi capaz de acessar a sala de .
@@ -347,7 +349,7 @@
 - Pós-condições: O moderador pode banir membros da sala.
 - Dados Necessários: N/A.
 
-####TCXX – Incapaz de visualizar autores
+####TC49 – Incapaz de visualizar autores
 - Descrição: Não foi possível acessar a página em que se encontram as informações dos membros de sala.
 - Pré-condições: O membro não deve ser o moderador de sala, ou o moderador não estar logado em sua conta.
 - Pós-condições: Uma mensagem informando o erro aparecerá para o usuário.
