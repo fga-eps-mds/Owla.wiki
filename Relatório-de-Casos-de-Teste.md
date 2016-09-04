@@ -14,6 +14,8 @@
 | 03/09/2016 | 1.0 | Editando caso de uso 10 | Lucas Martins |
 | 03/09/2016 | 1.1 | Editando caso de uso 11 | Lucas Martins |
 | 03/09/2016 | 1.2 | Editando caso de uso 15 | Matheus Joranhezon |
+| 04/09/2016 | 1.3 | Editando Manter Membro e Manter Sala | Matheus Joranhezon |
+
 
 ##01 - Realizar Login
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
@@ -26,14 +28,18 @@
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
 | TC03 - Membro Cadastrado com Sucesso | Os campos para cadastro foram preenchidos de maneira válida | Membro cadastrado com sucesso | ----- | ----- |
 | TC04 - Erro no cadastro | Os campos para cadastro foram preenchidos de maneira inválida | Membro não foi cadastrado | ------ | ------ |
-| TC05 - Erro na Edição de Cadastro | Os campos para edição de um cadastro foram preenchidos de maneira válida | Membro não foi editado com sucesso | ------ | ------ |
+| TC05 - Erro na Edição de Cadastro | Os campos para edição de um cadastro foram preenchidos de maneira inválida | Membro não foi editado com sucesso | ------ | ------ |
+| TC06 - Edição de Cadastro feito com Sucesso | Os campos para edição de um cadastro foram preenchidos de maneira válida | Membro foi editado com sucesso | ------ | ------ |
 
 ##03 - Manter Sala
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
-| TC06 - Sala Válida | Os campos da sala foram preenchidos de maneira válida | A sala foi criada com sucesso | -------- | ------- |
-| TC07 - Sala Inválida | Os campos da sala foram preenchidas de maneira inválida | A sala não foi criada | ------ |
-| TC08 - Edição de Sala Inválida | Os campos de edição da sala foram preenchidos de maneira inválida | A sala não foi editada | ------ | ------ |
+| TC07 - Sala Válida | Os campos da sala foram preenchidos de maneira válida | A sala foi criada com sucesso | -------- | ------- |
+| TC08 - Sala Inválida | Os campos da sala foram preenchidas de maneira inválida | A sala não foi criada | ------ |
+| TC09 - Edição de Sala Inválida | Os campos de edição da sala foram preenchidos de maneira inválida | A sala não foi editada | ------ | ------ |
+| TC10 - Edição de Sala feita com Sucesso | Os campos de edição da sala foram preenchidos de maneira válida | A sala foi editada com sucesso| ------ | ------ |
+| TC11 - Exclusão de Sala feita com Sucesso | O moderador excluiu a sala e todo o conteúdo presente nela | A sala foi excluída com sucesso | ------ | ------ |
+
 
 ##04 - Cadastrar em Sala
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
