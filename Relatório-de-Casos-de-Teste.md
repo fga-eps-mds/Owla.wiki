@@ -20,6 +20,27 @@
 | 04/09/2016 | 1.5 | Editando caso de uso 13 | Lucas Martins |
 | 04/09/2016 | 1.6 | Editando caso de uso 10 | Lucas Martins |
 | 04/09/2016 | 1.7 | Editando numeração dos casos de teste | Matheus Joranhezon |
+| 04/09/2016 | 1.8 | Adicionando links | Matheus Joranhezon |
+
+------------------------------------------------------------------------------------
+
+* [UC01 - Realizar Login](#01---realizar-login)
+* [UC02 - Manter Membro](#02---manter-membro)
+* [UC03 - Manter Sala](#03---manter-sala)
+* [UC04 - Manter Pergunta](#04---manter-pergunta)
+* [UC05 - Manter Arquivo](#05---manter-arquivo)
+* [UC06 - Realizar Busca](#06---realizar-busca)
+* [UC07 - Perguntar em Anonimato](#07---perguntar-em-an%C3%B4nimo)
+* [UC08 - Banir Membro](#08---banir-membro)
+* [UC09 - Denunciar Pergunta](#09---denunciar-pergunta)
+* [UC10 - Favoritar Pergunta](#10---curtir-pergunta)
+* [UC11 - Manter Tags](#11---manter-tag)
+* [UC12 - Manter Resposta](#12---manter-resposta)
+* [UC13 - Manter Resposta](#13---denunciar-resposta)
+* [UC14 - Cadastrar em Sala](#14---cadastrar-em-sala)
+* [UC15 - Visualizar Autores](#15---visualizar-autores)
+
+------------------------------------------------------------------------------------
 
 
 ##01 - Realizar Login
