@@ -28,6 +28,7 @@
 | 03/09/2016 | 2.2 | Adicionando Caso de Uso Manter Resposta | Lucas Martins |
 | 03/09/2016 | 2.3 | Adicionando Caso de Uso Denunciar Resposta | Lucas Martins |
 | 03/09/2016 | 2.4 | Adicionando Numeração Casos de Teste | Matheus Joranhezon |
+| 03/09/2016 | 2.5 | Adicionando Links | Matheus Joranhezon |
 
 ----------------------------------------------------------------------------------
 
