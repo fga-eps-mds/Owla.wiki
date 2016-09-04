@@ -96,5 +96,5 @@
 ##15 - Visualizar Autores
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
-| TCXX- Autores visualizados com sucesso | Opção de visualizar autores aparece e funciona com sucesso. | Autores visualizados com sucesso | :--------------: | ------ |
+| TCXX- Autores visualizados com sucesso | Opção de visualizar autores aparece e funciona com sucesso. | Autores visualizados com sucesso | ------ | ------ |
 | TCXX - Incapaz de visualizar autores | Opção de visualizar autores não aparece para membros de sala. | Membros de sala não conseguem ver os autores de mensagens anônimas | ------ | ------ |
