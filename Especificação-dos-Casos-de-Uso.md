@@ -32,7 +32,6 @@
 * [UC04 - Manter Pergunta](#uc-04---manter-pergunta)
 * [UC05 - Manter Arquivo](#uc-05---manter-arquivo)
 * [UC06 - Realizar Busca](#uc-06---realizar-busca)
-* [UC06 - Realizar Busca](#uc-06---realizar-busca)
 * [UC07 - Perguntar em Anonimato](#uc-07---perguntar-em-anonimato)
 * [UC08 - Banir Membro](#uc-08---banir-membro)
 * [UC09 - Denunciar Pergunta](#uc-09---denunciar-pergunta)
