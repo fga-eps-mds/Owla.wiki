@@ -23,7 +23,7 @@
 | 03/09/2016 | 1.7 | Edição de Documento | Matheus Joranhezon |
 | 03/09/2016 | 1.8 | Edição de Documento | Matheus Joranhezon |
 | 03/09/2016 | 1.9 | Adicionando Caso de Uso Banir Membro | Matheus Joranhezon |
-
+| 03/09/2016 | 2.0 | Adicionando Caso de Uso Visualizar Autores | Matheus Joranhezon |
 
 ###Caso de Uso 01 - Realizar _Login_
 
@@ -282,4 +282,18 @@
 - Descrição: O membro não conseguiu se cadastrar em uma sala. Isso acontece quando o membro não está logado em sua conta.
 - Pré-condição: O membro não está logado em sua conta.
 - Pós-condição: O membro receberá uma mensagem de erro, informando-o que ele não está logado.
+- Dados Necessários: N/A.
+
+###UC15 – Visualizar Autores
+
+####TCXX – Autores visualizados com sucesso
+- Descrição: O moderador  foi capaz de acessar a sala de .
+- Pré-condições: O moderador de sala deve estar logado em sua conta.
+- Pós-condições: O moderador pode banir membros da sala.
+- Dados Necessários: N/A.
+
+####TCXX – Incapaz de visualizar autores
+- Descrição: Não foi possível acessar a página em que se encontram as informações dos membros de sala.
+- Pré-condições: O membro não deve ser o moderador de sala, ou o moderador não estar logado em sua conta.
+- Pós-condições: Uma mensagem informando o erro aparecerá para o usuário.
 - Dados Necessários: N/A.
