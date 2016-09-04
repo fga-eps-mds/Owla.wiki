@@ -22,6 +22,8 @@
 | 03/09/2016 | 1.6 | Adicionando um caso de teste em Manter Sala | Matheus Joranhezon |
 | 03/09/2016 | 1.7 | Edição de Documento | Matheus Joranhezon |
 | 03/09/2016 | 1.8 | Edição de Documento | Matheus Joranhezon |
+| 03/09/2016 | 1.9 | Adicionando Caso de Uso Banir Membro | Matheus Joranhezon |
+
 
 ###Caso de Uso 01 - Realizar _Login_
 
@@ -186,9 +188,17 @@
 
 ####TC27 - Falha na pergunta em anônimo
 - Descrição: O membro não foi capaz de fazer a pergunta em anônimo pois preencheu os campos obrigatórios de maneira insatisfatória. Além disso, o membro pode não estar cadastrado na sala ou não logado.
-- Pré condição: O membro não está logado, não preencheu os campos obrigatórios de maneira satisfatória ou não está cadastrado na sala.
+- Pré-condição: O membro não está logado, não preencheu os campos obrigatórios de maneira satisfatória ou não está cadastrado na sala.
 - Pós-condição: O membro receberá uma mensagem de erro informando-o sobre o problema.
 - Dados Necessários:  Conteúdo da pergunta, _Tag_(s).
+
+###Caso de Uso 08 - Banir Membro
+
+####TCXX - Membro Banido com sucesso
+- Descrição: O moderador de sala excluiu um membro de sala com sucesso.
+- Pré-condição: O membro deve estar logado em sua conta, além disso, ele deve ser o moderador de sala.
+- Pós-condição: O moderador receberá uma mensagem na tela mostrando que o membro foi excluido da sala, sendo redirecionado para o feed.
+- Dados Necessários: N/A.
 
 ###Caso de Uso 09 - Denunciar Pergunta
 
