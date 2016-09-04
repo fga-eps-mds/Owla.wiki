@@ -19,6 +19,7 @@
 | 04/09/2016 | 1.5 | Editando caso de uso 12 | Lucas Martins |
 | 04/09/2016 | 1.5 | Editando caso de uso 13 | Lucas Martins |
 | 04/09/2016 | 1.6 | Editando caso de uso 10 | Lucas Martins |
+| 04/09/2016 | 1.7 | Editando numeração dos casos de teste | Matheus Joranhezon |
 
 
 ##01 - Realizar Login
@@ -49,86 +50,86 @@
 ##04 - Manter Pergunta
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
-| TC11 - Pergunta criada com sucesso | Cadastro válido de pergunta | Cadastro bem-sucedido | ----- | ----- |
-| TC12 - Falha na criação de Pergunta |Cadastro inválido de pergunta | Falha no cadastro | ----- | ----- |
-| TC13 - Edição Feita com Sucesso | Edição válida de pergunta | Edição bem-sucedida | ----- | ----- |
-| TC14 - Falha na Edição | Edição inválida de pergunta | Falha na edição | ----- | ----- |
-| TC15 - Exclusão Feita com Sucesso | Exclusão válida de pergunta | Falha na edição | ----- | ----- |
-| TC16 - Falha na Exclusão | Exclusão inválida de pergunta | Falha na exclusão | ----- | ----- |
+| TC12 - Pergunta criada com sucesso | Cadastro válido de pergunta | Cadastro bem-sucedido | ----- | ----- |
+| TC13 - Falha na criação de Pergunta |Cadastro inválido de pergunta | Falha no cadastro | ----- | ----- |
+| TC14 - Edição Feita com Sucesso | Edição válida de pergunta | Edição bem-sucedida | ----- | ----- |
+| TC15 - Falha na Edição | Edição inválida de pergunta | Falha na edição | ----- | ----- |
+| TC16 - Exclusão Feita com Sucesso | Exclusão válida de pergunta | Falha na edição | ----- | ----- |
+| TC17 - Falha na Exclusão | Exclusão inválida de pergunta | Falha na exclusão | ----- | ----- |
 
 ##05 - Manter Arquivo
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
-| TC17 - Anexo de arquivo feito com sucesso | Anexo válido de arquivo | Anexo bem-sucedido | ----- | ----- |
-| TC18 - Exclusão de arquivo feito com sucesso | Exclusão válida de arquivo | Exclusão bem-sucedida | ----- | ----- |
-| TC19 - Alteração de arquivo | Alteração válida de arquivo | Alteração bem-sucedida | ----- | ----- |
-| TC20 - Falha no anexo de um arquivo | Anexo inválido de arquivo | Falha no anexo | ----- | ----- |
-| TC21 - Falha na edição de um arquivo | Edição inválida de anexo | Falha na edição | ----- | ----- |
+| TC18 - Anexo de arquivo feito com sucesso | Anexo válido de arquivo | Anexo bem-sucedido | ----- | ----- |
+| TC19 - Exclusão de arquivo feito com sucesso | Exclusão válida de arquivo | Exclusão bem-sucedida | ----- | ----- |
+| TC20 - Alteração de arquivo | Alteração válida de arquivo | Alteração bem-sucedida | ----- | ----- |
+| TC21 - Falha no anexo de um arquivo | Anexo inválido de arquivo | Falha no anexo | ----- | ----- |
+| TC22 - Falha na edição de um arquivo | Edição inválida de anexo | Falha na edição | ----- | ----- |
 
 ##06 - Realizar Busca
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
-| TC22 - Busca realizada com sucesso | Tópico pesquisado está no banco | Sistema retorna tópico pesquisado | ----- | ----- |
-|TC23 - Falha na busca| Tópico pesquisado não está no banco | Sistema retorna mensagem explicando que não existe o tópico | ------ | ------ |
+| TC23 - Busca realizada com sucesso | Tópico pesquisado está no banco | Sistema retorna tópico pesquisado | ----- | ----- |
+|TC24 - Falha na busca| Tópico pesquisado não está no banco | Sistema retorna mensagem explicando que não existe o tópico | ------ | ------ |
 
 ##07 - Perguntar em Anônimo
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
-| TC24 - Pergunta em anônimo feita com sucesso| Membro faz pergunta em modo anônimo  | Mensagem é postada no feed de maneira anônima | ----- | ----- |
-|TC25 - Falha na pergunta em anônimo| Membro não faz pergunta em modo anônimo | Sistema retorna mensagem de erro | ------ | ------ |
+| TC25 - Pergunta em anônimo feita com sucesso| Membro faz pergunta em modo anônimo  | Mensagem é postada no feed de maneira anônima | ----- | ----- |
+|TC26 - Falha na pergunta em anônimo| Membro não faz pergunta em modo anônimo | Sistema retorna mensagem de erro | ------ | ------ |
 
 ##08 - Banir Membro
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
-| TCXX - Membro Banido com Sucesso | O moderador de sala excluiu o membro da sala. | O membro foi excluído da sala | ----- | ------ |
+| TC27 - Membro Banido com Sucesso | O moderador de sala excluiu o membro da sala. | O membro foi excluído da sala | ----- | ------ |
 
 
 ##09 - Denunciar Pergunta
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
-| TC26 - Denúncia feita com sucesso | Tentativa de efetuar denúncia | Denúncia realizada com sucesso | ----- | ----- |
-| TC27 - Falha na Denuncia | Tentativa de denúncia por usuário não logado, ou não cadastrado em sala, ou com campos inválidos | Denúncia não realizada | ----- | ----- |
+| TC28 - Denúncia feita com sucesso | Tentativa de efetuar denúncia | Denúncia realizada com sucesso | ----- | ----- |
+| TC29 - Falha na Denuncia | Tentativa de denúncia por usuário não logado, ou não cadastrado em sala, ou com campos inválidos | Denúncia não realizada | ----- | ----- |
 
 ##10 - Curtir Pergunta
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
-| TC28 - Pergunta curtida com Sucesso | Tentativa de curtir pergunta | Pergunta curtida com sucesso | ----- | ----- |
-| TC29 - Falha ao curtir pergunta | Tentativa de curtir pergunta por usuário não logado ou não cadastrado em sala| Pergunta não curtida | ----- | ----- |
+| TC30 - Pergunta curtida com Sucesso | Tentativa de curtir pergunta | Pergunta curtida com sucesso | ----- | ----- |
+| TC31 - Falha ao curtir pergunta | Tentativa de curtir pergunta por usuário não logado ou não cadastrado em sala| Pergunta não curtida | ----- | ----- |
 
 ##11 - Manter _Tag_
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
-| TC30 - _Tag_ adicionada com sucesso | Tentativa de inclusão de _tag_ em uma pergunta | Tag adicionada com sucesso | ----- | ----- |
-| TC31 - Falha na adição de _Tag_ | Tentativa de adição de _tag_ por usuário não logado, ou não cadastrado em sala, ou com campos inválidos | _Tag_ não adicionada | ----- | ----- |
-| TC32 - Edição de _Tag_ feita com sucesso | Campos de edição de uma _tag_ preenchidos corretamente | _Tag_ editada com sucesso | ----- | ----- |
-| TC33 - Falha na Edição de _Tag_ | Campos de edição de uma _tag_ preenchidos incorretamente | Edição de _Tag_ não realizada | ----- | ----- |
-| TC34 - Exclusão de _Tag_ feita com sucesso | Solicitação de exclusão de _tag_ do Banco de Dados | _Tag_ excluida com sucesso | ----- | ----- |
-| TC35 - Falha na Exclusão de _Tag_ | Tentativa de exclusão de _tag_ por usuário não logado ou não cadastrado em sala | _Tag_ não excluida | ----- | ----- |
+| TC32 - _Tag_ adicionada com sucesso | Tentativa de inclusão de _tag_ em uma pergunta | Tag adicionada com sucesso | ----- | ----- |
+| TC33 - Falha na adição de _Tag_ | Tentativa de adição de _tag_ por usuário não logado, ou não cadastrado em sala, ou com campos inválidos | _Tag_ não adicionada | ----- | ----- |
+| TC34 - Edição de _Tag_ feita com sucesso | Campos de edição de uma _tag_ preenchidos corretamente | _Tag_ editada com sucesso | ----- | ----- |
+| TC35 - Falha na Edição de _Tag_ | Campos de edição de uma _tag_ preenchidos incorretamente | Edição de _Tag_ não realizada | ----- | ----- |
+| TC36 - Exclusão de _Tag_ feita com sucesso | Solicitação de exclusão de _tag_ do Banco de Dados | _Tag_ excluida com sucesso | ----- | ----- |
+| TC37 - Falha na Exclusão de _Tag_ | Tentativa de exclusão de _tag_ por usuário não logado ou não cadastrado em sala | _Tag_ não excluida | ----- | ----- |
 
 ##12 - Manter Resposta
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
-| TCXX - Resposta efetuada com sucesso | Cadastro válido de resposta | Resposta bem-sucedida | ----- | ----- |
-| TCXX - Falha ao efetuar resposta |Cadastro inválido de resposta | Falha ao efetuar resposta | ----- | ----- |
-| TCXX - Edição Feita com Sucesso | Edição válida de resposta | Edição bem-sucedida | ----- | ----- |
-| TCXX - Falha na Edição | Edição inválida de resposta | Falha na edição | ----- | ----- |
-| TCXX - Exclusão Feita com Sucesso | Exclusão válida de resposta | Exclusão bem-sucedida | ----- | ----- |
-| TCXX - Falha na Exclusão | Exclusão inválida de resposta | Falha na exclusão | ----- | ----- |
+| TC38 - Resposta efetuada com sucesso | Cadastro válido de resposta | Resposta bem-sucedida | ----- | ----- |
+| TC39 - Falha ao efetuar resposta |Cadastro inválido de resposta | Falha ao efetuar resposta | ----- | ----- |
+| TC40 - Edição Feita com Sucesso | Edição válida de resposta | Edição bem-sucedida | ----- | ----- |
+| TC41 - Falha na Edição | Edição inválida de resposta | Falha na edição | ----- | ----- |
+| TC42 - Exclusão Feita com Sucesso | Exclusão válida de resposta | Exclusão bem-sucedida | ----- | ----- |
+| TC43 - Falha na Exclusão | Exclusão inválida de resposta | Falha na exclusão | ----- | ----- |
 
 ##13 - Denunciar Resposta
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
-| TCXX - Denúncia efetuada com sucesso | Tentativa de efetuar denúncia | Denúncia realizada com sucesso | ----- | ----- |
-| TCXX - Falha na denúncia | Tentativa de denúncia por usuário não logado, ou não cadastrado em sala, ou com campos inválidos | Denúncia não realizada | ----- | ----- |
+| TC44 - Denúncia efetuada com sucesso | Tentativa de efetuar denúncia | Denúncia realizada com sucesso | ----- | ----- |
+| TC45 - Falha na denúncia | Tentativa de denúncia por usuário não logado, ou não cadastrado em sala, ou com campos inválidos | Denúncia não realizada | ----- | ----- |
 
 ##14 - Cadastrar em Sala
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
-| TC09 - Cadastrado com sucesso | Cadastro de sala com informações válidas | Cadastro bem-sucedido | ----- | ----- |
-| TC10 - Falha no cadastro | Cadastro de sala com informações inválidas | Falha no cadastro | ----- | ----- |
+| TC46 - Cadastrado com sucesso | Cadastro de sala com informações válidas | Cadastro bem-sucedido | ----- | ----- |
+| TC47 - Falha no cadastro | Cadastro de sala com informações inválidas | Falha no cadastro | ----- | ----- |
 
 ##15 - Visualizar Autores
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
-| TCXX- Autores visualizados com sucesso | Opção de visualizar autores aparece e funciona com sucesso. | Autores visualizados com sucesso | ------ | ------ |
-| TCXX - Incapaz de visualizar autores | Opção de visualizar autores não aparece para membros de sala. | Membros de sala não conseguem ver os autores de mensagens anônimas | ------ | ------ |
+| TC48- Autores visualizados com sucesso | Opção de visualizar autores aparece e funciona com sucesso. | Autores visualizados com sucesso | ------ | ------ |
+| TC49 - Incapaz de visualizar autores | Opção de visualizar autores não aparece para membros de sala. | Membros de sala não conseguem ver os autores de mensagens anônimas | ------ | ------ |
