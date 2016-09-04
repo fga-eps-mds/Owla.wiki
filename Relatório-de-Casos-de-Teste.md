@@ -86,11 +86,11 @@
 | TC26 - Denúncia feita com sucesso | Tentativa de efetuar denúncia | Denúncia realizada com sucesso | ----- | ----- |
 | TC27 - Falha na Denuncia | Tentativa de denúncia por usuário não logado, ou não cadastrado em sala, ou com campos inválidos | Denúncia não realizada | ----- | ----- |
 
-##10 - Favoritar Pergunta
+##10 - Curtir Pergunta
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
-| TC28 - Pergunta Favoritada com Sucesso | Tentativa de favoritar pergunta | Pergunta favoritada com sucesso | ----- | ----- |
-| TC29 - Falha ao Favoritar Pergunta | Tentativa de favoritar pergunta por usuário não logado ou não cadastrado em sala| Pergunta não favoritada | ----- | ----- |
+| TC28 - Pergunta curtida com Sucesso | Tentativa de curtir pergunta | Pergunta curtida com sucesso | ----- | ----- |
+| TC29 - Falha ao curtir pergunta | Tentativa de curtir pergunta por usuário não logado ou não cadastrado em sala| Pergunta não curtida | ----- | ----- |
 
 ##11 - Manter _Tag_
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
@@ -102,11 +102,27 @@
 | TC34 - Exclusão de _Tag_ feita com sucesso | Solicitação de exclusão de _tag_ do Banco de Dados | _Tag_ excluida com sucesso | ----- | ----- |
 | TC35 - Falha na Exclusão de _Tag_ | Tentativa de exclusão de _tag_ por usuário não logado ou não cadastrado em sala | _Tag_ não excluida | ----- | ----- |
 
+##12 - Manter Resposta
+| Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
+| ------------- | :-----: | ------------------ | :--------------: | ------ |
+| TCXX - Resposta efetuada com sucesso | Cadastro válido de resposta | Resposta bem-sucedida | ----- | ----- |
+| TCXX - Falha ao efetuar resposta |Cadastro inválido de resposta | Falha ao efetuar resposta | ----- | ----- |
+| TCXX - Edição Feita com Sucesso | Edição válida de resposta | Edição bem-sucedida | ----- | ----- |
+| TCXX - Falha na Edição | Edição inválida de resposta | Falha na edição | ----- | ----- |
+| TCXX - Exclusão Feita com Sucesso | Exclusão válida de resposta | Exclusão bem-sucedida | ----- | ----- |
+| TCXX - Falha na Exclusão | Exclusão inválida de resposta | Falha na exclusão | ----- | ----- |
+
+##13 - Denunciar Resposta
+| Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
+| ------------- | :-----: | ------------------ | :--------------: | ------ |
+| TCXX - Denúncia efetuada com sucesso | Tentativa de efetuar denúncia | Denúncia realizada com sucesso | ----- | ----- |
+| TCXX - Falha na denúncia | Tentativa de denúncia por usuário não logado, ou não cadastrado em sala, ou com campos inválidos | Denúncia não realizada | ----- | ----- |
+
 ##14 - Cadastrar em Sala
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
 | TC09 - Cadastrado com sucesso | Cadastro de sala com informações válidas | Cadastro bem-sucedido | ----- | ----- |
-| TC10 - Cadastrado com sucesso | Cadastro de sala com informações inválidas | Falha no cadastro | ----- | ----- |
+| TC10 - Falha no cadastro | Cadastro de sala com informações inválidas | Falha no cadastro | ----- | ----- |
 
 ##15 - Visualizar Autores
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
