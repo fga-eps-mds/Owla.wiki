@@ -1,6 +1,6 @@
 ## _Owla_
 
-O Owla é um projeto criado por estudantes do curso de Engenharia de Software da Universidade de Brasília, que almeja aprimorar a geração de conhecimento por meio de uma abordagem colaborativa e inovadora dentro das salas de aula. O sistema disponibilizará uma interface focada na comunicação em tempo real entre estudantes e professores, e para isso, conterá salas de disciplinas cujos participantes poderão realizar e responder perguntas, de forma a aprimorar a experiência de aprendizado evitando típicas interrupções de aula e outras situações que prejudicam a fluência do ambiente acadêmico.
+O Owla (lê-se 'aula') é um projeto criado por estudantes do curso de Engenharia de Software da Universidade de Brasília, que almeja aprimorar a geração de conhecimento por meio de uma abordagem colaborativa e inovadora dentro das salas de aula. O sistema disponibilizará uma interface focada na comunicação em tempo real entre estudantes e professores, e para isso, conterá salas de disciplinas cujos participantes poderão realizar e responder perguntas, de forma a aprimorar a experiência de aprendizado evitando típicas interrupções de aula e outras situações que prejudicam a fluência do ambiente acadêmico.
 
 ## Equipe de Desenvolvimento
 
