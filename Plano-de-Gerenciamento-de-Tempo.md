@@ -1,3 +1,10 @@
+## Histórico de Revisão
+
+| Data | Versão | Modificações | Autor |
+|:---- | :----- | :---- |
+| 04/09/2016 | 0.0 | Seções 1, 2 e 3 | Luan Guimarães |
+| 07/09/2016 | 0.1 | Seções 4, 5 e 6 | Luan Guimarães |
+
 ## 1. Objetivos
 
 Este documento visa elucidar a importância do gerenciamento do tempo, ou seja, dos prazos, assim como realizar o planejamento de todo o ciclo de vida do projeto de construção do Owla.
