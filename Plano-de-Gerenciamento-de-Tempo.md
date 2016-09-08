@@ -1,9 +1,12 @@
+# Plano de Gerenciamento de Tempo
+
 ## Histórico de Revisão
 
-| Data | Versão | Modificações | Autor |
-|:---- | :----- | :---- |
+| Data | Versão | Descrição | Autor |
+| ---- | :----: | --------- | :---: |
 | 04/09/2016 | 0.0 | Seções 1, 2 e 3 | Luan Guimarães |
 | 07/09/2016 | 0.1 | Seções 4, 5 e 6 | Luan Guimarães |
+| 08/09/2016 | 0.1 | Formatando Tabelas | Luan Guimarães |
 
 ## 1. Objetivos
 
@@ -47,16 +50,18 @@ Visa criar o modelo do cronograma do projeto. Isso impacta diretamente nas entre
 
 Optou-se por padronizar visualmente o controle do avanço real das atividades do projeto, estabelecendo a seguinte relação:  
 
-|Status|Atividade|
+| Estado | Atividade |
+| ---- | :----: |
 |0%|Não Iniciada|
 |10%|Iniciada|
 |50%|Na metade do trabalho|
-|100%|Concluída|  
+|100%|Concluída|   
 
 Favorecendo uma visualização mais direta da condição em que se encontra cada uma das atividades que devem ser realizadas, escolheu-se cores que representam o seu estado atual, obedecendo a seguinte regra:  
 
-|Cor|Atividade|  
-|Sem Cor|Não Iniciada|  
-|Amarelo|Iniciada|  
-|Vermelho|Atrasada|  
-|Verde|Concluída|  
+|Cor|Atividade|
+| ---- | :----: |
+|Sem Cor|Não Iniciada|
+|Amarelo|Iniciada|
+|Vermelho|Atrasada|
+|Verde|Concluída|
