@@ -120,14 +120,14 @@ Tem como objetivo permitir que o membro cadastrado tenha acesso às informaçõe
 Essa funcionalidade permite que um membro crie uma sala relacionada à um tópico do qual ele gostaria de discutir. Além disso, ele tem o poder de editar as especificações da sala, como seu nome. O membro que criou a sala torna-se o moderador de sala, possuindo o poder de excluir tal sala. Essa funcionalidade pode ser utilizada pelos membros e pelo moderador de sala.
 
 ####4.2.4 Manter Pergunta
-Essa funcionalidade tem como objetivo a criação, edição e exclusão de uma pergunta. A pergunta pode ser feita por qualquer membro de sala cadastrado em qualquer sala que ele faça parte. Pode ser utilizada por membros e
+Essa funcionalidade tem como objetivo a criação, edição e exclusão de uma pergunta. A pergunta pode ser feita por qualquer membro de sala cadastrado em qualquer tópico de uma sala que ele faça parte. Pode ser utilizada por membros e
 pelo moderador de sala.
 
 ####4.2.5 Manter Arquivo
 Utilizada por membros e moderadores de sala, essa funcionalidade tem como objetivo a criação, edição e exclusão de um arquivo. Dessa maneira, os membros são capazes de compartilhar arquivos que sejam relevantes para o tópico sendo discutido no chat.
 
 ####4.2.6 Realizar Busca
-Essa funcionalidade é destinada para membros e moderadores de sala, que poderão utiliza-la para procurar por salas de tópicos que sejam de seu interesse por meio do uso de palavras chaves.
+Essa funcionalidade é destinada para membros e moderadores de sala, que poderão utiliza-la para procurar por pergntas ou salas que contenham tópicos que sejam de seu interesse por meio do uso de palavras chaves.
 
 ####4.2.7 Perguntar em Anônimato
 Usada pelos membros e moderadores de sala, essa funcionalidade permite que os atores citados façam suas perguntas de forma a manter o anonimato, este modo é uma escolha de quem quiser perguntar e apesar de ser anonimo para todos os outros membros, o moderador pode ver quem fez a pergunta.
@@ -145,7 +145,7 @@ Usada exclusivamente por membros, essa funcionalidade permite que o membro que d
 Usada  por membros e moderadores de sala, as _tags_ ajudam a definir o tema da pergunta podendo posteriormente tanto os membros como os moderadores de sala pesquisarem perguntas feitas pelas _tags_ adicionadas nas mesmas.
 
 ####4.2.12 Manter Resposta
-Esta função permite que os moderadores de sala e membros possam responder perguntas, além de editá-las ou excluí-las. É possível também a visualização de todas as respostas de uma sala no _feed_. 
+Esta função permite que os moderadores de sala e membros possam responder perguntas, além de editá-las ou excluí-las. É possível também a visualização de todas as respostas de uma sala nos _feeds_ dos tópicos. 
 
 ####4.2.13 Denunciar Resposta
 Por meio desta função, os membros podem denunciar respostas consideradas inadequadas ou fora de contexto.
@@ -155,7 +155,7 @@ Um grande número de denúncias podem indicar uma resposta inapropriada para aqu
 Esta funcionalidade é de uso exclusivo do moderador de sala. Ela permite a visualização dos autores de todas as perguntas e respostas daquela sala, inclusive as realizadas em anonimato.
 
 ####4.2.15 Cadastrar em Sala
-Permite que qualquer membro da plataforma se torne membro de uma sala previamente criada, podendo, assim, visualizar o _feed_, perguntar e responder.
+Permite que qualquer membro da plataforma se torne membro de uma sala previamente criada, podendo, assim, visualizar os _feeds_ dos tópicos, perguntar e responder.
 
 ### 5. Visão Lógica
 
