@@ -26,7 +26,7 @@
 |  03/09/2016 | 2.0 | Adicionando link no Documento| Matheus Joranhezon |
 |  03/09/2016 | 2.1 | Revisão de Ortografia| Lucas Martins |
 |  04/09/2016 | 2.2 | Revisão Geral| Matheus de Sousa Bernardo |
-
+|  10/09/2016 | 2.3 | Revisão Geral| Matheus Richard |
 ------------------------------------------------------------------------------------------
 * [UC01 - Realizar Login](#1-uc01---realizar-login)
 * [UC02 - Manter Membro](#2-uc02---manter-membro)
@@ -40,7 +40,7 @@
 * [UC10 - Favoritar Pergunta](#10-uc10---curtir-pergunta)
 * [UC11 - Manter Tags](#11-uc11---manter-tags)
 * [UC12 - Manter Resposta](#12-uc12---manter-resposta)
-* [UC13 - Manter Resposta](#13-uc13---denunciar-resposta)
+* [UC13 - Denunciar Resposta](#13-uc13---denunciar-resposta)
 * [UC14 - Cadastrar em Sala](#14-uc14---cadastrar-em-sala)
 * [UC15 - Visualizar Autores](#15-uc15---visualizar-autores)
 
