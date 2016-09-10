@@ -29,6 +29,7 @@
 | 03/09/2016 | 2.3 | Correções no documento em geral | Matheus Joranhezon |
 | 03/09/2016 | 2.4 | Edições no documento | Lucas Martins |
 | 03/09/2016 | 2.5 | Adição de Especificações de Casos de Uso | Lucas Martins |
+| 10/09/2016 | 2.6 | Adição de Novo Caso de Uso | Lucas Martins |
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -156,6 +157,9 @@ Esta funcionalidade é de uso exclusivo do moderador de sala. Ela permite a visu
 
 ####4.2.15 Cadastrar em Sala
 Permite que qualquer membro da plataforma se torne membro de uma sala previamente criada, podendo, assim, visualizar os _feeds_ dos tópicos, perguntar e responder.
+
+####4.2.16 Manter Tópico
+Organiza uma sala em vários tópicos. Cada tópicos irá tratar de um assunto determinado. Esta funcionalidade permite criar, visualizar, editar ou apagar um tópico.
 
 ### 5. Visão Lógica
 
