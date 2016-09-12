@@ -22,6 +22,7 @@
 | 04/09/2016 | 1.7 | Editando numeração dos casos de teste | Matheus Joranhezon |
 | 04/09/2016 | 1.8 | Adicionando links | Matheus Joranhezon |
 | 05/09/2016 | 1.9 | Revisão Geral| Matheus de Sousa Bernardo |
+| 10/09/2016 | 2.0 | Editando caso de uso 16 | Lucas Martins |
 
 ------------------------------------------------------------------------------------
 
@@ -40,6 +41,7 @@
 * [UC13 - Manter Resposta](#13-uc13---denunciar-resposta)
 * [UC14 - Cadastrar em Sala](#14-uc14---cadastrar-em-sala)
 * [UC15 - Visualizar Autores](#15-uc15---visualizar-autores)
+* [UC16 - Manter Tópico](#16-uc16---manter-t%C3%B3pico)
 
 ------------------------------------------------------------------------------------
 
@@ -155,3 +157,13 @@
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
 | TC48- Autores visualizados com sucesso | Opção de visualizar autores aparece e funciona com sucesso. | Autores visualizados com sucesso | ------ | ------ |
 | TC49 - Incapaz de visualizar autores | Opção de visualizar autores não aparece para membros de sala. | Membros de sala não conseguem ver os autores de mensagens anônimas | ------ | ------ |
+
+##16. UC16 - Manter Tópico
+| Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
+| ------------- | :-----: | ------------------ | :--------------: | ------ |
+| TC50 - Tópico criado com sucesso | Cadastro válido de tópico | Criação de tópico bem-sucedida | ----- | ----- |
+| TC51 - Falha ao criar tópico | Cadastro inválido de tópico | Falha ao criar tópico | ----- | ----- |
+| TC52 - Edição Feita com Sucesso | Edição válida de tópico | Edição bem-sucedida | ----- | ----- |
+| TC53 - Falha na Edição | Edição inválida de tópico | Falha na edição | ----- | ----- |
+| TC54 - Exclusão Feita com Sucesso | Exclusão válida de tópico | Exclusão bem-sucedida | ----- | ----- |
+| TC55 - Falha na Exclusão | Exclusão inválida de tópico | Falha na exclusão | ----- | ----- |
