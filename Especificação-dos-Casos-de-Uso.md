@@ -805,3 +805,52 @@ O usuário que quiser visualizar os membros deve ser o moderador de sala da sala
 ####15.4. Condições Posteriores
 ####15.4.1. Visualizar Membros
 O moderador da sala é redirecionado para uma página que mostra as informações dos membros de sala
+
+###16. UC16 - Manter Tópico
+
+####16.1. Descrição
+Essa funcionalidade é utilizada para que o Moderador de Sala possa organizá-la em determinados assuntos. O Moderador pode, além de criar um novo tópico, editar ou excluir um tópico previamente criado.
+
+####16.1.1. Atores
+Moderador de Sala
+
+####16.2. Fluxo de Eventos
+####16.2.1. Fluxo Principal
+Este caso de uso se inicia quando o Moderador de Sala deseja criar um novo tópico para discução de um determinado assunto.
+
+1. Moderador clica no _link_ para criar um novo tópico"
+2. O Moderador é redirecionado para uma página com o formulário de criação de tópico
+3. O Moderador preenche os campos adequadamente
+4. O Moderador clica no _link_ para confirmar a criação do tópico"
+5. O Moderador é redirecionado para a página do novo tópico criado
+6. Na página de um tópico, o Moderador de Sala pode:
+  1. Editar tópico[FA_01]
+  2. Excluir tópico[FA_02]
+7. O caso de uso se encerra
+
+####16.2.2. Fluxos Alternativos
+
+####16.2.2.1. FA01 – Editar Tópico
+
+  1. O usuário clica no _link_ para editar o tópico.
+  2. O Moderador é redirecionada para o formulário para a edição das informações do tópico.
+  3. O Moderador preenche o formulário com as informações desejadas
+  4. O Moderador clica no _link_ para confirmar a edição
+  5. O caso de uso se encerra
+
+####16.2.2.2. FA02 – Excluir Tópico
+
+  1. O Moderador clica no _link_ para excluir o tópico
+  2. O Moderador clica no _link_ para confirmar a exclusão do tópico
+  3. O tópico é excluído
+  4. O Moderador é redirecionado para a página principal da sala
+  5. Encerra-se caso de uso.
+
+####16.3. Condições Prévias
+
+####16.3.1. Realizar Login
+O moderador de sala que quiser criar, editar ou excluir um tópico deve estar logado em sua conta.
+
+####16.3.2. Manter sala
+Para criar, editar ou excluir um tópico o membro da plataforma deve ter criado a sala em questão, ou seja, deverá ser o Moderador da sala.
+
