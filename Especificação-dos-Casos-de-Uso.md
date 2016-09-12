@@ -44,7 +44,8 @@
 * [UC13 - Denunciar Resposta](#13-uc13---denunciar-resposta)
 * [UC14 - Cadastrar em Sala](#14-uc14---cadastrar-em-sala)
 * [UC15 - Visualizar Autores](#15-uc15---visualizar-autores)
-* [UC16 - Manter Tópico](#15-uc16---manter-topico)
+* [UC16 - Manter Tópico](#16-uc16---manter-t%C3%B3pico)
+
 
 ------------------------------------------------------------------------------------------
 
