@@ -26,7 +26,8 @@
 |  03/09/2016 | 2.0 | Adicionando link no Documento| Matheus Joranhezon |
 |  03/09/2016 | 2.1 | Revisão de Ortografia| Lucas Martins |
 |  04/09/2016 | 2.2 | Revisão Geral| Matheus de Sousa Bernardo |
-|  10/09/2016 | 2.3 | Revisão Geral| Matheus Richard |
+|  10/09/2016 | 2.3 | Casos de Uso: Manter Tópico | Lucas Martins |
+|  10/09/2016 | 2.4 | Revisão Geral| Matheus Richard |
 ------------------------------------------------------------------------------------------
 * [UC01 - Realizar Login](#1-uc01---realizar-login)
 * [UC02 - Manter Membro](#2-uc02---manter-membro)
