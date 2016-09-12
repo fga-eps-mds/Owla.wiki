@@ -30,6 +30,7 @@
 | 03/09/2016 | 2.4 | Adicionando Numeração Casos de Teste | Matheus Joranhezon |
 | 03/09/2016 | 2.5 | Adicionando Links | Matheus Joranhezon |
 | 04/09/2016 | 2.6 | Revisão Geral | Matheus de Sousa Bernardo |
+| 10/09/2016 | 2.7 | Adicionando Caso de Uso Manter Tópico | Lucas Martins |
 
 ----------------------------------------------------------------------------------
 
@@ -375,4 +376,42 @@
 - Descrição: Não foi possível acessar a página em que se encontram as informações dos membros de sala.
 - Pré-condições: O membro não deve ser o moderador de sala, ou o moderador não estar logado em sua conta.
 - Pós-condições: Uma mensagem informando o erro aparecerá para o usuário.
+- Dados Necessários: N/A.
+
+###16. UC16 - Manter Tópico
+
+####TC50 - Tópico criado com sucesso
+- Descrição: O sistema verifica se o membro preencheu corretamente todos os campos.
+- Pré-condição: O membro deve estar logado e precisa ser Moderador da Sala.
+- Pós-condição: O tópico será criado e adicionado à sala. 
+- Dados Necessários: Assunto do Tópico, Informações sobre o tópico.
+
+####TC51 - Falha ao criar tópico
+- Descrição: O membro não preencheu corretamente todos os campos, não está logado ou não é moderador da sala. 
+- Pré-condição: O membro não é o Moderador da sala, não está logado ou inseriu informações inválidas.
+- Pós-condição: O membro receberá uma mensagem de erro, informando-o de que a criação do tópico não foi realizada.
+- Dados Necessários: N/A.
+
+####TC52 - Edição Feita com Sucesso
+- Descrição: O moderador preencheu corretamente os campos desejados e o sistema atualizou o tópico 
+- Pré-condição: O membro está logado, é Moderador da sala, criou um tópico anteriormente e inseriu informações válidas para edição.
+- Pós-condição: O membro receberá uma mensagem confirmando o sucesso da edição realizada.
+- Dados Necessários: Assunto do Tópico, Informações sobre o tópico.
+
+####TC53 - Falha na Edição
+- Descrição: O membro não preencheu corretamente todos os campos, não está logado ou não é moderador da sala.  
+- Pré-condição: O membro não é o Moderador da sala, não está logado ou inseriu informações inválidas.
+- Pós-condição: O membro receberá uma mensagem de erro, informando-o da falha na edição realizada.
+- Dados Necessários: N/A.
+
+####TC54 - Exclusão Feita com Sucesso
+- Descrição: O sistema verificará a escolha do Moderador e apagará o tópico selecionada do banco de dados. 
+- Pré-condição: O membro deve estar logado e precisa ser Moderador da Sala.
+- Pós-condição: O Moderador receberá uma mensagem confirmando o sucesso da exclusão realizada.
+- Dados Necessários: N/A.
+
+####TC55 - Falha na Exclusão
+- Descrição: O sistema avaliou a requisição do membro e não pôde excluir a resposta. 
+- Pré-condição: O membro não é o Moderador da sala, não está logado ou o tópico desejado não existe.
+- Pós-condição: O membro receberá uma mensagem de erro, informando-o da falha na exclusão.
 - Dados Necessários: N/A.
