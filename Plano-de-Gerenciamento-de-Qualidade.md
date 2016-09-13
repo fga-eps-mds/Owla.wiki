@@ -45,88 +45,73 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 Para cada métrica será dada uma descrição do que é a métrica, seus respectivos indicadores interpretativos, os resultados esperados para o projeto e as melhorias propostas para reverter quadros desfavoráveis, isto é, possíveis medidas que a equipe deve tomar para obter índices positivos quando estes estiverem comprometidos.  
 
 
-Métrica
-Cobertura de código
-Descrição
-é a porcentagem de quanto do código é coberto pela suíte de testes
-Indicadores
-0% até 100%
-Resultados aceitáveis
-maior ou igual a 30% para a Release 1 e 90% ou mais para a Release 2
-Melhorias sugeridas
-incentivar a criação de novos testes
-realizar treinamentos na ferramenta de testes
-dedicar uma ou mais reuniões aos sábados para criar testes
+
+###Cobertura de código
+####Descrição
+Valor percentual que mede quanto do código é coberto pelos testes automatizados
+####Indicadores
+O indicador vai de 0% para um software não testado até 100% para um software testado completamente, o que não significa que não existem falhas não testadas e sim que para cada linha há ao menos um teste que a executa.
+####Resultados aceitáveis
+Maior ou igual a 30% para a Release 1 e 90% ou mais para a Release 2
+####Melhorias sugeridas
+* incentivar a criação de novos testes
+* realizar treinamentos na ferramenta de testes
+* dedicar uma ou mais reuniões aos sábados para criar testes
 
 
 
-
-Métrica
-Flog
-Descrição
-mede a complexidade, é como a métrica ABC (agrega o número de atribuições,
-branches e condicionais em uma unidade de código) mas específica para Ruby.
-Indicadores
-crescente, começando no 0
-Resultados aceitáveis
-abaixo de 25
-Melhorias sugeridas
-a solução mais comum é Extrair Método. Mas dependendo do problema, cabe uma Remodelagem do Domínio
+###Flog
+####Descrição
+Mede a complexidade do código. Verifica o número de atribuições, ramificações e condicionais
+para uma unidade unidade de código.
+####Indicadores
+Graduação crescente começando no 0 para códigos com baixíssima complexidade.
+####Resultados aceitáveis
+Os resultados devem apresentar índices abaixo de 25, o que indica um código com complexidade moderadamente baixa.
+###Melhorias sugeridas
+A solução mais comum é tornar aquele trecho um método. Obviamente, dependendo da situação, uma refatoração mais robusta é necessária. Nessas ocasiões, o time de GPP deve intervir e resolver rapidamente o problema, explicando a situação para que não se repita.
 
 
-Métrica
-Flay
-Descrição
-identifica duplicação de código e similaridades estruturais, ou seja, árvores
-sintáticas iguais e código que só difere de outro por identificadores específicos
-Indicadores
-crescente, começando no 0
-Resultados aceitáveis
-abaixo de 25
-Melhorias sugeridas
-aplicar o princípio DRY (every piece of knowledge must have a single,
-unambiguous, authoritative representation within a system.)
-Informações extras
-Algumas duplicações são aceitáveis, como por exemplo controladoras
-simples do Rails. É melhor deixar a duplicação lá do que inventar código difícil de ler
-simplesmente por eliminar a duplicação
+###Flay
+####Descrição
+Procura por duplicações de código e similaridades estruturais, isto é, árvores
+sintáticas iguais ou com pequenas alterações pontuais.
+####Indicadores
+Graduação crescente começando no 0 para códigos com baixíssima duplicação de código.
+####Resultados aceitáveis
+Os resultados devem apresentar índices abaixo de 25, o que indica um código com pouquíssima duplicação de código e potencialmente manutenível.
+####Melhorias sugeridas
+Deve-se unificar códigos ambíguos em helpers ou outros tipos de métodos de forma que o código fique limpo e manutenível.  
+Logicamente, algumas duplicações podem e devem ser toleradas, isto é, se tratando de um framework com uma estrutura relativamente rígida, por vezes, duplicações como controladoras devem ser mantidas para facilitar a compreensão da estrutura como um todo e não inventar um código complexo para unificar dois elementos duplicados.
 
 
-Métrica
-Churn
-Descrição
-Informa a quantidade de vezes que um arquivo foi modificado
-durante o desenvolvimento do projeto. Arquivos muito voláteis tendem a
-ser mais problemáticos.
-Indicadores
-O número de vezes que aquele arquivo foi alterado (de 1 até n)
-Resultados aceitáveis
-Depende do tipo de arquivo
-Melhorias sugeridas
-Depende do tipo de arquivo
-Informações extras
-Simplesmente o número de vezes que um arquivo foi alterado
-não tem informações o suficiente sobre a causa das modificações. Por exemplo,
-um arquivo de configuração ou um README tende a ser modificado bastante, mas
-não necessariamente é uma coisa ruim.
+###Churn
+####Descrição
+Quantifica o número de vezes que um arquivo sofreu alterações. Essa avaliação é importante quando a premissa básica para arquivos altamente voláteis é: tendem a apresentar uma quantidade maior de erros e correções.
+####Indicadores
+O número de vezes que aquele arquivo foi alterado (de 1 até n). Quando n é um valor muito elevado, este arquivo pode estar sendo um gargalo no desenvolvimento da aplicação que deve ser corrigido.
+####Resultados aceitáveis
+Não há uma regra estabelecida, por exemplo, um arquivo de configuração pode ser alterado várias vezes. Entretanto, verificado que o arquivo não cooresponde a essas características excepcionais, um valor de n muito maior pode indicar uma falha de conhecimento técnico da equipe.
+####Melhorias sugeridas
+* Realizar diagrama de causa e efeito para encontrar a raiz do problema
+* Promover treinamentos se a causa for limitações de conhecimento técnico
 
 
-Métrica
-Churn x Complexity
-Descrição
-É uma comparação direta entre o Churn e a Complexidade.
-Indicadores
-O resultado é um gráfico plotado Churn x Complexity.
-Quadrante superior direita: alta complexidade e alto churn
-Quadrante superior esquerda: alta complexidade e baixo churn
-Quadrante inferior direita: baixa complexidade e alto churn
-Quadrante inferior esquerda: baixa complexidade e baixo churn
-Resultados aceitáveis
-Geralmente quadrantes inferiores
-Melhorias sugeridas
-Quadrante superior direita: refatoração visando melhorar a manutenibilidade
-Quadrante superior esquerda: melhorias sugeridas do Flog
-Quadrante inferior direita: depende do tipo do arquivo.
+###Churn x Complexidade
+####Descrição
+É uma comparação visual entre o Churn e a Complexidade.
+####Indicadores
+O resultado dessa comparação pode ser apresentado em formato de tabela em um plano cartesiano cujos eixos seriam exatamente as métricas: Churn x Complexidade;
+* i.  Quadrante superior direita: alta complexidade e alto churn
+* ii. Quadrante superior esquerda: alta complexidade e baixo churn
+* iii.Quadrante inferior direita: baixa complexidade e alto churn
+* iv. Quadrante inferior esquerda: baixa complexidade e baixo churn
+####Resultados aceitáveis
+Permanecer sempre que for possível nos quadrantes inferiores.
+####Melhorias sugeridas
+* i. refatoração visando melhorar a manutenibilidade
+* ii. melhorias sugeridas do Flog
+* III. depende do tipo do arquivo.
 
 
 Métrica
