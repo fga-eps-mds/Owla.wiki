@@ -46,7 +46,7 @@ Este documento tem como objetivo definir o que é a plataforma _Owla_, bem como 
 
 Dessa maneira, visa-se que o leitor, seja ele usuário do sistema ou um investidor, consiga entender a proposta da plataforma, além das funcionalidades oferecidas.
 #### 1.2. Escopo
-Nas ultimas décadas a integração da tecnologia no ambiente de estudo tem se tornado cada vez mais comum, tornando as aulas mais interativas. Nesse contexto foi idealizado o _Owla_, _software_ que tem como objetivo criar um ambiente colaborativo, no qual alunos podem fazer questionamentos e tirar dúvidas durante a aula, ser respondidos pelo professor, ou até mesmo por seus colegas, em tempo real. Além disso, a ferramenta funciona como uma sala de aula virtual, de forma que materiais didáticos, atividades, entre outros recursos de estudo podem ser compartilhados.
+Nas ultimas décadas a integração da tecnologia no ambiente de estudo tem se tornado cada vez mais comum, tornando as aulas mais interativas. Nesse contexto foi idealizado o _Owla_, _software_ que tem como objetivo criar um ambiente colaborativo, no qual alunos podem fazer questionamentos e tirar dúvidas durante a aula, serem respondidos pelo professor, ou até mesmo por seus colegas, em tempo real. Além disso, a ferramenta funciona como uma sala de aula virtual, de forma que materiais didáticos, atividades, entre outros recursos de estudo podem ser compartilhados.
 #### 1.3. Referências Bibliográficas
 <b>Cresce uso de computador na pré-escola</b>. Disponível em: <http://educacao.estadao.com.br/noticias/geral,cresce-uso-de-computador-na-pre-escola,78584> Acesso em 22 de agosto de 2016.
 #### 1.4. Visão Geral
