@@ -66,7 +66,7 @@ Dessa forma podemos inserir o software Owla como ferramenta para facilitar a com
 		</tr>
 		<tr>
 			<td>que afeta</td>
-			<td>os estudantes, professores e outras pessoas envolvidas em ensino</td>
+			<td>os estudantes, professores e outras pessoas envolvidas em meios acadêmicos</td>
 		</tr>
 		<tr>
 			<td>cujo impacto é</td>
