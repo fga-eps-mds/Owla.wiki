@@ -180,7 +180,7 @@ O _software_ poderá ser utilizado por meio de navegadores como:
 		</tr>
 		<tr>
 			<td>Responsabilidades</td>
-			<td>Desenvolver, implementar e testar o _software_ e suas funcionalidades.</td>
+			<td>Desenvolver, implementar e testar o <em>software</em> e suas funcionalidades.</td>
 		</tr>
 		<tr>
 			<td>Critérios de Sucesso</td>
