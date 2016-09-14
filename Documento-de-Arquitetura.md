@@ -110,10 +110,10 @@ Esse ator representa o usuário que possui as permissões que o usuário padrão
 #### 4.2 Especificação de Casos de Uso
 
 ####4.2.1 Manter Membro
-Essa função permite que uma pessoa cadastre-se na plataforma, tornando-se um membro, de maneira que seus dados serão guardados no banco de dados no sistema. Isso permite que o usuário salve suas informações relevantes, como os chats de matérias que ele está participando.
+Essa função permite que uma pessoa cadastre-se na plataforma, tornando-se um membro, de maneira que seus dados serão guardados no banco de dados no sistema. Isso permite que o usuário salve suas informações relevantes, como as salas de matérias que ele está participando.
 
 ####4.2.2 Realizar Login 
-Tem como objetivo permitir que o membro cadastrado tenha acesso às informações que estão armazenadas à conta dele, como as perguntas que ele fez e os chats que ele está vinculado. Essa funcionalidade é utilizada por membros e pelo moderador de sala.
+Tem como objetivo permitir que o membro cadastrado tenha acesso às informações que estão armazenadas à conta dele, como as perguntas que ele fez e as salas que ele está vinculado. Essa funcionalidade é utilizada por membros e pelo moderador de sala.
 
 ####4.2.3 Manter Sala
 Essa funcionalidade permite que um membro crie uma sala relacionada à um tópico do qual ele gostaria de discutir. Além disso, ele tem o poder de editar as especificações da sala, como seu nome. O membro que criou a sala torna-se o moderador de sala, possuindo o poder de excluir tal sala. Essa funcionalidade pode ser utilizada pelos membros e pelo moderador de sala.
@@ -123,7 +123,7 @@ Essa funcionalidade tem como objetivo a criação, edição e exclusão de uma p
 pelo moderador de sala.
 
 ####4.2.5 Manter Arquivo
-Utilizada por membros e moderadores de sala, essa funcionalidade tem como objetivo a criação, edição e exclusão de um arquivo. Dessa maneira, os membros são capazes de compartilhar arquivos que sejam relevantes para o tópico sendo discutido no chat.
+Utilizada por membros e moderadores de sala, essa funcionalidade tem como objetivo a criação, edição e exclusão de um arquivo. Dessa maneira, os membros são capazes de compartilhar arquivos que sejam relevantes para o tópico sendo discutido na sala.
 
 ####4.2.6 Realizar Busca
 Essa funcionalidade é destinada para membros e moderadores de sala, que poderão utiliza-la para procurar por pergntas ou salas que contenham tópicos que sejam de seu interesse por meio do uso de palavras chaves.
