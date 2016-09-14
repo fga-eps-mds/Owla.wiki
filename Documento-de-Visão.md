@@ -25,7 +25,7 @@
 | 23/08/2016 | 1.9 | Editando "1.4 - Visão Geral" | Matheus Joranhezon |
 | 24/08/2016 | 2.0 | Formatação de tabelas | Lucas Martins |
 | 03/09/2016 | 2.1 | Revisões e ajustes | Álax Alves |
-| 14/09/2016 | 2.1 | Correções ortográficas | Matheus Joranhezon |
+| 14/09/2016 | 2.2 | Correções ortográficas | Matheus Joranhezon |
 
 
 ------------------------------------
