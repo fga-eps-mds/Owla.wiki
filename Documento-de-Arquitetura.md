@@ -116,32 +116,31 @@ Essa função permite que uma pessoa cadastre-se na plataforma, tornando-se um m
 Tem como objetivo permitir que o membro cadastrado tenha acesso às informações que estão armazenadas à conta dele, como as perguntas que ele fez e as salas que ele está vinculado. Essa funcionalidade é utilizada por membros e pelo moderador de sala.
 
 ####4.2.3 Manter Sala
-Essa funcionalidade permite que um membro crie uma sala relacionada à um tópico do qual ele gostaria de discutir. Além disso, ele tem o poder de editar as especificações da sala, como seu nome. O membro que criou a sala torna-se o moderador de sala, possuindo o poder de excluir tal sala. Essa funcionalidade pode ser utilizada pelos membros e pelo moderador de sala.
+Essa funcionalidade permite que um membro crie uma sala relacionada à um tópico do qual ele gostaria de discutir. Além disso, ele tem o poder de editar as especificações da sala, como seu nome. O membro que criou a sala torna-se o moderador de sala, possuindo o poder de excluir tal sala. Essa funcionalidade pode ser utilizada pelos membros.
 
 ####4.2.4 Manter Pergunta
-Essa funcionalidade tem como objetivo a criação, edição e exclusão de uma pergunta. A pergunta pode ser feita por qualquer membro de sala cadastrado em qualquer tópico de uma sala que ele faça parte. Pode ser utilizada por membros e
-pelo moderador de sala.
+Essa funcionalidade tem como objetivo a criação, edição e exclusão de uma pergunta. A pergunta pode ser feita por qualquer membro de sala cadastrado em qualquer tópico de uma sala que ele faça parte. Pode ser utilizada por membros e pelo moderador de sala.
 
 ####4.2.5 Manter Arquivo
 Utilizada por membros e moderadores de sala, essa funcionalidade tem como objetivo a criação, edição e exclusão de um arquivo. Dessa maneira, os membros são capazes de compartilhar arquivos que sejam relevantes para o tópico sendo discutido na sala.
 
 ####4.2.6 Realizar Busca
-Essa funcionalidade é destinada para membros e moderadores de sala, que poderão utiliza-la para procurar por pergntas ou salas que contenham tópicos que sejam de seu interesse por meio do uso de palavras chaves.
+Essa funcionalidade é destinada para membros, que poderão utiliza-la para procurar por salas que contenham tópicos que sejam de seu interesse por meio do uso de palavras chaves.
 
 ####4.2.7 Perguntar em Anônimato
-Usada pelos membros e moderadores de sala, essa funcionalidade permite que os atores citados façam suas perguntas de forma a manter o anonimato, este modo é uma escolha de quem quiser perguntar e apesar de ser anonimo para todos os outros membros, o moderador pode ver quem fez a pergunta.
+Usada pelos membros e moderadores de sala, essa funcionalidade permite que os atores citados façam suas perguntas de forma a manter o anonimato. O anônimato é mantido apenas para membros comuns da sala, de maneira que o moderador possa identificar o autor da pergunta.
 
 ####4.2.8 Banir Membro
 Usado somente por moderadores de sala, essa ferramente permite que o moderador da sala retire qualquer membro da sala diretamente.
 
 ####4.2.9 Denunciar Pergunta
-Usada exclusivamente por membros, essa funcionalidade permite que seja adicionado a pergunta um sinal indicando que a pergunta está fora do contexto atual da disciplina, sendo que muitos desses sinais podem indicar ao membro perguntas fora de contexto. 
+Usada exclusivamente por membros, essa funcionalidade permite que seja adicionado a pergunta um sinal indicando que a pergunta está fora do contexto atual da disciplina.
 
 ####4.2.10 Curtir Pergunta
-Usada exclusivamente por membros, essa funcionalidade permite que o membro que desejar  adicione um sinal positivo a uma pergunta, quanto mais a pergunta for curtida, mais subirá na lista de perguntas de um determinado tópico de aula.
+Usada exclusivamente por membros, essa funcionalidade permite que o membro dê um incremento na relevância da pergunta, de maneira que ela suba sua posição no feed.
 
 ####4.2.11 Manter _Tags_
-Usada  por membros e moderadores de sala, as _tags_ ajudam a definir o tema da pergunta podendo posteriormente tanto os membros como os moderadores de sala pesquisarem perguntas feitas pelas _tags_ adicionadas nas mesmas.
+Usada  por membros e moderadores de sala, as _tags_ ajudam a definir o tema da pergunta.
 
 ####4.2.12 Manter Resposta
 Esta função permite que os moderadores de sala e membros possam responder perguntas, além de editá-las ou excluí-las. É possível também a visualização de todas as respostas de uma sala nos _feeds_ dos tópicos. 
@@ -157,7 +156,7 @@ Esta funcionalidade é de uso exclusivo do moderador de sala. Ela permite a visu
 Permite que qualquer membro da plataforma se torne membro de uma sala previamente criada, podendo, assim, visualizar os _feeds_ dos tópicos, perguntar e responder.
 
 ####4.2.16 Manter Tópico
-Organiza uma sala em vários tópicos. Cada tópicos irá tratar de um assunto determinado. Esta funcionalidade permite criar, visualizar, editar ou apagar um tópico.
+Organiza uma sala em vários tópicos, de maneira que cada tópico irá tratar de um assunto específico referente ao assunto principal da sala. Esta funcionalidade permite criar, visualizar, editar ou apagar um tópico.
 
 ### 5. Visão Lógica
 
