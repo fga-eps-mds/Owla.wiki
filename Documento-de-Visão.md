@@ -25,7 +25,7 @@
 | 23/08/2016 | 1.9 | Editando "1.4 - Visão Geral" | Matheus Joranhezon |
 | 24/08/2016 | 2.0 | Formatação de tabelas | Lucas Martins |
 | 03/09/2016 | 2.1 | Revisões e ajustes | Álax Alves |
-
+| 14/09/2016 | 2.1 | Correções ortográficas | Matheus Joranhezon |
 
 
 ------------------------------------
@@ -54,7 +54,7 @@ O documento está organizado de maneira que o leitor consiga extrair o máximo d
 
 ### 2. Posicionamento
 #### 2.1. Oportunidade de Negócios
-O ensino funciona de forma similar a algum tempo, temos o princípio do professor que é a fonte de ensino máxima e o aluno recebe esse conhecimento, essa forma de ensino vem sendo questionada e a tecnologia pode auxiliar a criar um ambiente de ensino mais colaborativo e que fomente a inovação.
+O ensino funciona de forma similar à algum tempo, temos o princípio do professor que é a fonte de ensino máxima e o aluno recebe esse conhecimento, essa forma de ensino vem sendo questionada e a tecnologia pode auxiliar a criar um ambiente de ensino mais colaborativo e que fomente a inovação.
 
 Dessa forma podemos inserir o software Owla como ferramenta para facilitar a comunicação entre professor e estudante baseado em princípios colaborativos, onde seria criado um espaço aberto para perguntas e resposta em tempo real durante a aula.
 #### 2.2. Descrição do problema
