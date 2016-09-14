@@ -313,6 +313,7 @@ A plataforma tem como objetivo a facilitação da interação entre alunos e pro
 - Sistema de _tags_ em perguntas para maior filtragem
 - Denúncia de perguntas para maior moderação
 - Sistema de busca de perguntas
+- Salas divididas em tópicos, de maneira que a busca por perguntas de assuntos específicos seja facilitada.
 
 ### 6. Restrições
 A proposta do serviço ofertado que é abrangida nesse documento, Owla, envolve a utilização de certos recursos que necessitam de um navegador. De modo que tais recursos implicam em certas limitações do produto, estas limitações seriam:
