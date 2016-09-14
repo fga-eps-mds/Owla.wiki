@@ -31,6 +31,8 @@
 | 03/09/2016 | 2.5 | Adição de Especificações de Casos de Uso | Lucas Martins |
 | 10/09/2016 | 2.6 | Adição de Novo Caso de Uso | Lucas Martins |
 | 14/09/2016 | 2.7 | Correções ortográficas | Matheus Joranhezon |
+| 14/09/2016 | 2.8 | Correções gerais | Matheus Joranhezon |
+
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -177,7 +179,7 @@ O diagrama de pacote do projeto é dividido da seguinte maneira:
 A _view_ é responsável pela interação do membro com o sistema, ou seja, com o _backend_ do sistema. Por exemplo, a página principal da aplicação Owla será localizada na pasta _View_. Por uma padronização do _rails_, cada _view_ é feita de maneira equivalente à uma _model_, que estará localizado na pasta _Model_.
 
 #### 5.2.2 _Model_(Modelo)
-Essa pasta tem como objetivo a abstração das entidades do mundo real utilizadas na plataforma. Por exemplo, um membros no Owla deverá possuir inúmeros campos obrigatórios, como  nome e idade. Dessa maneira, essa pasta é responsável por armazenar uma entidade que faz a representação desse membro no sistema. Essa pasta também é responsável pela comunicação com o banco de dados.
+Essa pasta tem como objetivo a abstração das entidades do mundo real utilizadas na plataforma. Por exemplo, um membros no Owla deverá possuir inúmeros campos obrigatórios, como  nome e e-mail. Dessa maneira, essa pasta é responsável por armazenar uma entidade que faz a representação desse membro no sistema. Essa pasta também é responsável pela comunicação com o banco de dados.
 
 #### 5.2.3 _Controller_(Controladora)
 Essa pasta tem como objetivo fazer a conexão entre a _view_ e a _model_, de maneira que são utilizados métodos para fazer tal interação. Por exemplo, um login é realizado na _view_, passando pelo método correspondente à tal ação na _controller_ e finalmente chegando até a _model_, que fará a conexão com o banco de dados. Por padrão, cada controladora tem o padrão "_controller_" no final do arquivo.
