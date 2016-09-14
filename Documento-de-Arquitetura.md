@@ -65,15 +65,12 @@ A estrutura do documento é:
 ### 2. Representação da Arquitetura
 No modelo arquitetural adotado pelo _framework_ _Rails_, no caso MVC (_Model-View-Controller_), existem três partes, ou camadas, que o compõem:
 
-1. _MODEL_: Contém dados ou Informações sobre a aplicação, além do estado da mesma, juntamente com as regras do negócio;
+1. _MODEL_: Contém dados ou Informações sobre a aplicação, além do estado da mesma, juntamente com as regras do negócio, ou seja, representa os dados do sistema a partir de informações abstraídos do mundo real.;
 
-2. _VIEW_: Interface para ver e modificar os dados/informações. É passiva – o que quer dizer que não processa nada;
+2. _VIEW_: Interface da aplicação, renderizando formulários, páginas, informações, etc. É passiva, ou seja, não faz processamento lógico dos dados.
 
-3. _CONTROLLER_: Realiza operações ou manipulações nos dados/informações interagindo com a _Model_ e interpreta os eventos realizados na _View_.
+3. _CONTROLLER_: Realiza operações ou manipulações nos dados/informações interagindo com a _Model_ e interpretando os eventos realizados na _View_. Dessa maneira, essa camada é responsável por fazer a interação entre o usuário e o sistema.
 	
-	Resumidamente, a _Model_ representará as informações ou dados abstraídos do mundo real, de modo que esta também não depende da _Controller_ ou _View_. 
-	A _View_ mostrará o dados contidos na _Model_ e pode também obter e/ou atualizar os dados da mesma e envia as ações executadas pelo usuário para a Controller. 
-	A  _Controller_ proverá os dados contidos na _Model_ para a _View_, além de interpretar as ações do usuário – como clicar em um botão, funciona como um _link_ entre o usuário e o próprio sistema em si. 
 
 
 [[images/railsmvc.png]]
@@ -82,17 +79,17 @@ No modelo arquitetural adotado pelo _framework_ _Rails_, no caso MVC (_Model-Vie
 ### 3. Metas e Restrições de Arquitetura
 Ao se usar a filosofia do _Rails_, temos diversos “princípios” que se aplicam ao sistema:
 
-- _DRY_ (Don't Repeat Yourself”):  A expressão sugere que escrever o mesmo código diversas vezes é algo ruim. Esse conceito é o que está por trás da técnica de desenvolvimento de escrever uma porção de código apenas uma vez e se necessário reaproveitar essa porção. De modo que possibilita uma economia de esforço e também de tempo além de facilitar a manutenção do código e evitar que exista o problema de lógica duplicada.
+- _DRY_ (Don't Repeat Yourself”):  A expressão sugere que o desenvolvedor não escreva o mesmo código diversas vezes, de maneira à minimizar o trabalho e a redundância no código. Esse conceito é responsável pela criação de uma técnica de desenvolvimento que visa reaproveitar o código quando necessário, de modo que possibilita uma economia de esforço e tempo, além de facilitar a manutenção do código e evitar que exista lógica duplicada.
 
-- _REST_(“Representational State Transfer”): De maneira geral, é o estilo natural quando se fala em arquitetura de aplicações web, sendo que o Rails torna essa prática ainda mais natural. Resumidamente, _REST_ é um apanhado de princípios que definem como os padrões da Web devem ser usados, tais como atribuir uma identidade (_ID_) a tudo, usar métodos padronizados, representação múltipla de recursos, etc.
+- _REST_(“Representational State Transfer”): De maneira geral, é o estilo padrão utilizado em arquitetura de aplicações web. Resumidamente, _REST_ é um apanhado de princípios que definem como os padrões da Web devem ser aplicados, tais como atribuir uma identidade (_ID_) a todas as classes, usar métodos padronizados, representação múltipla de recursos, etc.
 
-- “Convention Over Configuration”:  Em suma, esse princípio rege que existem convenções pré-estabelecidas que são facilitadores ao se trabalhar em uma aplicação. De maneira que essas convenções se propõem a otimizar o tempo de desenvolvimento, manter a legibilidade de código entre outros, assim fazendo com que o desenvolvedor se atente ao que realmente importa.
+- “Convention Over Configuration”:  Em suma, esse princípio rege que existem convenções pré-estabelecidas que são facilitadoras ao se trabalhar em uma aplicação. De maneira que essas convenções se propõem a otimizar o tempo de desenvolvimento, manter a legibilidade de código, entre outros recursos. Dessa maneira, o desenvolvedor tem mais tempo para focar no que realmente importa.
 
 Quanto as metas, pode-se dizer:
 
 No que se refere a usabilidade, a proposta é que a aplicação seja intuitiva, de maneira que o usuário tenha facilidade ao usar o sistema. 
 
-Dentro de Segurança, objetiva-se que aplicação deva oferecer certa segurança ao usuário quanto aos seus dados pessoais. Também é necessário que seja ofertado a persistência dos dados armazenados, bem como manter a integridade dos mesmos.
+Dentro de Segurança, objetiva-se que a aplicação deva oferecer certa segurança ao usuário quanto aos seus dados pessoais. Também é necessário que seja ofertado a persistência dos dados armazenados, bem como manter a integridade dos mesmos.
 
 A aplicação se propõe a ficar disponível 7 dias da semana, 24 horas por dia, sendo possível acessar  suas funcionalidades a qualquer momento que o for solicitado. Respeitando certo tempo limite para a execução de suas requisições.
 
