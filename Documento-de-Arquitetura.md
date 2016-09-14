@@ -30,6 +30,7 @@
 | 03/09/2016 | 2.4 | Edições no documento | Lucas Martins |
 | 03/09/2016 | 2.5 | Adição de Especificações de Casos de Uso | Lucas Martins |
 | 10/09/2016 | 2.6 | Adição de Novo Caso de Uso | Lucas Martins |
+| 14/09/2016 | 2.7 | Correções ortográficas | Matheus Joranhezon |
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -46,7 +47,7 @@
 O objetivo desse documento é apresentar e detalhar a arquitetura que será utilizada na plataforma _Owla_. Dessa maneira, visa-se atingir um entendimento mútuo entre os desenvolvedores do projeto, de forma que seja entendida a estrutura utilizada para desenvolver o _software_, além das consequências que a escolha de tal arquitetura implica.
 
 #### 1.1. Finalidade
-Este documento visa estabelecer de forma clara as especificidades sobre as decisões arquiteturais para que as consequências diminuam os riscos e que todo o time consiga evoluir e manter o _software_. O desenvolvedor pode ler esse documento e ter uma visão geral de como esse software está estruturado, além de uma visão dos casos de uso.
+Este documento visa estabelecer de forma clara as especificidades sobre as decisões arquiteturais para que as consequências diminuam os riscos e que todo o time consiga evoluir e manter o _software_. O desenvolvedor que ler esse documento obterá uma visão geral de como esse software está estruturado, assim como os casos de uso abordados.
 
 #### 1.2. Escopo
 O _Owla_ é um _software_ projetado para a otimização do processo ensino-aprendizagem. Este documento especificará a arquitetura utilizada no projeto, visando uma padronização para as decisões que serão tomadas durante o desenvolvimento da plataforma, de forma a maximizar, assim, a objetividade do desenvolvimento.
