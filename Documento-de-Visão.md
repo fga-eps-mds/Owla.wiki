@@ -74,7 +74,7 @@ Dessa forma podemos inserir o software Owla como ferramenta para facilitar a com
 		</tr>
 		<tr>
 			<td>e uma boa solução seria</td>
-			<td>e uma boa solução seria | uma ferramenta capaz de proporcionar uma maior interação entre todos os envolvidos no ensino, onde a comunicação é rápida e interativa com a colaboração de alunos </td>
+			<td>uma ferramenta capaz de proporcionar uma maior interação entre todos os envolvidos no ensino, onde a comunicação é rápida e interativa com a colaboração de alunos </td>
 		</tr>
 	</tbody>
 </table>
