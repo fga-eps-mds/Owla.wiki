@@ -28,6 +28,7 @@
 |  04/09/2016 | 2.2 | Revisão Geral| Matheus de Sousa Bernardo |
 |  10/09/2016 | 2.3 | Casos de Uso: Manter Tópico | Lucas Martins |
 |  10/09/2016 | 2.4 | Revisão Geral| Matheus Richard |
+|  10/09/2016 | 2.5 | Edição Geral| Matheus Joranhezon |
 ------------------------------------------------------------------------------------------
 * [UC01 - Realizar Login](#1-uc01---realizar-login)
 * [UC02 - Manter Membro](#2-uc02---manter-membro)
@@ -53,7 +54,7 @@
 
 
 ####1.1. Descrição
-Permite que o usuário cadastrado tenha acesso às informações que estão armazenadas à conta dele, como as perguntas que ele fez e os chats que ele está vinculado. Essa funcionalidade é utilizada por usuários e administradores. Qualquer usuário precisa de senha e _e-mail_ para acessar sua conta.
+Permite que o usuário cadastrado tenha acesso às informações que estão armazenadas na conta dele, como as perguntas que ele fez e os chats que ele está vinculado. Essa funcionalidade é utilizada por usuários e administradores. Qualquer usuário precisa de senha e _e-mail_ para acessar sua conta.
 
 ####1.1.1. Atores
 
@@ -144,7 +145,7 @@ Após o cadastro o usuário poderá fazer perguntas e poderá responder pergunta
 
 ####3.1. Descrição
 
-Permite que o usuário crie uma sala, se tornando o administrador da sala, pergunte e responda nela, remova usuários da sala e  excluir a sala, ou seja CRUD(Create, Read, Update, Delete) da sala.
+Permite que o usuário crie uma sala, se tornando o administrador da sala, pergunte e responda nela, remova usuários da sala e  excluir a sala, ou seja CRUD(Create, Read, Update, Delete) da sala. Além disso, ele pode criar tópicos para sala livremente.
 ####3.1.1. Atores
 Usuário e Administrador
 
@@ -168,6 +169,8 @@ Esse caso de uso tem seu início no momento em que o usuário cria uma sala.
 7. O administrador, que criou a sala pode banir qualquer pessoa da sala.[FA02]
 
 8. O administrador pode excluir a sala.[FA03]
+
+9. O administrador pode criar tópicos para a sala.
 
 9. O caso de uso se encerra.
 
@@ -215,7 +218,7 @@ O usuário tem permissão de administrador na sala criada.
 
 
 ####4.1. Descrição
-Este caso de uso é executado por um usuário que esteja cadastrado em alguma sala. Nele pode-se criar, visualizar, atualizar ou excluir uma pergunta.
+Este caso de uso é executado por um usuário que esteja cadastrado em alguma sala, além de estar dentro de um tópico de tal sala. Nele pode-se criar, visualizar, atualizar ou excluir uma pergunta.
 
 ####4.1.1. Atores
 Usuário
@@ -227,25 +230,27 @@ Este caso de uso se inicia assim que um usuário entra em uma sala. Nela é poss
 
 1. O usuário entra em uma sala.
 
-2. O _feed_ onde o usuário pode visualizar as perguntas feitas por ele ou por outros usuários é renderizado.
+2. O usuário entra em um tópico.
 
-3. O usuário clica na barra de edição de texto para escrever uma pergunta.
+3. O _feed_ onde o usuário pode visualizar as perguntas feitas por ele ou por outros usuários é renderizado.
 
-4. O usuário escreve a nova pergunta.
+4. O usuário clica na barra de edição de texto para escrever uma pergunta.
 
-5. O usuário clica no botão 'Enviar Pergunta'.
+5. O usuário escreve a nova pergunta.
 
-6. A pergunta é enviada ao _feed_.
+6. O usuário clica no botão 'Enviar Pergunta'.
 
-7. Ao clicar na pergunta enviada ao _feed_ as seguintes opções aparecem para o usuário:
+7. A pergunta é enviada ao _feed_.
+
+8. Ao clicar na pergunta enviada ao _feed_ as seguintes opções aparecem para o usuário:
 
 	1. Editar Pergunta [FA01]
 
 	2. Deletar Pergunta [FA02]
 
-8. Caso o usuário deixe a sala o caso de uso é encerrado
+9. Caso o usuário deixe a sala o caso de uso é encerrado
 
-9. Caso o usuário continue na sala o caso de uso é reiniciado
+10. Caso o usuário continue na sala o caso de uso é reiniciado
 
 ####4.2.2. Fluxos Alternativos
 
