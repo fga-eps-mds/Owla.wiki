@@ -28,7 +28,7 @@
 |  04/09/2016 | 2.2 | Revisão Geral| Matheus de Sousa Bernardo |
 |  10/09/2016 | 2.3 | Casos de Uso: Manter Tópico | Lucas Martins |
 |  10/09/2016 | 2.4 | Revisão Geral| Matheus Richard |
-|  10/09/2016 | 2.5 | Edição Geral| Matheus Joranhezon |
+|  16/09/2016 | 2.5 | Edição Geral| Matheus Joranhezon |
 ------------------------------------------------------------------------------------------
 * [UC01 - Realizar Login](#1-uc01---realizar-login)
 * [UC02 - Manter Membro](#2-uc02---manter-membro)
