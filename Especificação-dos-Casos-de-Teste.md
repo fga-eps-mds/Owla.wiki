@@ -31,6 +31,7 @@
 | 03/09/2016 | 2.5 | Adicionando Links | Matheus Joranhezon |
 | 04/09/2016 | 2.6 | Revisão Geral | Matheus de Sousa Bernardo |
 | 10/09/2016 | 2.7 | Adicionando Caso de Uso Manter Tópico | Lucas Martins |
+| 16/09/2016 | 2.8 | Edições Gerais | Matheus Joranhezon |
 
 ----------------------------------------------------------------------------------
 
@@ -100,7 +101,7 @@
 ####TC07 - Sala Válida
 - Descrição: O sistema verifica que membro preencheu corretamente todos os campos.
 - Pré-condições: O membro deve estar logado em sua conta previamente.
-- Pós-condições: O membro poderá fazer perguntas, fazer _upload_ de arquivos, curtir perguntas, etc. Além disso, é possível que outros membros se cadastrem na sala criada. Além disso, o membro se tornará o moderador da sala.
+- Pós-condições: O membro poderá criar tópicos, para então fazer perguntas, fazer _upload_ de arquivos, curtir perguntas, etc. Além disso, é possível que outros membros se cadastrem na sala criada. Além disso, o membro se tornará o moderador da sala.
 - Dados Necessários: Matéria, Tópico.
 
 ####TC08 - Sala Inválida
@@ -131,7 +132,7 @@
 
 ####TC12 - Pergunta criada com sucesso
 - Descrição: O sistema verifica se o membro preencheu corretamente todos os campos.
-- Pré-condição: O membro deve estar cadastrado, logado e precisa fazer parte de uma sala.
+- Pré-condição: O membro deve estar cadastrado, logado e precisa fazer parte de uma sala e estar dentro de um tópico.
 - Pós-condição: O membro poderá receber respostas e curtidas em sua pergunta. 
 - Dados Necessários:  Conteúdo da pergunta, _Tag_(s).
 
@@ -169,31 +170,31 @@
 
 ####TC18 - Anexo de arquivo feito com sucesso
 - Descrição: O sistema anexou o arquivo à mensagem com sucesso.
-- Pré-condição: O membro deve estar logado e cadastrado em uma sala.
+- Pré-condição: O membro deve estar logado e cadastrado em uma sala, além de estar dentro de um tópico.
 - Pós-condição: O membro poderá enviar a mensagem com o arquivo anexado.
 - Dados Necessários: N/A
 
 ####TC19 - Exclusão de arquivo feito com sucesso
 - Descrição: O sistema apaga o arquivo anexado à mensagem.
-- Pré-condição: O membro deve estar logado, cadastrado em uma sala, além de ser o proprietário da mensagem a qual o arquivo está anexado.
+- Pré-condição: O membro deve estar logado, cadastrado em uma sala, além de estar dentro de um tópico ser o proprietário da mensagem a qual o arquivo está anexado.
 - Pós-condição: O membro é redirecionado ao feed.
 - Dados Necessários: N/A
 
 ####TC20 - Alteração de arquivo
 - Descrição: O sistema substitui o arquivo anexado anteriormente pelo novo arquivo que o membro forneceu.
-- Pré-condição: O membro deve estar logado, cadastrado em uma sala, além de ser o proprietário da mensagem a qual o arquivo está anexado.
+- Pré-condição: O membro deve estar logado, cadastrado em uma sala e estar dentro de um tópico, além de ser o proprietário da mensagem a qual o arquivo está anexado.
 - Pós-condição: O membro é redirecionado ao feed.
 - Dados Necessários: N/A
 
 ####TC21 - Falha no anexo de um arquivo
 - Descrição: O sistema não foi capaz de anexar o arquivo à mensagem, devido à uma falha ocorrida no upload.
-- Pré-condição: O membro deve estar logado e cadastrado em uma sala.
+- Pré-condição: O membro deve estar logado e cadastrado em uma sala, além de estar dentro de um tópico.
 - Pós-condição: Uma mensagem de erro é demonstrada para o membro, de maneira à informa-lo sobre o erro.
 - Dados Necessários: N/A
 
 ####TC22 - Falha na edição de um arquivo.
 - Descrição: O sistema não foi capaz de anexar o novo arquivo à mensagem, devido à uma falha ocorrida no upload.
-- Pré-condição: O membro deve estar logado e cadastrado em uma sala.
+- Pré-condição: O membro deve estar logado e cadastrado em uma sala, além de estar dentro de um tópico.
 - Pós-condição: Uma mensagem de erro é demonstrada para o membro, de maneira à informa-lo sobre o erro.
 - Dados Necessários: N/A
 
