@@ -79,16 +79,15 @@ No modelo arquitetural adotado pelo _framework_ _Rails_, no caso MVC (_Model-Vie
 
 
 ### 3. Metas e Restrições de Arquitetura
-Ao se usar a filosofia do _Rails_, temos diversos “princípios” que se aplicam ao sistema:
-
-- _DRY_ (Don't Repeat Yourself”):  A expressão sugere que o desenvolvedor não escreva o mesmo código diversas vezes, de maneira à minimizar o trabalho e a redundância no código. Esse conceito é responsável pela criação de uma técnica de desenvolvimento que visa reaproveitar o código quando necessário, de modo que possibilita uma economia de esforço e tempo, além de facilitar a manutenção do código e evitar que exista lógica duplicada.
-
-- _REST_(“Representational State Transfer”): De maneira geral, é o estilo padrão utilizado em arquitetura de aplicações web. Resumidamente, _REST_ é um apanhado de princípios que definem como os padrões da Web devem ser aplicados, tais como atribuir uma identidade (_ID_) a todas as classes, usar métodos padronizados, representação múltipla de recursos, etc.
-
-- “Convention Over Configuration”:  Em suma, esse princípio rege que existem convenções pré-estabelecidas que são facilitadoras ao se trabalhar em uma aplicação. De maneira que essas convenções se propõem a otimizar o tempo de desenvolvimento, manter a legibilidade de código, entre outros recursos. Dessa maneira, o desenvolvedor tem mais tempo para focar no que realmente importa.
 
 Quanto as metas, pode-se dizer:
 
+O _framework_ _rails_ promove alguns princípios, sendo um deles _DRY_ (Don't Repeat Yourself”) este sugere que o desenvolvedor não escreva o mesmo código diversas vezes, de maneira à minimizar o trabalho e a redundância no código, a aplicação Owla deve priorizar esse principio em sua arquitetura.
+
+A aplicação Owla toma decisões arquiteturais baseadas no REST, REST(“Representational State Transfer”) é um apanhado de princípios que definem como os padrões da Web devem ser aplicados, tais como atribuir uma identidade (ID) a todas as classes, usar métodos padronizados, representação múltipla de recursos, etc. 
+
+Rails valoriza _Convention Over Configuration_ isso permite que o tempo de desenvolvimento seja reduzido, com padrões para nomes de classes, etc. A aplicação tem como meta seguir as convenções arquiteturais do framework rails.
+ 
 No que se refere a usabilidade, a proposta é que a aplicação seja intuitiva, de maneira que o usuário tenha facilidade ao usar o sistema. 
 
 Dentro de Segurança, objetiva-se que a aplicação deva oferecer certa segurança ao usuário quanto aos seus dados pessoais. Também é necessário que seja ofertado a persistência dos dados armazenados, bem como manter a integridade dos mesmos.
@@ -164,33 +163,31 @@ Organiza uma sala em vários tópicos, de maneira que cada tópico irá tratar d
 
 #### 5.1 Visão Geral
 
-O diagrama de pacote do projeto é dividido da seguinte maneira:
+O diagrama de pacotes do projeto é dividido da seguinte maneira:
 
 [[images/diagramadepacotes.jpeg]]
 
 <p>1 – App : Nessa pasta está localizado o núcleo do projeto, englobando as pastas da Model, View e Controller.</p>
-<p>2 – DB: Nessa pasta estão localizados os bancos de dados, que ficam na pasta migrate. Além disso, a estruturação dos dados do banco estão nessa pasta.</p>
+<p>2 – DB: Nessa pasta esta localizado arquivos de configuração relacionados ao banco de dados alem das _migrations_ que são representações das tabelas.</p>
 <p>3 – Config: O foco dessa pasta é a configuração geral das aplicações. As rotas e o banco de dados utilizado são exemplos de configurações que essa pasta definem.</p>
 <p>4 – Test : Nessa pasta estão localizados os testes que serão realizados para a validação da plataforma. Os testes estão divididos de maneira que existem validações para os três núcleos do projeto, ou seja, a MVC(Model – View – Controller).</p>
 
 #### 5.2. Pacotes de Design Significativos no Ponto de Vista da Arquitetura
 
 #### 5.2.1 _View_(Visão)
-A _view_ é responsável pela interação do membro com o sistema, ou seja, com o _backend_ do sistema. Por exemplo, a página principal da aplicação Owla será localizada na pasta _View_. Por uma padronização do _rails_, cada _view_ é feita de maneira equivalente à uma _model_, que estará localizado na pasta _Model_.
+É a parte visual do sistema onde acontece a interação do usuário com o sistema. Em rails ela inclui arquivos .html.erb que são templates que definem a forma como os dados serão exibidos para o usuário.
 
 #### 5.2.2 _Model_(Modelo)
-Essa pasta tem como objetivo a abstração das entidades do mundo real utilizadas na plataforma. Por exemplo, um membros no Owla deverá possuir inúmeros campos obrigatórios, como  nome e e-mail. Dessa maneira, essa pasta é responsável por armazenar uma entidade que faz a representação desse membro no sistema. Essa pasta também é responsável pela comunicação com o banco de dados.
+Essa pasta tem como objetivo a abstração das entidades do mundo real utilizadas na plataforma. Por exemplo, um membro no Owla deverá possuir inúmeros campos obrigatórios, como  nome e e-mail. Dessa maneira, essa pasta é responsável por armazenar a definição de uma entidade que faz a representação desse membro no sistema. As modeos também são responsáveis pela comunicação com o banco de dados.
 
 #### 5.2.3 _Controller_(Controladora)
 Essa pasta tem como objetivo fazer a conexão entre a _view_ e a _model_, de maneira que são utilizados métodos para fazer tal interação. Por exemplo, um login é realizado na _view_, passando pelo método correspondente à tal ação na _controller_ e finalmente chegando até a _model_, que fará a conexão com o banco de dados. Por padrão, cada controladora tem o padrão "_controller_" no final do arquivo.
 
 #### 5.2.4 _Database_(Banco de Dados)
-
-Contém salvo as informações de todos os usuários do software bem como as perguntas e respostas deles que serão utilizadas em algum momento, esse diretório não chega a ser utilizado pelo _framework_. O _database_ contém as _migrations_, que controlam o versionamento do banco de dados atualizando as questões e  respostas, novos usuários e usuários excluídos. Durante o processo de desenvolvimento o _database_ é muito importante pois armazena tudo que acontece na aplicação.
+O pacote _database_ tem o schema que é uma imagem do estado atual do banco, além de arquivos de configurações do banco. O pacote também _database_ contém as _migrations_, que controlam o versionamento do estado das tabelas do banco.
 
 #### 5.2.5 _Test_(Teste)
-
-Contém arquivos de teste que serão usados em todo programa para realizar testes de aplicação e de controles de aplicação como os testes no _login_ para ter certeza de que nenhum usuário será cadastrado incorretamente, testes nas perguntas e respostas para evitar qualquer tipo de problema futuro e testes em todas as outras funcionalidades ligadas direta ou indiretamente aos usuários.  
+Contém arquivos de teste que serão usados em todo programa para realizar testes de aplicação e de controles de aplicação, como por exemplo os testes no _login_ para ter certeza de que nenhum usuário será cadastrado incorretamente, testes nas perguntas e respostas para evitar qualquer tipo de problema futuro e testes em todas as outras funcionalidades ligadas direta ou indiretamente aos usuários.  
 
 ### 6. Tamanho e Desempenho
 
