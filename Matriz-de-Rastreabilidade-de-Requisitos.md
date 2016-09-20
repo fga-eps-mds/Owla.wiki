@@ -27,7 +27,7 @@
 |  | RF01 | RF02 | RF03 | RF04 | RF05 | RF06 | RF07 | RF08 | RF09 | 
 | :--: | :----------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: |
 |UC01 - Realizar Login |  | X |  |  |  |  |  |  |  |
-|UC02 - Manter Membro  |  |  |  |  |  |  |  |  |  |
+|UC02 - Manter Membro  | X |  |  |  |  |  |  |  |  |
 |UC03 - Manter Sala  |  |  | X |  |  |  |  |  |  |
 |UC04 - Cadastrar em Sala  |  |  | X |  |  |  |  |  |  |
 |UC05 - Manter Tópico  |  |  |  | X | X |  |  |  |  |
