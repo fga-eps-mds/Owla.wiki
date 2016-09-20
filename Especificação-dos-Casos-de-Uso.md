@@ -56,11 +56,11 @@
 
 
 ####1.1. Descrição
-Permite que o membro cadastrado tenha acesso às informações que estão armazenadas na conta dele, como as perguntas que ele fez e os chats que ele está vinculado. Essa funcionalidade é utilizada por membros e moderador. Qualquer membro precisa de senha e _e-mail_ para acessar sua conta.
+Permite que o membro cadastrado tenha acesso às informações que estão armazenadas na conta dele, como as perguntas que ele fez e as salas que ele está vinculado. Essa funcionalidade é utilizada por membros e moderador.
 
 ####1.1.1. Atores
 
-Membro 
+Membro e Moderador
 
 ####1.2. Fluxo de Eventos
 
@@ -69,7 +69,7 @@ Esse caso de uso tem seu início no momento em que o membro digita nos devidos c
 
 1. Membros na Página inicial abre a página de login.
 
-2. A pagina de login é aberta solicitando e-mail e senha já cadastrado.
+2. A pagina de login é aberta solicitando e-mail e senha já cadastrados.
 
 3. O membro nos campos de login e senha digita as informações.
 
@@ -95,8 +95,7 @@ O membro deve estar cadastrado em uma sala para ter acesso ao _feed_ de mensagen
 Um membro é obrigado a possuir um e-mail e uma senha para logar no seu perfil. 
 
 ####1.4. Condições Posteriores
-Encerrado o caso de uso o membro terá acesso as funcionalidades que o sistema propõe.
-
+Ao finalizar o caso de uso, o membro será reconhecido pelo sistema como um usuário da aplicação, tendo assim acesso aos privilégios que a aplicação apresenta.
 
 ###2. UC02 - Manter Membro
 
@@ -134,7 +133,7 @@ Esse caso de uso tem seu início no momento em que o membro clica na pagina de l
 
 ####2.3.1. Ter um e-mail
 
-Para poder se cadastrar o usuário precisa ter um e-mail válido.
+Para poder se cadastrar o membro precisa ter um e-mail válido.
 
 ####2.4. Condições Posteriores
 
@@ -145,8 +144,7 @@ Após o cadastro no sistema, o membro poderá editar ou excluir suas informaçõ
 
 
 ####3.1. Descrição
-
-Permite que o membro crie uma sala, se tornando o moderador da sala, pergunte e responda nela, remova membros da sala e  excluir a sala, ou seja CRUD(Create, Read, Update, Delete) da sala. Além disso, ele pode criar tópicos para sala livremente.
+Esse caso de uso possibilita que um membro crie, edite, visualize ou exclua uma determinada sala. Sendo que ao criar, o membro se tornará o moderador de sala, assim sendo que apenas o moderador de sala poderá editar e/ou excluir a sala.
 
 ####3.1.1. Atores
 Membro e Moderador.
@@ -210,17 +208,13 @@ Esse caso de uso tem seu início no momento em que o membro cria uma sala.
 O membro tem que estar cadastrado para criar sala.
 
 ####3.4. Condições Posteriores
-
-####3.4.1. Permissão de Administrador
-
-No sistema, o membro terá permissão de um moderador apenas na sala criada.
-
+No sistema, o membro terá permissão de um moderador apenas na sala criada por ele. De modo que a aplicação permitirá apenas que o moderador exclua ou edite a sala criada. 
 
 ###4. UC04 - Manter Pergunta
 
 
 ####4.1. Descrição
-Este caso de uso é executado por um membro que esteja cadastrado em alguma sala, após ter selecionado de um tópico de tal sala. Nele se poderá criar, visualizar, atualizar ou excluir uma pergunta.
+Este caso de uso é executado por um membro que esteja cadastrado em alguma sala, após ter selecionado um tópico da sala. Nele se poderá criar, visualizar, atualizar ou excluir uma pergunta.
 
 ####4.1.1. Atores
 Membro
@@ -288,7 +282,7 @@ O membro deve estar cadastrado em uma sala para ter acesso ao _feed_ de mensagen
 ####4.4. Condições Posteriores
 
 ####4.4.1. Manter Pergunta
-Ao final do caso de uso, o membro terá uma pergunta salva no sistema, sendo possível visualizá-la, editá-la ou excluí-la. 
+Ao final do caso de uso, o membro terá uma pergunta salva no sistema, sendo possível visualizá-la, editá-la ou excluí-la. Ao editar, a pergunta será modificada no banco de dados da aplicação, ao excluir, a pergunta será removida do banco.
 
 ###5. UC05 - Manter Arquivo
 
@@ -367,7 +361,7 @@ Este caso de uso se inicia quando o membro deseja anexar um arquivo a uma pergun
 O usuário deve estar cadastrado em uma sala para fazer uma pergunta e anexar um arquivo a ela.
 
 ####5.4. Condições Posteriores
-Após o caso de uso ficará salvo no sistema um arquivo associado a pergunta ou a resposta, dependendo de onde foi feito o anexo do arquivo.
+Após o caso de uso ficará salvo no sistema um arquivo associado a pergunta ou a resposta, dependendo de onde foi feito o anexo do arquivo. Sendo que ao ser excluído será removido do sistema, e ao ser editado será alterado no banco de dados do sistema.
 
 ###6. UC06 - Realizar Busca
 
@@ -466,7 +460,7 @@ Para poder perguntar em anônimo o membro deverá ter feito o _Login_ com a sua 
 Para perguntar em anônimo o membro deve estar cadastrado em uma sala.
 
 ####7.4. Condições Posteriores
-O sistema não pertimirá que os demais membros vejam quem foi o autor da pergunta em anônimo, sendo a pergunta anônima salva com uma ressalva.
+O sistema não pertimirá que os demais membros vejam quem foi o autor da pergunta em anônimo, sendo a pergunta anônima salva com uma ressalva. Se a pergunta anônima for excluída, esta será removida do banco, se editada será modificada no banco.
 
 ###8. UC08 - Banir Membro
 
