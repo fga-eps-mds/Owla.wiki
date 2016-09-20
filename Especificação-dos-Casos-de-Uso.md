@@ -29,6 +29,8 @@
 |  10/09/2016 | 2.3 | Casos de Uso: Manter Tópico | Lucas Martins |
 |  10/09/2016 | 2.4 | Revisão Geral| Matheus Richard |
 |  16/09/2016 | 2.5 | Edição Geral| Matheus Joranhezon |
+|  19/09/2016 | 2.6 | Correções no documento | Álax Alves |
+
 ------------------------------------------------------------------------------------------
 * [UC01 - Realizar Login](#1-uc01---realizar-login)
 * [UC02 - Manter Membro](#2-uc02---manter-membro)
@@ -184,7 +186,7 @@ Esse caso de uso tem seu início no momento em que o membro cria uma sala.
 
 3. O membro será redirecionado para a página da sala.
 
-4. O usuário clica em participar da sala.
+4. O membro clica em participar da sala.
 
 5. O membro confirma a participação.
 
@@ -717,16 +719,17 @@ Membro e Moderador
 ####13.3. Condições Prévias
 
 ####13.3.1. Realizar Login
+O membro deverá ter previamente feito _login_ no sistema para poder denunciar alguma resposta.
 
-  O usuário deverá ter previamente feito _login_ no sistema para poder denunciar alguma resposta.
 ####13.4. Condições Posteriores
-
 
 ####13.5. Pontos de Extensão
 
 ####13.5.1. Visualizar _feed_
+Confirmada a denúncia, o usuário terá a opção de visualizar o _feed_ de respostas da sala.
 
-  Confirmada a denúncia, o usuário terá a opção de visualizar o _feed_ de respostas da sala.
+####13.6. Condições Posteriores
+Após realizado o caso de uso, a pergunta denunciada irá ser salva com uma ressalva pelo sistema, até que se acumule certo número de denuncias, de maneira que o Moderador deverá tomar providencias após atingir o número limite estabelecido.
 
 ###14. UC14 - Cadastrar em Sala  
 
@@ -784,6 +787,7 @@ O moderador de sala que quiser visualizar os membros da sala deve estar logado e
 O usuário que quiser visualizar os membros deve ser o moderador de sala da sala em questão.
 
 ####15.4. Condições Posteriores
+Não há condições posteriores para o sistema nesse caso de uso.
 
 ###16. UC16 - Manter Tópico
 
