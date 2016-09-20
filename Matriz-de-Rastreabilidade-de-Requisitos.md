@@ -10,17 +10,19 @@
 
 * [1. Requisitos Funcionais](#1-Requisitos Funcionais)
 
+------------------------------------
+
 ### 1. Requisitos Funcionais
 
-* [RF - 01] Cadastro de usuários
-* [RF - 02]  Autenticação dos usuários
-* [RF - 03] Criação de salas 
-* [RF - 04] Busca por assuntos de interesse do usuários
-* [RF - 05] Criação de tópicos relacionados à um assunto
-* [RF - 06] Moderação de usuários
-* [RF - 07] Criação de perguntas e respostas
-* [RF - 08]  Compartilhamento de arquivos
-* [RF - 09]  Interação de usuários
+* [RF01] Cadastro de usuários
+* [RF02]  Autenticação dos usuários
+* [RF03] Criação de salas 
+* [RF04] Busca por assuntos de interesse do usuários
+* [RF05] Criação de tópicos relacionados à um assunto
+* [RF06] Moderação de usuários
+* [RF07] Criação de perguntas e respostas
+* [RF08]  Compartilhamento de arquivos
+* [RF09]  Interação de usuários
 
 |  | RF01 | RF02 | RF03 | RF04 | RF05 | RF06 | RF07 | RF08 | RF09 | 
 | :--: | :----------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: |
