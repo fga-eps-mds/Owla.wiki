@@ -10,7 +10,7 @@
 
 ------------------------------------
 
-O protótipo está neste [link](https://www.justinmind.com/usernote/tests/21582230/21582235/21582237/index.html).
+O protótipo está neste [link](https://www.justinmind.com/usernote/tests/21582230/21582699/21582701/index.html).
 Nele se encontram as páginas exemplificadas nas imagens abaixo.
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/Owla_dashboard.png)
