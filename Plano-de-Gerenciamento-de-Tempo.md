@@ -4,9 +4,9 @@
 
 | Data | Versão | Descrição | Autor |
 | ---- | :----: | --------- | :---: |
-| 04/09/2016 | 0.0 | Seções 1, 2 e 3 | Luan Guimarães |
-| 07/09/2016 | 1.0 | Seções 4, 5 e 6 | Luan Guimarães |
-| 08/09/2016 | 1.1 | Formatando Tabelas | Luan Guimarães |
+| 04/09/2016 | 0.1 | Seções 1, 2 e 3 | Luan Guimarães |
+| 07/09/2016 | 0.2 | Seções 4, 5 e 6 | Luan Guimarães |
+| 08/09/2016 | 0.3 | Formatando Tabelas | Luan Guimarães |
 
 ## 1. Objetivos
 
