@@ -3,8 +3,8 @@
 ##Histórico de Revisão
 | Data | Versão | Descrição | Autor |
 | :----:| :----: | :---- | :----|
-| 27/08/2016 | 0.0 | Criação das seções 1, 2, 3 e 4 | Luan Guimarães |
-| 03/09/2016 | 0.1 | Criação das seções 5 e 6 | Luan Guimarães |
+| 27/08/2016 | 0.1 | Criação das seções 1, 2, 3 e 4 | Luan Guimarães |
+| 03/09/2016 | 0.2 | Criação das seções 5 e 6 | Luan Guimarães |
 
 
 ##Objetivo do Documento
