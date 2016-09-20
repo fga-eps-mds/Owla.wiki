@@ -47,19 +47,20 @@ As técnicas a serem aplicadas ao projeto com o objetivo de dar uma resposta ao 
 
 ## 4. Identificação dos riscos
 
-| Risco | Efeito | Probabilidade | Impacto | Ação | Estratégia |
-| :--: | :--: | :--: | :--: | :--: | :--: |
-| Baixo domínio sobre a tecnologia | Implementações incorretas, necessitando de refatorações e aumentando o custo do projeto | Média | Alto | Treinamentos constantes sobre os diversos aspectos da tecnologia empregada | Mitigar |
-| Saída de um integrante da equipe de desenvolvimento | Sobrecarga de trabalho para os demais membros | Média | Alto | Encorajamento e comunicação constante entre a equipe | Mitigar |
-| Saída de um integrante da equipe de gerência | Sobrecarga de trabalho para os demais membros | Baixa | Alto | Compensação com os membros restantes | Aceitar |
-| Baixo entendimento do escopo do projeto | Desenvolvimento do produto incorreto | Baixa | Alto | Comunicação constante entre os membros para manter o alinhamento da equipe | Mitigar |
-| Funcionalidades com maior dificuldade que o esperado | Aumento do tempo de desenvolvimento do projeto, aumentando o custo | Alta | Alto | Estudo prévio sobre as tecnologias mais desafiadoras relativas ao projeto | Mitigar |
-| Baixa compreensão e aplicação da metodologia | Desenvolvimento mal orientado, levando a retrabalho e aumento de custo e tempo | Alta | Alto | Alinhamento sobre os objetivos de cada metodologia, bem como suas práticas | Mitigar |
-| Baixa motivação de ambas as equipes | Desenvolvimento atrasado, aumentando custo e tempo do projeto | Média | Alto | Observação por parte da equipe de gerência de cada indivíduo da equipe de desenvolvimento, de forma a fornecer todo suporte necessário | Mitigar |
-| Não respeito aos prazos e cronogramas | Atraso no desenvolvimento das atividades e entregas | Alta | Alto | Comunicação constante entre os membros para manter o alinhamento as atividades e datas de entrega. | Mitigar |
-| Grande ausência de membros do grupo | Atraso no desenvolvimento do projeto | Baixa | Alto | Comunicação entre os membros da equipe e motivação da equipe | Evitar |
-| Falta de entrosamento entre os integrantes da equipe | Possível desorganização do projeto e má concepção do software | Baixa | Alto | Motivação da equipe em relação ao software a ser implementado | Evitar |
-| Baixa comunicação entre a equipe | Falta de integração entre as funcionalidades do software | Baixa | Alto | Maior motivação da equipe | Evitar |
-| Incompatibilidade de horários durante a semana | Baixa transferência de conhecimento entre a equipe  e baixa integração entre as funcionalidades do software | Média | Médio | Reuniões não presenciais, reuniões com menos integrantes, onde cada subgrupo informe o que aconteceu na reunião para o resto da equipe | Mitigar |
-| Baixa utilização do sistema | Menor integração entre os usuários da aplicação, ocasionando menor transferência de conhecimento | Média | Baixo | Maior investimento na divulgação da aplicação | Evitar |
-| Alta utilização do sistema | Sobrecarregamento dos servidores da aplicação | Média | Médio | Aumentar a capacidade de armazenamento e processamento dos servidores | Mitigar |
+| Risco | Efeito | Probabilidade | Impacto | Ação | Estratégia | Responsável |
+| :--: | :--: | :--: | :--: | :--: | :--: | :---: |
+| Baixo domínio sobre a tecnologia | Implementações incorretas, necessitando de refatorações e aumentando o custo do projeto | Média | Alto | Treinamentos constantes sobre os diversos aspectos da tecnologia empregada | Mitigar | Todos |
+| Saída de um integrante da equipe de desenvolvimento | Sobrecarga de trabalho para os demais membros | Média | Alto | Encorajamento e comunicação constante entre a equipe | Mitigar | Vítor |
+| Saída de um integrante da equipe de gerência | Sobrecarga de trabalho para os demais membros | Baixa | Alto | Compensação com os membros restantes | Aceitar | Victor |
+| Baixo entendimento do escopo do projeto | Desenvolvimento do produto incorreto | Baixa | Alto | Comunicação constante entre os membros para manter o alinhamento da equipe | Mitigar | Luan |
+| Funcionalidades com maior dificuldade que o esperado | Aumento do tempo de desenvolvimento do projeto, aumentando o custo | Alta | Alto | Estudo prévio sobre as tecnologias mais desafiadoras relativas ao projeto | Mitigar | Luan |
+| Baixa compreensão e aplicação da metodologia | Desenvolvimento mal orientado, levando a retrabalho e aumento de custo e tempo | Alta | Alto | Alinhamento sobre os objetivos de cada metodologia, bem como suas práticas | Mitigar | Jéssica |
+| Baixa motivação de ambas as equipes | Desenvolvimento atrasado, aumentando custo e tempo do projeto | Média | Alto | Observação por parte da equipe de gerência de cada indivíduo da equipe de desenvolvimento, de forma a fornecer todo suporte necessário | Mitigar | Victor |
+| Não respeito aos prazos e cronogramas | Atraso no desenvolvimento das atividades e entregas | Alta | Alto | Comunicação constante entre os membros para manter o alinhamento as atividades e datas de entrega. | Mitigar | Vítor |
+| Grande ausência de membros do grupo | Atraso no desenvolvimento do projeto | Baixa | Alto | Comunicação entre os membros da equipe e motivação da equipe | Evitar | Luan |
+| Falta de entrosamento entre os integrantes da equipe | Possível desorganização do projeto e má concepção do software | Baixa | Alto | Motivação da equipe em relação ao software a ser implementado | Evitar | Jéssica |
+| Baixa comunicação entre a equipe | Falta de integração entre as funcionalidades do software | Baixa | Alto | Maior motivação da equipe | Evitar | Victor |
+| Incompatibilidade de horários durante a semana | Baixa transferência de conhecimento entre a equipe  e baixa integração entre as funcionalidades do software | Média | Médio | Reuniões não presenciais, reuniões com menos integrantes, onde cada subgrupo informe o que aconteceu na reunião para o resto da equipe | Mitigar | Vítor |
+| Baixa utilização do sistema | Menor integração entre os usuários da aplicação, ocasionando menor transferência de conhecimento | Média | Baixo | Maior investimento na divulgação da aplicação | Evitar | Jéssica |
+| Alta utilização do sistema | Sobrecarregamento dos servidores da aplicação | Média | Médio | Aumentar a capacidade de armazenamento e processamento dos servidores | Mitigar | Luan |
+| Arquitetura não estar sólida para a construção do sistema | Possibilidade de a aplicação não conseguir ser construída e entregue | Baixa | Alto | Implementar as funcionalidades críticas primeiro para validar a arquitetura utilizada | Evitar | Vítor |
