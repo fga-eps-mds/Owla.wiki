@@ -136,9 +136,7 @@ Esse caso de uso tem seu início no momento em que o membro clica na pagina de l
 Para poder se cadastrar o membro precisa ter um e-mail válido.
 
 ####2.4. Condições Posteriores
-
-####2.4.1. Membro Cadastrado
-Após o cadastro no sistema, o membro poderá editar ou excluir suas informações cadastrais.
+Encerrado o caso de uso o membro será criado no sistema, sendo possível editá-lo, excluí-lo e visualiza-lo. Ao editar o membro terá seus dados alterados no sistema, ao excluir o membro o sistema irá deletar todas as informações a respeito daquele membro.
 
 ###3. UC03 - Manter Sala
 
@@ -208,7 +206,7 @@ Esse caso de uso tem seu início no momento em que o membro cria uma sala.
 O membro tem que estar cadastrado para criar sala.
 
 ####3.4. Condições Posteriores
-No sistema, o membro terá permissão de um moderador apenas na sala criada por ele. De modo que a aplicação permitirá apenas que o moderador exclua ou edite a sala criada. 
+No sistema, o membro terá permissão de um moderador apenas na sala criada por ele. De modo que a aplicação permitirá apenas que o moderador exclua ou edite a sala criada. Ao editar a sala o moderador irá alterar os atributos de sala, ao excluir a sala, esta será removida do sistema.
 
 ###4. UC04 - Manter Pergunta
 
@@ -280,8 +278,6 @@ Este caso de uso se inicia assim que um membro entra em uma sala. Nela é possí
 O membro deve estar cadastrado em uma sala para ter acesso ao _feed_ de mensagens e mantê-las.
 
 ####4.4. Condições Posteriores
-
-####4.4.1. Manter Pergunta
 Ao final do caso de uso, o membro terá uma pergunta salva no sistema, sendo possível visualizá-la, editá-la ou excluí-la. Ao editar, a pergunta será modificada no banco de dados da aplicação, ao excluir, a pergunta será removida do banco.
 
 ###5. UC05 - Manter Arquivo
@@ -361,7 +357,7 @@ Este caso de uso se inicia quando o membro deseja anexar um arquivo a uma pergun
 O usuário deve estar cadastrado em uma sala para fazer uma pergunta e anexar um arquivo a ela.
 
 ####5.4. Condições Posteriores
-Após o caso de uso ficará salvo no sistema um arquivo associado a pergunta ou a resposta, dependendo de onde foi feito o anexo do arquivo. Sendo que ao ser excluído será removido do sistema, e ao ser editado será alterado no banco de dados do sistema.
+Após o caso de uso ficará salvo no sistema um arquivo associado a pergunta ou a resposta, dependendo de onde foi feito o anexo do arquivo. Sendo que ao ser excluído será removido do sistema, e ao ser editado será alterado no banco de dados do sistema os atributos de pergunta.
 
 ###6. UC06 - Realizar Busca
 
@@ -460,7 +456,7 @@ Para poder perguntar em anônimo o membro deverá ter feito o _Login_ com a sua 
 Para perguntar em anônimo o membro deve estar cadastrado em uma sala.
 
 ####7.4. Condições Posteriores
-O sistema não pertimirá que os demais membros vejam quem foi o autor da pergunta em anônimo, sendo a pergunta anônima salva com uma ressalva. Se a pergunta anônima for excluída, esta será removida do banco, se editada será modificada no banco.
+O sistema não pertimirá que os demais membros vejam quem foi o autor da pergunta em anônimo, sendo a pergunta anônima salva com uma ressalva. Se a pergunta anônima for excluída, esta será removida do banco, se editada será modificada no banco de dados do sistema.
 
 ###8. UC08 - Banir Membro
 
@@ -577,6 +573,7 @@ Esse caso é opcional e se iniciará quando o membro desejar favoritar uma pergu
 Para favoritar uma pergunta o membro deverá estar devidamente logado no sistema.
 
 ####10.4. Condições Posteriores
+Não há condição posterior para esse caso de uso.
 
 ####10.4.1. Visualizar _feed_ 
 Após o membro ter favoritado uma pergunta, este será redirecionado para o _feed_ de perguntas daquela sala.
@@ -610,7 +607,7 @@ Para que o membro possa manter pergunta e manter as _tags_, deveŕa estar previa
 Para que sejam mantidas as _tags_, o moderador/membro deverá manter primeiramente uma pergunta.
 
 ####11.4. Condições Posteriores
-Após o caso de uso estarão salvas no sistema as _tags_ criadas, bem como será possível excluí-las, editá-las e visualizá-las.
+Após o caso de uso estarão salvas no sistema as _tags_ criadas, bem como será possível excluí-las, editá-las e visualizá-las. Ao editar, a _tag_ terá suas informações alteradas no sistema, ao excluir a _tag_ esta será removida do banco de dados do sistema.
 
 ####11.5. Pontos de Extensão 
 
@@ -672,7 +669,7 @@ Para poder responder o membro deverá ter feito o _Login_ com a sua conta cadast
 Para responder o membro deve estar cadastrado em uma sala.
 
 ####12.4. Condições Posteriores
-Realizado o caso de uso o sistema irá salvar a resposta, sendo posteriormente possível o membro editar, visualizar e excluir a resposta.
+Realizado o caso de uso o sistema irá salvar a resposta, sendo posteriormente possível o membro editar, visualizar e excluir a resposta. Ao editar a resposta, o membro irá alterar os dados da resposta no sistema e ao excluir, a resposta ele será removida do sistema.
 
 ###13. UC13 - Denunciar Resposta
 
@@ -754,8 +751,10 @@ Após o caso de uso o sistema irá associar todos os membros presentes em uma sa
 
 ####14.5.1. Realizar Pergunta
 Após se cadastrar na sala o membro é capaz de realizar pergunta.
+
 ####14.5.2. Fazer Upload de Arquivo
 O membro pode fazer upload de arquivos na sala.
+
 ####14.5.3. Realizar Resposta
 O membro pode responder à uma pergunta feita na sala. 
 
@@ -777,6 +776,7 @@ O caso se uso se inicia quando o moderador de sala quer visualizar os membros qu
 ####15.3. Condições Prévias
 ####15.3.1. Estar logado em sua conta
 O moderador de sala que quiser visualizar os membros da sala deve estar logado em sua conta.
+
 ####15.3.2. Ser Moderador da Sala
 O usuário que quiser visualizar os membros deve ser o moderador de sala da sala em questão.
 
@@ -831,6 +831,5 @@ O moderador de sala que quiser criar, editar ou excluir um tópico deve estar lo
 ####16.3.2. Manter sala
 Para criar, editar ou excluir um tópico o membro da plataforma deve ter criado a sala em questão, ou seja, deverá ser o Moderador da sala.
 
-
 ####16.4. Condições Posteriores
-Não há condições posteriores para esse caso de uso.
+Ao criar um tópico, o moderador irá instanciar no sistema um tópico, sendo agora possível editá-lo, excluí-lo e visualizá-lo. Ao editar o tópico, o moderador irá alterar os dados do tópico no sistema e ao excluir o tópico, este será removido do banco de dados do sistema.
