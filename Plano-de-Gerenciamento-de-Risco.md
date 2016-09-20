@@ -5,8 +5,9 @@
 | Data | Versão | Descrição | Autor |
 | ---- | :----: | --------- | :---: |
 | 31/08/2016 | 0.1 | Identificação dos riscos | Vítor Barbosa |
-|01/09/2016|0.2|Objetivo e Definição de Probabilidade e Impacto dos Riscos|Jéssica Cristina |
+|01/09/2016|0.2|Objetivo e Definição de Probabilidade e Impacto dos Riscos| Jéssica Cristina |
 | 03/09/2016 | 0.3 | Adição do tópico de técnicas para o planejamento e adicionado os riscos restantes | Victor Navarro |
+| 19/09 | 0.4 | Adição dos responsáveis aos riscos identificados | Vítor Barbosa |
 
 ------------------------------------
 
