@@ -7,6 +7,7 @@
 * [Especificação dos Casos de Uso](https://github.com/fga-gpp-mds/2016.2-Time03-Owla/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso)
 * [Especificação dos Casos de Teste](https://github.com/fga-gpp-mds/2016.2-Time03-Owla/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste)
 * [Relatório de Casos de Teste](https://github.com/fga-gpp-mds/2016.2-Time03-Owla/wiki/Relat%C3%B3rio-de-Casos-de-Teste)
+* [Protótipo de Alta Fidelidade]()
 
 #### Artefatos de Gerenciamento
 * [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2016.2-Time03-Owla/wiki/Termo-de-abertura-do-Projeto)
