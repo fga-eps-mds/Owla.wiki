@@ -95,7 +95,7 @@ O membro deve estar cadastrado em uma sala para ter acesso ao _feed_ de mensagen
 Um membro é obrigado a possuir um e-mail e uma senha para logar no seu perfil. 
 
 ####1.4. Condições Posteriores
-Ao finalizar o caso de uso, o membro será reconhecido pelo sistema como um usuário da aplicação, tendo assim acesso aos privilégios que a aplicação apresenta.
+Ao finalizar o caso de uso, o membro será reconhecido pelo sistema como um usuário da aplicação, tendo assim acesso aos privilégios que a aplicação apresenta. Será criada assim uma sessão no banco de dados do sistema para o membro logado, de maneira que ele só terá acesso as funcionalidades da aplicação se estiver logado.
 
 ###2. UC02 - Manter Membro
 
