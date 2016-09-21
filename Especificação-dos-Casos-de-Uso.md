@@ -30,7 +30,7 @@
 |  10/09/2016 | 2.4 | Revisão Geral| Matheus Richard |
 |  16/09/2016 | 2.5 | Edição Geral| Matheus Joranhezon |
 |  19/09/2016 | 2.6 | Correções no documento | Álax Alves |
-
+|  21/09/2016 | 2.7 | Correções no documento | Matheus Joranhezon |
 ------------------------------------------------------------------------------------------
 * [UC01 - Realizar Login](#1-uc01---realizar-login)
 * [UC02 - Manter Membro](#2-uc02---manter-membro)
@@ -100,7 +100,7 @@ Ao finalizar o caso de uso, o membro será reconhecido pelo sistema como um usu�
 ###2. UC02 - Manter Membro
 
 ####2.1. Descrição
-Esse caso de uso permite que um membro seja criado, contendo um nome, _email_, apelido e senha. Além de ser criado, o membro poderá também ter suas informações registradas excluídas, visualizadas ou editadas, se desejar.
+Esse caso de uso permite que um membro seja criado. Além de ser criado, o membro poderá também ter suas informações registradas excluídas, visualizadas ou editadas, se desejar.
 
 ####2.1.1. Atores
 Membro
@@ -461,7 +461,7 @@ O sistema não pertimirá que os demais membros vejam quem foi o autor da pergun
 ###8. UC08 - Banir Membro
 
 ####8.1. Descrição
-Esse caso de uso será realizado apenas pelo Moderador de maneira que consiste em que algum membro poderá ser banido, ou expulso, da sala em questão, isso implicará que o membro banido fica impossibilitado de regressar a sala da qual ele foi banido.
+O moderador poderá banir um membro da sala, implicando que o membro banido fica impossibilitado de regressar a sala da qual ele foi banido.
 
 ####8.1.1. Atores
 Moderador
