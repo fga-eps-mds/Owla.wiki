@@ -1,6 +1,6 @@
 # Cronograma
 
-O cronograma deste projeto pode ser acessado através deste [link](https://drive.google.com/file/d/0Bz4__V0iPbJ9MlpHMURPM2E1ZDQ/view?usp=sharing).
+O cronograma deste projeto pode ser acessado através deste [link](https://drive.google.com/file/d/0Bz4__V0iPbJ9MlpHMURPM2E1ZDQ/view?usp=sharing). Este cronograma é um artefato de atualização prioritária dentro do projeto, visto que é a forma de medir se tudo do projeto está dentro do tempo previsto no planejamento. O andamento correto de acordo com o cronograma é o maior indicador de sucesso do projeto, sendo o respeito equilibrado ao prazo, tempo e custo.
 
 
 ## Versões em formato de imagem
