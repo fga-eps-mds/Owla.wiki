@@ -22,5 +22,6 @@
 * [Plano de Gerenciamento de Projeto](https://github.com/fga-gpp-mds/2016.2-Time03-Owla/wiki/Plano-de-Gerenciamento-de-Projeto)
 * [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2016.2-Time03-Owla/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
 * [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2016.2-Time03-Owla/wiki/Plano-de-Gerenciamento-de-Qualidade)
+* [Extração de Métricas](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Extra%C3%A7%C3%A3o-de-M%C3%A9tricas)
 * [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2016.2-Time03-Owla/wiki/Plano-de-Gerenciamento-de-Risco)
 * [Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2016.2-Time03-Owla/wiki/Plano-de-Gerenciamento-de-Tempo)
