@@ -32,6 +32,7 @@
 | 10/09/2016 | 2.6 | Adição de Novo Caso de Uso | Lucas Martins |
 | 14/09/2016 | 2.7 | Correções ortográficas | Matheus Joranhezon |
 | 14/09/2016 | 2.8 | Correções gerais | Matheus Joranhezon |
+| 21/09/2016 | 2.8 | Excluindo tópicos 06 e 07 e incorporando-os no corpo do texto | Matheus Richard |
 
 ------------------------------------
 
@@ -40,8 +41,6 @@
 3. [Metas e Restrições de Arquitetura](#3-metas-e-restri%C3%A7%C3%B5es-de-arquitetura)
 4. [Visão e Casos de Uso](#4-vis%C3%A3o-de-casos-de-uso)
 5. [Visão Lógica](#5-vis%C3%A3o-l%C3%B3gica)
-6. [Tamanho e Desempenho](#6-tamanho-e-desempenho)
-7. [Qualidade](#7-qualidade)
 
 ------------------------------------
 
@@ -95,6 +94,8 @@ Dentro de Segurança, objetiva-se que a aplicação deva oferecer certa seguran�
 A aplicação se propõe a ficar disponível 7 dias da semana, 24 horas por dia, sendo possível acessar  suas funcionalidades a qualquer momento que o for solicitado. Respeitando certo tempo limite para a execução de suas requisições.
 
 A arquitetura _MVC_ facilita a manutenibilidade de código, estabelecendo padrões, que possibilita a possível inclusão de novas funcionalidades e correções.
+
+A aplicação Owla objetiva atingir positivamente o maior número possível de usuários, disponibilizando um _software_ com bom desempenho e rapidez, para atender as expectativas destes.
 
 Objetiva-se também que a aplicação deva ser capaz de rodar em diversas plataformas.
 
@@ -188,11 +189,3 @@ O pacote _database_ tem o schema que é uma imagem do estado atual do banco, al�
 
 #### 5.2.5 _Test_(Teste)
 Contém arquivos de teste que serão usados em todo programa para realizar testes de aplicação e de controles de aplicação, como por exemplo os testes no _login_ para ter certeza de que nenhum usuário será cadastrado incorretamente, testes nas perguntas e respostas para evitar qualquer tipo de problema futuro e testes em todas as outras funcionalidades ligadas direta ou indiretamente aos usuários.  
-
-### 6. Tamanho e Desempenho
-
-A aplicação Owla objetiva atingir positivamente o maior número possível de membros. De maneira que isso envolve diversos fatores como bom desempenho e rapidez no sistema, assim a construção do _software_ visa ser otimizada para atender tais expectativas.
-
-### 7. Qualidade
-
-Como visto, a arquitetura escolhida foi a MVC, de maneira que esta contribui bastante na qualidade esperada da aplicação final. Tal arquitetura facilita no rastreamento de possíveis erros, facilita a manutenibilidade, bem como na adição de novas funcionalidades à aplicação. Como é dividida em camadas "independentes", a arquitetura permite que o desenvolvedor altere uma ou mais camadas, sendo que as demais camadas não serão interferidas. Portanto, por esses e mais motivos não citados, conclui-se que a arquitetura MVC é a mais adequada para o projeto.
