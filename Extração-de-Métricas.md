@@ -24,7 +24,10 @@ Abaixo se encontram as métricas relativas à iteração 3, no qual foram elabor
 #### __4.1. Cobertura de Código__
 ![code-climate](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/codeclimate.png)
 
-#### **4.2. Complexidade, código duplicado e _churn_**
+#### **4.2. _Churn_ vs. Complexidade de código**
+![code-climate](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/churnvs.png)
+
+#### **4.3. Complexidade, código duplicado e _churn_**
 ![metricas-1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/metrics1.png)
 ![metricas-2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/metrics2.png)
 ![metricas-3](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/metrics3.png)
