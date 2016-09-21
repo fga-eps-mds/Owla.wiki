@@ -8,3 +8,5 @@ O cronograma deste projeto pode ser acessado através deste [link](https://drive
 * [Versão 1.0](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/cronograma-owla.png)
 * [Versão 2.0](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/cronograma-owla-v2.png)
 * [Versão 3.0](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/cronograma-owla-v3.png)
+* [Versão 4.0](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/cronograma-owla-v4.png)
+* [Versão 5.0](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/cronograma-owla-v5.png)
