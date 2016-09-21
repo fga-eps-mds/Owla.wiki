@@ -32,7 +32,7 @@
 | 10/09/2016 | 2.6 | Adição de Novo Caso de Uso | Lucas Martins |
 | 14/09/2016 | 2.7 | Correções ortográficas | Matheus Joranhezon |
 | 14/09/2016 | 2.8 | Correções gerais | Matheus Joranhezon |
-| 21/09/2016 | 2.8 | Excluindo tópicos 06 e 07 e incorporando-os no corpo do texto | Matheus Richard |
+| 21/09/2016 | 2.9 | Excluindo tópicos 06 e 07 e incorporando-os no corpo do texto | Matheus Richard |
 
 ------------------------------------
 
