@@ -10,7 +10,7 @@ Pelo mesmo motivo da iteração anterior, não houve coleta de métricas nesta i
 
 ## __Iteração 2__
 
-Nesta iteração foram implementados dois casos de uso (UC01 - Realizar Login e UC02 - Manter Membro), porém não foram coletadas as métricas relacionadas ao código escrito nesta iteração, pelo fato de que o objetivo desta iteração era produzir um código funcional que seria refatorado na próxima iteração.
+Nesta iteração foram implementados dois casos de uso (UC01 - Realizar Login e UC02 - Manter Membro), porém não foram coletadas as métricas relacionadas ao código escrito nesta iteração, pelo fato de que o objetivo desta iteração era produzir um código funcional que seria refatorado na iteração seguinte.
 
 ## __Iteração 3__
 
@@ -24,5 +24,3 @@ Abaixo se encontram as métricas relativas à iteração 3, no qual foram elabor
 ![metricas-1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/metrics1.png)
 ![metricas-2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/metrics2.png)
 ![metricas-3](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/metrics3.png)
-
-
