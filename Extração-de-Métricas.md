@@ -10,7 +10,7 @@ Pelo mesmo motivo da iteração anterior, não houve coleta de métricas nesta i
 
 ## __3. Iteração 2__
 
-Nesta iteração foram implementados dois casos de uso (UC01 - Realizar Login e UC02 - Manter Membro), porém não foram coletadas as métricas relacionadas ao código escrito nesta iteração, pelo fato de que o objetivo desta iteração era produzir um código funcional que seria refatorado na iteração seguinte.
+Nesta iteração foram implementados dois casos de uso (__UC01 - Realizar Login__ e __UC02 - Manter Membro__), porém não foram coletadas as métricas relacionadas ao código escrito nesta iteração, pelo fato de que o objetivo desta iteração era produzir um código funcional que seria refatorado na iteração seguinte.
 
 ## __4. Iteração 3__
 
