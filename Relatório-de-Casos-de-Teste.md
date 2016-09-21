@@ -23,7 +23,7 @@
 | 04/09/2016 | 1.8 | Adicionando links | Matheus Joranhezon |
 | 05/09/2016 | 1.9 | Revisão Geral| Matheus de Sousa Bernardo |
 | 10/09/2016 | 2.0 | Editando caso de uso 16 | Lucas Martins |
-
+| 21/09/2016 | 2.1 | Adicionando resultados dos testes | Matheus Joranhezon |
 ------------------------------------------------------------------------------------
 
 * [UC01 - Realizar Login](#1-uc01---realizar-login)
@@ -74,11 +74,11 @@
 ##4. UC04 - Manter Pergunta
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
-| TC12 - Pergunta criada com sucesso | Cadastro válido de pergunta | Cadastro bem-sucedido | ----- | ----- |
-| TC13 - Falha na criação de Pergunta |Cadastro inválido de pergunta | Falha no cadastro | ----- | ----- |
-| TC14 - Edição Feita com Sucesso | Edição válida de pergunta | Edição bem-sucedida | ----- | ----- |
-| TC15 - Falha na Edição | Edição inválida de pergunta | Falha na edição | ----- | ----- |
-| TC16 - Exclusão Feita com Sucesso | Exclusão válida de pergunta | Falha na edição | ----- | ----- |
+| TC12 - Pergunta criada com sucesso | Cadastro válido de pergunta | Cadastro bem-sucedido | Cadastro bem-sucedido | OK |
+| TC13 - Falha na criação de Pergunta |Cadastro inválido de pergunta | Falha no cadastro | Falha no cadastro | OK |
+| TC14 - Edição Feita com Sucesso | Edição válida de pergunta | Edição bem-sucedida | Edição bem-sucedida | OK |
+| TC15 - Falha na Edição | Edição inválida de pergunta | Falha na edição | Falha na edição | OK |
+| TC16 - Exclusão Feita com Sucesso | Exclusão válida de pergunta | Exclusão válida | Exclusão válida | OK |
 | TC17 - Falha na Exclusão | Exclusão inválida de pergunta | Falha na exclusão | ----- | ----- |
 
 ##5. UC05 - Manter Arquivo
@@ -133,11 +133,11 @@
 ##12. UC12 - Manter Resposta
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
-| TC38 - Resposta efetuada com sucesso | Cadastro válido de resposta | Resposta bem-sucedida | ----- | ----- |
-| TC39 - Falha ao efetuar resposta |Cadastro inválido de resposta | Falha ao efetuar resposta | ----- | ----- |
-| TC40 - Edição Feita com Sucesso | Edição válida de resposta | Edição bem-sucedida | ----- | ----- |
-| TC41 - Falha na Edição | Edição inválida de resposta | Falha na edição | ----- | ----- |
-| TC42 - Exclusão Feita com Sucesso | Exclusão válida de resposta | Exclusão bem-sucedida | ----- | ----- |
+| TC38 - Resposta efetuada com sucesso | Cadastro válido de resposta | Resposta bem-sucedida | Resposta bem-sucedida | OK |
+| TC39 - Falha ao efetuar resposta |Cadastro inválido de resposta | Falha ao efetuar resposta | Falha ao efetuar resposta | OK |
+| TC40 - Edição Feita com Sucesso | Edição válida de resposta | Edição bem-sucedida | Edição bem-sucedida | OK |
+| TC41 - Falha na Edição | Edição inválida de resposta | Falha na edição | Falha na edição | OK |
+| TC42 - Exclusão Feita com Sucesso | Exclusão válida de resposta | Exclusão bem-sucedida | Exclusão bem-sucedida | OK |
 | TC43 - Falha na Exclusão | Exclusão inválida de resposta | Falha na exclusão | ----- | ----- |
 
 ##12. UC13 - Denunciar Resposta
