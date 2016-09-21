@@ -161,9 +161,9 @@
 ##16. UC16 - Manter Tópico
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | ------------- | :-----: | ------------------ | :--------------: | ------ |
-| TC50 - Tópico criado com sucesso | Cadastro válido de tópico | Criação de tópico bem-sucedida | ----- | ----- |
-| TC51 - Falha ao criar tópico | Cadastro inválido de tópico | Falha ao criar tópico | ----- | ----- |
-| TC52 - Edição Feita com Sucesso | Edição válida de tópico | Edição bem-sucedida | ----- | ----- |
-| TC53 - Falha na Edição | Edição inválida de tópico | Falha na edição | ----- | ----- |
-| TC54 - Exclusão Feita com Sucesso | Exclusão válida de tópico | Exclusão bem-sucedida | ----- | ----- |
+| TC50 - Tópico criado com sucesso | Cadastro válido de tópico | Criação de tópico bem-sucedida | Criação de tópico bem-sucedida | OK |
+| TC51 - Falha ao criar tópico | Cadastro inválido de tópico | Falha ao criar tópico | Falha ao criar tópico | OK |
+| TC52 - Edição Feita com Sucesso | Edição válida de tópico | Edição bem-sucedida | Edição bem-sucedida | OK |
+| TC53 - Falha na Edição | Edição inválida de tópico | Falha na edição | Falha na edição | OK |
+| TC54 - Exclusão Feita com Sucesso | Exclusão válida de tópico | Exclusão bem-sucedida | Exclusão bem-sucedida | OK |
 | TC55 - Falha na Exclusão | Exclusão inválida de tópico | Falha na exclusão | ----- | ----- |
