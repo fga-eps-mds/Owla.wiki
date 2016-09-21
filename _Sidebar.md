@@ -25,4 +25,4 @@
 * [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2016.2-Time03-Owla/wiki/Plano-de-Gerenciamento-de-Qualidade)
 * [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2016.2-Time03-Owla/wiki/Plano-de-Gerenciamento-de-Risco)
 * [Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2016.2-Time03-Owla/wiki/Plano-de-Gerenciamento-de-Tempo)
-* [Relatório de Custos]()
+* [Relatório de Custos](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Relat%C3%B3rio-de-Custos)
