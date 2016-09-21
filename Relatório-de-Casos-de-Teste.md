@@ -59,7 +59,7 @@
 | TC03 - Membro Cadastrado com Sucesso | Os campos para cadastro foram preenchidos de maneira válida | Membro cadastrado com sucesso | Membro cadastrado com sucesso | OK |
 | TC04 - Erro no cadastro | Os campos para cadastro foram preenchidos de maneira inválida | Membro não foi cadastrado | ------ | ------ |
 | TC05 - Erro na Edição de Cadastro | Os campos para edição de um cadastro foram preenchidos de maneira inválida | Membro não foi editado com sucesso | Membro não foi editado com sucesso | OK |
-| TC06 - Edição de Cadastro feito com Sucesso | Os campos para edição de um cadastro foram preenchidos de maneira válida | Membro foi editado com sucesso | Os campos para edição de um cadastro foram preenchidos de maneira válida | Membro foi editado com sucesso | OK |
+| TC06 - Edição de Cadastro feito com Sucesso | Os campos para edição de um cadastro foram preenchidos de maneira válida | Membro foi editado com sucesso | Membro foi editado com sucesso | OK |
 
 ##3. UC03 - Manter Sala
 | Caso de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
