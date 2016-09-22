@@ -27,5 +27,5 @@
 * [Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2016.2-Time03-Owla/wiki/Plano-de-Gerenciamento-de-Tempo)
 * [Relatório de Custos](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Relat%C3%B3rio-de-Custos)  
 
-#### Apresentação
-* [Relatório de Custos](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Relat%C3%B3rio-de-Custos)
+#### Apresentação R1
+* [Slide Release 1](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/pdfs/apresentacaor1.pdf)
