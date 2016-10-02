@@ -62,3 +62,6 @@ O total de pontos planejados para esta sprint é de __20 pontos__.
 A duração desta sprint é de 7 dias, começando no dia __01/10__ e terminando no dia __08/10__.
 
 ## _Burndown Chart_
+_Última atualização: 02/10_
+
+![](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/images/burndown-sprint-0.png)
