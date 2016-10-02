@@ -1,5 +1,7 @@
 Abaixo se encontram as histórias de usuário elicitadas para a _Release 2_ do projeto _Owla_.
 
+De acordo com o planejamento abaixo, o número de Pontos Planejados para a segunda _Release_ (PRP) é de __137 pontos__.
+
 ##  __Planejamento Inicial__
 
 <table>
