@@ -5,13 +5,14 @@
 | Data | Versão | Descrição | Autor |
 | ---- | :----: | --------- | :---: |
 | 28/08/2016 | 0.1 | Objetivo e estimativas de custo | Vítor Barbosa |
+| 02/10/2016 | 0.2 | Controle de Custos | Vítor Barbosa | 
 
 ------------------------------------
 
 * [1. Objetivo](#1-objetivo)
-* [2. Estimativas de Custo]()
-* [3. Controle de Custos]()
-* [4. Referências]()
+* [2. Estimativas de Custo](#2-estimativas-de-custo)
+* [3. Controle de Custos](#3-controle-de-custos)
+* [4. Referências](#4-refer%C3%AAncias)
 
 ------------------------------------
 
