@@ -53,7 +53,13 @@ Todas as ferramentas utilizadas neste projetos são gratuitas e, portanto, não 
 
 ## 3. Controle de Custos
 
+![](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/images/tabela-custos.png)
 
+A tabela acima reflete o custo obtido para a realização das atividades planejadas para a _Release_ 1. Como é possível perceber, o Valor Real (AC) terminou acima tanto do Valor Agregado (EV) quanto do Valor Planejado (VP). Também é possível perceber que o Valor Agregado terminou abaixo do Valor Planejado. Isto se dá pelo fato de nem todas as atividades planejadas foram realizadas (neste caso, um treinamento não foi realizado).
+
+No geral, percebe-se que a equipe entregou praticamente tudo o que deveria entregar, porém gastou mais do que o previsto para a _Release_ 1.
+
+Demais informações sobre o acompanhamento do custos da _Release_ 1 se encontram no [Relatório de Custos](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Relat%C3%B3rio-de-Custos).
 
 ## 4. Referências
 
