@@ -19,17 +19,17 @@ O foco desta sprint é a refatoração, isto é, a equipe pretende refatorar tud
   <tr>
     <td><strong>[TUS03]</strong> Refatorar Plano de Aquisições</td>
     <td>1</td>
-    <td>Álax, Thalisson e Victor</td>
+    <td>Álax e Victor</td>
   </tr>
   <tr>
     <td><strong>[TUS04]</strong> Refatorar Plano de Tempo</td>
     <td>1</td>
-    <td>Álax, Thalisson e Victor</td>
+    <td>Álax e Victor</td>
   </tr>
   <tr>
     <td><strong>[TUS05]</strong> Refatorar Diagrama de Casos de Uso</td>
     <td>2</td>
-    <td>Álax, Thalisson e Victor</td>
+    <td>Thalisson e M. Joranhezon</td>
   </tr>
   <tr>
     <td><strong>[TUS06]</strong> Avaliar coerência dos relacionamentos explícitos no Diagrama de Classes com o código produzido na Release 1</td>
