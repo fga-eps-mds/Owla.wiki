@@ -1,0 +1,9 @@
+Foi optado por utilizar o quadro Kanban virtual, de forma que todos os integrantes do projeto possam visualizá-lo e modificá-lo de forma rápida e fácil, além de que qualquer pessoa interessada no projeto também possa visualizá-lo facilmente.
+
+O quadro está divido nas seguintes trilhas:
+* **_Product Backlog_**: Esta trilha é responsável por armazenar todas as histórias a serem realizadas no projeto.
+* **_Sprint Backlog_**: Esta trilha contém as histórias selecionadas para realização na _sprint_ atual.
+* **_In Progress_**: Esta trilha contém as histórias da _sprint_ atual que já começaram a ser realizadas.
+* **_Done_**: Esta trilha contém as histórias da _sprint_ atual que já foram concluídas.
+
+O quadro está integrado ao repositório no _Github_ e pode ser acessado por meio deste [link](https://github.com/fga-gpp-mds/2016.2-Owla#boards?repos=65617848).
