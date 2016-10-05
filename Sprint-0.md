@@ -8,52 +8,52 @@ O foco desta sprint é a refatoração, isto é, a equipe pretende realizar melh
   </tr>
   <tr>
     <td><strong>[TUS01]</strong> Refatorar Plano de Custos e Relatório de Custos</td>
-    <td>Lucas e Vítor</td>
-    <td>2</td>
+    <td>- Lucas<br>- Vítor</td>
+    <td align="center">2</td>
   </tr>
   <tr>
     <td><strong>[TUS02]</strong> Refatorar Plano de Qualidade e Relatório de Extração das Métricas</td>
-    <td>Lucas e Vítor</td>
-    <td>2</td>
+    <td>- Lucas<br>- Vítor</td>
+    <td align="center">2</td>
   </tr>
   <tr>
     <td><strong>[TUS03]</strong> Refatorar Plano de Aquisições</td>
-    <td>Álax e Victor</td>
-    <td>1</td>
+    <td>- Álax<br>- Victor</td>
+    <td align="center">1</td>
   </tr>
   <tr>
     <td><strong>[TUS04]</strong> Refatorar Plano de Tempo</td>
-    <td>Álax e Victor</td>
-    <td>1</td>
+    <td>- Álax<br>- Victor</td>
+    <td align="center">1</td>
   </tr>
   <tr>
     <td><strong>[TUS05]</strong> Refatorar Diagrama de Casos de Uso</td>
-    <td>Thalisson e M. Joranhezon</td>
-    <td>2</td>
+    <td>- Thalisson<br>- M. Joranhezon</td>
+    <td align="center">2</td>
   </tr>
   <tr>
     <td><strong>[TUS06]</strong> Avaliar coerência dos relacionamentos explícitos no Diagrama de Classes com o código produzido na Release 1</td>
-    <td>Lucas e Vítor</td>
-    <td>1</td>
+    <td>- Lucas<br>- Vítor</td>
+    <td align="center">1</td>
   </tr>
   <tr>
     <td><strong>[TUS07]</strong> Adicionar testes relacionados à exclusão de entidades</td>
-    <td>Jéssica e M. Bernardo</td>
-    <td>1</td>
+    <td>- Jéssica<br>- M. Bernardo</td>
+    <td align="center">1</td>
   </tr>
   <tr>
     <td><strong>[TUS08]</strong> Adaptar entidades do sistema com o mecanismo de atualização em tempo real</td>
-    <td>Luan e M. Richard</td>
-    <td>8</td>
+    <td>- Luan<br>- M. Richard</td>
+    <td align="center">8</td>
   </tr>
   <tr>
     <td><strong>[TUS09]</strong> Refatorar matriz de rastreabilidades de requisitos</td>
-    <td>Jéssica e M. Bernardo</td>
-    <td>2</td>
+    <td>- Jéssica<br>- M. Bernardo</td>
+    <td align="center">2</td>
   </tr>
   <tr>
     <td align="center" colspan="2"><strong>TOTAL</strong></td>
-    <td><strong>20</strong></td>
+    <td align="center"><strong>20</strong></td>
   </tr>
 </table>
 
