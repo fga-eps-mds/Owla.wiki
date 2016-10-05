@@ -68,7 +68,7 @@ De acordo com o planejamento abaixo, o número de Pontos Planejados para a segun
     <td>1</td>
   </tr>
   <tr>
-    <td><strong>[US5.2]</strong> Eu, como membro de uma sala, desejo editar o nome de um marcador criado com o objetivo de expressar melhor o conteúdo de perguntar a serem agrupadas por este marcador</td>
+    <td><strong>[US5.2]</strong> Eu, como membro de uma sala, desejo editar o nome de um marcador criado por mim com o objetivo de expressar melhor o conteúdo de perguntas a serem agrupadas por este marcador</td>
     <td>1</td>
   </tr>
   <tr>
@@ -76,7 +76,7 @@ De acordo com o planejamento abaixo, o número de Pontos Planejados para a segun
     <td>1</td>
   </tr>
   <tr>
-    <td><strong>[US5.4]</strong> Eu, como membro de uma sala, desejo remover um marcador com o objetivo de organizar os marcadores</td>
+    <td><strong>[US5.4]</strong> Eu, como membro de uma sala, desejo remover um marcador criado por mim com o objetivo de organizar os marcadores</td>
     <td>3</td>
   </tr>
 
@@ -108,7 +108,7 @@ De acordo com o planejamento abaixo, o número de Pontos Planejados para a segun
     <td>8</td>
   </tr>
   <tr>
-    <td><strong>[US7.5]</strong> Eu, como moderador de uma sala, desejo que visualizar as perguntas e respostas mais favoritadas primeiro em cada página da apresentação com o objetivo de sanar as dúvidas mais relevantes</td>
+    <td><strong>[US7.5]</strong> Eu, como moderador de uma sala, desejo visualizar as perguntas e respostas mais favoritadas primeiro em cada página da apresentação com o objetivo de sanar as dúvidas mais relevantes</td>
     <td>8</td>
   </tr>
 
@@ -128,7 +128,7 @@ De acordo com o planejamento abaixo, o número de Pontos Planejados para a segun
     <td>2</td>
   </tr>
   <tr>
-    <td><strong>[US9.2]</strong> Eu, como membro de uma sala, desejo ser notificado quando uma pergunta de minha autoria foi respondida com o objetivo de saber que minha dúvida foi respondida </td>
+    <td><strong>[US9.2]</strong> Eu, como membro de uma sala, desejo ser notificado quando uma pergunta feita por mim foi respondida com o objetivo de sanar minha dúvida</td>
     <td>2</td>
   </tr>
   <tr>
