@@ -12,4 +12,5 @@
 * [__Quadro de conhecimento__](https://docs.google.com/spreadsheets/d/1p6zt8Wf8qFXx3OYUqzINwP-zrtbzGko3FPzJjhRUY6s/edit#gid=0)
 * [__Quadro  de Pareamento__](https://docs.google.com/spreadsheets/d/1p6zt8Wf8qFXx3OYUqzINwP-zrtbzGko3FPzJjhRUY6s/edit#gid=369084665)
 * [__Quadro de Presença__](https://docs.google.com/spreadsheets/d/1p6zt8Wf8qFXx3OYUqzINwP-zrtbzGko3FPzJjhRUY6s/edit#gid=711732297)
+* [__Quadro Kanban__]()
  
