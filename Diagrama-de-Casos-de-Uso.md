@@ -1,2 +1,2 @@
 # Diagrama de Casos de Uso
-![Use Case Diagram](http://res.cloudinary.com/dwdnsnrrp/image/upload/v1474135575/uc_diagram_uljbyq.jpg)
+![Use Case Diagram](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-owla/images/UseCase%20Diagram.jpg)
