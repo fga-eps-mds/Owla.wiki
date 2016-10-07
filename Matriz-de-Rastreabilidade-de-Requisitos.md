@@ -5,6 +5,7 @@
 | Data | Versão | Descrição | Autor |
 | ---- | :----: | --------- | :---: |
 | 17/09/2016 | 0.1 | Requisitos funcionais | Jéssica Cristina |
+| 07/10/2016 | 0.2 | Adicionando Matriz de Rastreabilidade | Matheus Bernardo |
 
 ------------------------------------
 
@@ -14,6 +15,7 @@
 ------------------------------------
 
 ### 1. Matriz de Rastreabilidade
+![](http://res.cloudinary.com/dwdnsnrrp/image/upload/v1475881805/Matriz_de_Rastreabilidade_zlich6.png)
 ### 2. Descrição dos elementos da matriz
 
 
