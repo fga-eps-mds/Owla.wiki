@@ -7,28 +7,42 @@
 | 04/09/2016 | 0.1 | Seções 1, 2 e 3 | Luan Guimarães |
 | 07/09/2016 | 0.2 | Seções 4, 5 e 6 | Luan Guimarães |
 | 08/09/2016 | 0.3 | Formatando Tabelas | Luan Guimarães |
+| 07/10/2016 | 0.4 | Refinando documento, refatorando seção 6 e adicionando índice | Victor Navarro e Álax Alves |
+
+-------------------------------------------------------------------------------------
+
+* [1. Objetivos](#1-objetivos)
+* [2. Processo de Gerenciamento de Tempo](#2-processo-de-gerenciamento-de-tempo)
+* [3. Definição das Atividades](#3-definição-das-atividades)
+* [4. Sequenciamento das Atividades e Durações](#4-sequenciamento-das-atividades-e-durações)
+* [5. Desenvolvimento do Cronograma](#5-desenvolvimento-do-cronograma)
+* [6. Controle do Cronograma](#6-controle-do-cronograma)
+
+-------------------------------------------------------------------------------------
 
 ## 1. Objetivos
 
-Este documento visa elucidar a importância do gerenciamento do tempo, ou seja, dos prazos, assim como realizar o planejamento de todo o ciclo de vida do projeto de construção do Owla.
+Este documento visa elucidar a gerência do tempo dentro do contexto do projeto Owla. Dessa forma, o mesmo está estruturado em:
+* Processo de Gerenciamento de Tempo
+* Definição das Atividades
+* Sequenciamento das Atividades e Durações
+* Desenvolvimento do Cronograma
+* Controle do Cronograma
 
+## 2. Processo de Gerenciamento de Tempo
 
-## 2. Processos de Gerenciamento de Tempo
+Lidar com o gerenciamento de tempo em um projeto está diretamente ligado a garantir que os objetivos sejam alcançados da melhor forma possível, isto é, deve-se concluir com sucesso todas as atividades necessárias para se realizar o projeto. Além disso, essa conclusão deve obedecer os critérios de custo e tempo estabelecidos anteriormente.
 
-Lidar com o gerenciamento de tempo em um projeto está diretamente ligado a garantir que os objetivos sejam alcançados da melhor forma possível, isto é, deve-se concluir com sucesso todas as atividades necessárias para se realizar o projeto, alinhado-se com os prazos e custos pré estabelecidos.  
-Para isto são monitoradas horas de trabalho, realizado um planejamento de atividade, o cronograma e busca-se controlar todos os fatores que podem gerar alterações no fluxo de normal de atividades.  
-A equipe definiu que os processos de gerenciamento de tempo serão os seguintes:  
+Objetivando o sucesso supracitado ocorra, foi definido o processo de gerenciamento de tempo da equipe, que é responsável por manter o cumprimento das atividades dentro do esperado para que o projeto encerre de forma bem-sucedida dentro dos limites de tempo estabelecidos pela disciplina. As atividades definidas para o processo são:  
 
 * Definir Atividades.  
 * Sequenciar as Atividades.  
-* Estimar os Recursos da Atividade.  
 * Estimar as Durações da Atividade.  
 * Desenvolver o Cronograma.  
-* Controlar o Cronograma.  
+* Controlar o Cronograma.
 
-Os cinco processos iniciais visam definir as atividades realizadas e seus respectivos prazos de entrega. Também é definido para cada uma dela os recursos necessários, sejam eles humanos, financeiros, tecnológicos, etc.  
-É criado a partir das saídas dos processos descritos acima um cronograma de atividades que deve servir como base primária para o planejamento de cada uma das iterações e também para análises de impactos no projeto.  
-O último desses processos, que é de controle, tem como objetivo exatamente controlar as alterações de prazos das atividades, minimizando o impacto das mudanças dentro do projeto.  
+As três primeiras atividades tem como objetivo gerar uma espécie de _backlog_ para que toda a equipe tenha conhecimento de tudo que deve ser feito dentro do projeto e da ordem que deve ser feito. Além disso, estimar as durações da atividade é um fator fundamental para servir como base para a produção de um cronograma.
+As últimas duas atividades visam estabelecer o cronograma para a execução das atividades definidas anteriormente. Esse artefato é de suma importância, visto que norteia todo o desenvolvimento do projeto, além de ser o principal meio de verificar a saúde do projeto.
 
 ## 3. Definição das Atividades
 
@@ -36,32 +50,18 @@ Esse processo busca identificar e documentar as ações específicas a serem rea
 A partir do momento em que se há esses pacotes bem definidos, tem-se uma base sólida para estimar, programar, executar, monitorar e controlar os diferentes trabalhos necessários para a conclusão do projeto dentro dos prazos e custos estabelecidos, sendo um importante verificador da viabilidade da solução proposta.  
 A Estrutura Analítica do Projeto foi utilizada como entrada do processo fornecendo os pacotes de trabalho previamente discutidos. Esses pacotes foram então decompostos de maneira a gerar suas respectivas atividades.  
 
-## 4. Sequenciamento das Atividades, Recursos e Durações
+## 4. Sequenciamento das Atividades e Durações
 
-Este é um processo fundamental responsável pela estabelecimento de uma relação cronológica consciente entre as atividades previamente definidas.  
-Permite que a equipe de gerenciamento possa acompanhar a realização de todas as atividades, assim como o impacto de possíveis atrasos no cronograma.  
+Este é um processo fundamental responsável pela estabelecimento de uma relação cronológica entre as atividades previamente definidas.
+Permite que a equipe de gerenciamento saiba qual deve ser a ordem das atividades durante a execução, além de permitir antecipar certos pontos críticos ou atrasos.
 
 ## 5. Desenvolvimento do Cronograma  
 
-A construção propriamente dita do cronograma se baseia na análise da sequência das atividades, assim como suas durações, recursos necessários e restrições do cronograma.  
-Visa criar o modelo do cronograma do projeto. Isso impacta diretamente nas entregas de cada atividade e em seu monitoramento e controle, já que a relação de todas essas características descritas no parágrafo anterior culminam na elaboração de um cronograma com datas planejadas para a finalização de cada uma das atividades do projeto.  
+Após adquirir conhecimento sobre as atividades que devem ser feitas e suas relações de dependência e estimar as durações das mesmas, deve-se sequenciá-las em um documento que consiste no cronograma. O mesmo é extremamente importante para dar uma visibilidade geral sobre o projeto. Além disso, o cronograma consiste na principal forma de monitoramento e controle referente ao escopo de tempo do projeto. 
 
-## 6. Avanço Físico e Formatação das Cores  
+## 6. Controle do Cronograma
 
-Optou-se por padronizar visualmente o controle do avanço real das atividades do projeto, estabelecendo a seguinte relação:  
+Sendo a última atividade do projeto, o controle do cronograma consiste basicamente em duas ações:
+* Verificar se todas as atividades estão dentro do prazo, de forma a evitar e mitigar atrasos
+* Caso ocorra algum atraso inevitável, o cronograma deve ser ajustado para que se obtenha um novo planejamento atualizado que reduza o impacto do ocorrido de forma a ainda assim entregar o projeto na data limite da disciplina de forma bem-sucedida.
 
-| Estado | Atividade |
-| ---- | :----: |
-|0%|Não Iniciada|
-|10%|Iniciada|
-|50%|Na metade do trabalho|
-|100%|Concluída|   
-
-Favorecendo uma visualização mais direta da condição em que se encontra cada uma das atividades que devem ser realizadas, escolheu-se cores que representam o seu estado atual, obedecendo a seguinte regra:  
-
-|Cor|Atividade|
-| ---- | :----: |
-|Sem Cor|Não Iniciada|
-|Amarelo|Iniciada|
-|Vermelho|Atrasada|
-|Verde|Concluída|
