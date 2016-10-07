@@ -22,7 +22,7 @@
 
 ## 1. Objetivos
 
-Este documento visa elucidar a gerência do tempo dentro do contexto do projeto Owla. Dessa forma, o mesmo está estruturado em:
+Este documento visa elucidar a gerência do tempo dentro do contexto do projeto _Owla_. Dessa forma, o mesmo está estruturado em:
 * Processo de Gerenciamento de Tempo
 * Definição das Atividades
 * Sequenciamento das Atividades e Durações
@@ -62,6 +62,6 @@ Após adquirir conhecimento sobre as atividades que devem ser feitas e suas rela
 ## 6. Controle do Cronograma
 
 Sendo a última atividade do projeto, o controle do cronograma consiste basicamente em duas ações:
-* Verificar se todas as atividades estão dentro do prazo, de forma a evitar e mitigar atrasos
+* Verificar se todas as atividades estão dentro do prazo, de forma a evitar e mitigar atrasos;
 * Caso ocorra algum atraso inevitável, o cronograma deve ser ajustado para que se obtenha um novo planejamento atualizado que reduza o impacto do ocorrido de forma a ainda assim entregar o projeto na data limite da disciplina de forma bem-sucedida.
 
