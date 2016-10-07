@@ -8,21 +8,15 @@
 
 ------------------------------------
 
-* [1. Requisitos Funcionais](#1-Requisitos Funcionais)
+* [1. Matriz de Rastreabilidade](#1-matriz de Rastreabilidade)
+* [2. Descrição dos elementos da matriz](#2-descrição dos elementos da matriz)
 
 ------------------------------------
 
-### 1. Requisitos Funcionais
+### 1. Matriz de Rastreabilidade
+### 2. Descrição dos elementos da matriz
 
-* [RF01] Cadastro de usuários
-* [RF02]  Autenticação dos usuários
-* [RF03] Criação de salas 
-* [RF04] Busca por assuntos de interesse do usuários
-* [RF05] Criação de tópicos relacionados à um assunto
-* [RF06] Moderação de usuários
-* [RF07] Criação de perguntas e respostas
-* [RF08]  Compartilhamento de arquivos
-* [RF09]  Interação de usuários
+
 
 |  | RF01 | RF02 | RF03 | RF04 | RF05 | RF06 | RF07 | RF08 | RF09 | 
 | :--: | :----------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: |
