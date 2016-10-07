@@ -7,3 +7,10 @@ O quadro está divido nas seguintes trilhas:
 * **_Done_**: Esta trilha contém as histórias da _sprint_ atual que já foram concluídas.
 
 O quadro está integrado ao repositório no _Github_ e pode ser acessado por meio deste [link](https://github.com/fga-gpp-mds/2016.2-Owla#boards?repos=65617848).
+
+----------------------------
+
+**_Observação_**: O quadro é gerado pela ferramenta _Zenhub_. Para poder visualizar o quadro é necessário instalar  a extensão do _Zenhub_ no navegador (esta extensão está disponível para os navegadores _Google Chrome_ e _Mozilla Firefox_). Para instalar a extensão, deve-se seguir as seguintes etapas:
+* Entre em [zenhub.com](https://zenhub.com)
+* Clique em **_Add Zenhub to Github_**
+* Após isso, vá à [página inicial do repositório]() e será possível visualizar tanto as abas **_Boards_** quanto **_Burndown_**, onde será possível ver, respectivamente, o quadro _Kanban_ e o _burndown_ relativo a cada _sprint_
