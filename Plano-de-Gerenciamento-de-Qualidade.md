@@ -91,7 +91,7 @@ Quantifica o número de vezes que um arquivo sofreu alterações. Essa avaliaç�
 ####Indicadores
 O número de vezes que aquele arquivo foi alterado (de 1 até n). Quando n é um valor muito elevado, este arquivo pode estar sendo um gargalo no desenvolvimento da aplicação que deve ser corrigido.
 ####Resultados aceitáveis
-Não há uma regra estabelecida, por exemplo, um arquivo de configuração pode ser alterado várias vezes. Entretanto, verificado que o arquivo não cooresponde a essas características excepcionais, um valor de n muito maior pode indicar uma falha de conhecimento técnico da equipe.
+Não há uma regra estabelecida, por exemplo, um arquivo de configuração pode ser alterado várias vezes. Entretanto, verificado que o arquivo não corresponde a essas características excepcionais, um valor de n muito maior pode indicar uma falha de conhecimento técnico da equipe.
 ####Melhorias sugeridas
 * Realizar diagrama de causa e efeito para encontrar a raiz do problema
 * Promover treinamentos se a causa for limitações de conhecimento técnico
