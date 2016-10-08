@@ -21,18 +21,6 @@
 
 #### 2.1. Problema
 
-| P1 | Problema | Descrição | 
-| :--: | :----------: | :------: |
-|UC01 - Realizar Login |  | X |  |  |  |  |  |  |  |
-|UC02 - Manter Membro  | X |  |  |  |  |  |  |  |  |
-|UC03 - Manter Sala  |  |  | X |  |  |  |  |  |  |
-|UC04 - Cadastrar em Sala  |  |  | X |  |  |  |  |  |  |
-|UC05 - Manter Tópico  |  |  |  | X | X |  |  |  |  |
-|UC06 - Manter Resposta  |  |  |  |  |  |  | X |  |  |
-|UC07 - Manter Pergunta  |  |  |  |  |  |  | X |  |  |
-
-#### 2.1. Problema
-
 | ID | Problema | Descrição | 
 | :--: | :----------: | :------: |
 |P1 |A comunicação arcaica no ensino.  | A interação entre os vários envolvidos no processo de ensino é arcaico e não ajuda a colaboração e a inovação, assim prejudicando os  estudantes, professores e envolvidos em meios acadêmicos. Com isso, o impacto que afeta esses, são o desinteresse dos alunos e uma má formação que não atende a demanda do mercado para inovação. |  
@@ -73,7 +61,19 @@
 
 | ID | Caso de Uso | Descrição | 
 | :--: | :----------: | :------: |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| UC01 | Realizar Login | Permite que o membro cadastrado tenha acesso às informações que estão armazenadas na conta dele, como as perguntas que ele fez e as salas que ele está vinculado. Essa funcionalidade é utilizada por membros e moderador |
+| UC02 | Manter Membro | Esse caso de uso permite que um membro seja criado. Além de ser criado, o membro poderá também ter suas informações registradas excluídas, visualizadas ou editadas, se desejar |
+| UC03 | Manter Sala | Esse caso de uso possibilita que um membro crie, edite, visualize ou exclua uma determinada sala. Sendo que ao criar, o membro se tornará o moderador de sala, assim sendo que apenas o moderador de sala poderá editar e/ou excluir a sala |
+| UC04 | Manter Pergunta | Este caso de uso é executado por um membro que esteja cadastrado em alguma sala, após ter selecionado um tópico da sala. Nele se poderá criar, visualizar, atualizar ou excluir uma pergunta |
+| UC05 | Manter Arquivo | Esse caso de uso torna possível anexar um arquivo a outros casos de uso da aplicação, como 'Manter Pergunta' e 'Manter Resposta', de modo que posteriormente será possível visualizar, editar ou excluir o arquivo. |
+| UC06 | Realizar Busca | Este caso de uso tem como objetivo a busca por salas cujos tópicos interessem o membro, ou por perguntas que contenham um assunto ou uma tag que também seja de seu interesse. Essa busca é realizada por meio de palavras chave |
+| UC07 | Perguntar em Anonimato | Esse caso de uso torna possível que o membro cadastrado em uma sala possa fazer uma pergunta em anônimo, de maneira que não seja possível que os demais membros da sala identifiquem o autor da pergunta, apenas o membro moderador |
+| UC08 | Banir Membro | O moderador poderá banir um membro da sala, implicando que o membro banido fica impossibilitado de regressar a sala da qual ele foi banid |
+| UC09 | Denunciar Pergunta | Esse caso de uso refere-se ao poder que possuem demais membros de denunciar alguma pergunta feita por outro membro. De maneira que o membro irá sinalizar na pergunta que deseja denunciar |
+| UC10 | Favoritar Pergunta | Esse caso de uso refere-se a opção quando o membro sinaliza as perguntas que mais lhe interessam |
+| UC11 | Manter Tags | Esse caso refere-se a criação de tags que irão auxiliar na classificação de perguntas em assuntos. Torna possível a criação, edição e exclusão de uma tag |
+| UC12 | Manter Resposta | Esse caso de uso torna possível a criação, visualização, edição e exclusão de respostas. Sendo essas respostas relacionadas a uma pergunta |
+| UC13 | Denunciar Resposta | Esse caso de uso refere-se ao poder que possuem demais membros de denunciar alguma resposta feita por outro membro. De maneira que o membro irá sinalizar na resposta que deseja denunciar |
+| UC14 | Cadastrar em Sala | Esse caso de uso tem como funcionalidade o cadastro do membro em uma sala, de maneira que cadastrado em uma sala o membro passa a ter acesso as funcionalidades propostas |
+| UC15 | Visualizar Autores | Essa funcionalidade é utilizada para que o moderador possa visualizar os membros que estão cadastrados em sua sala |
+| UC16 | Manter Tópico | Essa funcionalidade é utilizada para que o Moderador possa organizá-la em determinados assuntos. O moderador pode, além de criar um novo tópico, editar ou excluir um tópico previamente criado |
