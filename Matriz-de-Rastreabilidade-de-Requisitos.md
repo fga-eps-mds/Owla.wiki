@@ -6,6 +6,7 @@
 | ---- | :----: | --------- | :---: |
 | 17/09/2016 | 0.1 | Requisitos funcionais | Jéssica Cristina |
 | 07/10/2016 | 0.2 | Adicionando Matriz de Rastreabilidade | Matheus Bernardo |
+| 07/10/2016 | 0.3 | ID e Descrição do problema, necessidade, característica, requisito e caso de uso | Jéssica Cristina |
 
 ------------------------------------
 
@@ -18,6 +19,8 @@
 ![](http://res.cloudinary.com/dwdnsnrrp/image/upload/v1475881805/Matriz_de_Rastreabilidade_zlich6.png)
 
 ### 2. Descrição dos elementos da matriz
+
+Nas tabelas abaixo estão listados o problema, as necessidades, características, requisitos e os casos de usos referentes ao projeto Owla. Cada elemento é composto pelo seu identificador e sua descrição. Esses elementos foram aplicados na matriz de rastreabilidade. 
 
 #### 2.1. Problema
 
