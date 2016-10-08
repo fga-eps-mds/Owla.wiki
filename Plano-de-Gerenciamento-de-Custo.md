@@ -60,6 +60,16 @@ A tabela acima reflete o custo obtido para a realização das atividades planeja
 
 No geral, percebe-se que a equipe entregou praticamente tudo o que deveria entregar, porém gastou mais do que o previsto para a _Release_ 1.
 
+### 3.1. Custo Final
+
+O custo final da _Release_ 1 foi de R$ 21.717,88, como mostra a tabela abaixo:
+
+| Descrição | Valor (em reais) |
+| --------- | :---: |
+| Custo dos integrantes | 7.018,88 |
+| _Notebooks_ | 14.699,00 |
+| __Total__ | __21.717,88__ |
+
 Demais informações sobre o acompanhamento do custos da _Release_ 1 se encontram no [Relatório de Custos](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Relat%C3%B3rio-de-Custos).
 
 ## 4. Referências
