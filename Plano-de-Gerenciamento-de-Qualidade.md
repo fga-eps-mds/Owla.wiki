@@ -106,8 +106,10 @@ O resultado dessa comparação pode ser apresentado em formato de tabela em um p
 * ii. Quadrante superior esquerda: alta complexidade e baixo churn
 * iii.Quadrante inferior direita: baixa complexidade e alto churn
 * iv. Quadrante inferior esquerda: baixa complexidade e baixo churn
+
 ####Resultados aceitáveis
 Permanecer sempre que for possível nos quadrantes inferiores.
+
 ####Melhorias sugeridas
 * i. refatoração visando melhorar a manutenibilidade
 * ii. melhorias sugeridas do Flog
@@ -119,6 +121,7 @@ Permanecer sempre que for possível nos quadrantes inferiores.
 É uma média ponderada das análises de complexidade.
 #### Indicadores
 * i. De A até F, com A = 4.0 e F = 0.0
+
 #### Resultados aceitáveis
 Maior ou igual a 3.0
 #### Melhorias sugeridas
