@@ -39,3 +39,15 @@ Na iteração 2, percebe-se que o Valor Real (AC) ultrapassa os valores Planejad
 ![custos-it3](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/images/it3.png)
 
 Por fim, tem-se o gráfico dos custos ao fim da iteração 3, coincidindo com o fim da _Release_ 1. Neste gráfico é possível perceber que o Valor Real (AC) termina acima tanto do Valor Planejado (PV) quanto do Valor Agregado (EV). Isto indica que as atividades realizadas levaram mais tempo do que o previsto pelo planejamento. Pode-se notar também que o Valor Agregado ficou abaixo do Valor Planejado. Isto indica que nem todas as atividades planejadas para serem realizadas nesta primeira _release_ foram executadas (no caso, um treinamento não foi realizado).
+
+## Custo Final
+
+O custo final da _Release_ 1 foi de R$ 21.717,88, como mostra a tabela abaixo:
+
+| Descrição | Valor (em reais) |
+| --------- | :---: |
+| Custo dos integrantes | 7.018,88 |
+| _Notebooks_ | 14.699,00 |
+| __Total__ | __21.717,88__ |
+
+
