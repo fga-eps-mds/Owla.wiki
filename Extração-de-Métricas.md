@@ -22,7 +22,7 @@ Abaixo se encontram as métricas relativas à iteração 3, no qual foram elabor
 * __UC16 - Manter Tópico__
 
 #### __4.1. Cobertura de Código__
-![code-climate](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/codeclimate.png)
+![code-climate](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/coverage.png)
 
 #### **4.2. _Churn_ vs. Complexidade de código**
 ![code-climate](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/churnvs.png)
