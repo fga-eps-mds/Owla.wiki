@@ -51,7 +51,7 @@ table, th, td {
     <td rowspan="2">[TS10.3] Configurar Slack</td>
     <td>Configurar integrações com o GitHub, Travis e Code Climate</td>
     <td>1</td>
-    <td rowspan="2">13</td>
+    <td rowspan="2">2</td>
     <td rowspan="2">Vitor e Thalisson</td>
   </tr>
   <tr>
