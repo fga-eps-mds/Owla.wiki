@@ -58,7 +58,116 @@ table, th, td {
     <td>Criar canais de discussão</td>
     <td>1</td>
   </tr>
+   <tr>
+    <td rowspan="12">[FT02] Moderar Sala</td>
+    <td rowspan="6">[US2.2] Eu, como moderador de uma sala, desejo remover uma resposta pois esta contém alguma informação inapropriada ao ambiente</td>
+    <td>Criar botão para moderar resposta</td>
+    <td>1</td>
+    <td rowspan="6">6</td>
+    <td rowspan="6">M.Bernardo e Álax</td>
+  </tr>
+  <tr>
+    <td>Criar permissão de visualização do botão de moderação somente para o moderador de sala</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>Substituir conteúdo da resposta por uma mensagem de aviso para os integrantes</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>Criar testes para a permissão de visualização do botão</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>Criar testes para o botão de moderação de resposta</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>Criar testes para a substituição do conteúdo da resposta</td>
+    <td>1</td>
+  </tr>
+ 
+   <td rowspan="6">[US2.3] Eu, como moderador de uma sala, desejo excluir uma pergunta inadequada com o objetivo de regular o conteúdo abordado</td>
+    <td>Criar botão para moderar resposta</td>
+    <td>1</td>
+    <td rowspan="6">6</td>
+    <td rowspan="6">Victor e Lucas</td>
+  </tr>
+  <tr>
+    <td>Criar permissão de visualização do botão de moderação somente para o moderador de sala</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>Substituir conteúdo da resposta por uma mensagem de aviso para os integrantes</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>Criar testes para a permissão de visualização do botão</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>Criar testes para o botão de moderação de resposta</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>Criar testes para a substituição do conteúdo da resposta</td>
+    <td>1</td>
+  </tr>
 
+   <td rowspan="12">[FT04] Modo anônimo</td>
+    <td rowspan="6">[US4.1] Eu, como membro de uma sala, desejo responder uma pergunta em anonimato pois não quero que outros membros saibam que realizei tal resposta</td>
+    <td>Criar checkbox para marcação de resposta em anonimato</td>
+    <td>1</td>
+    <td rowspan="6">6</td>
+    <td rowspan="6">Jéssica e M.Joranhezon</td>
+  </tr>
+   <tr>
+    <td>Alterar o autor da mensagem na visualização da mensagem por outros usuários, exceto o moderador de sala e o próprio usuário</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>Mostrar indicador de resposta em anonimato para o autor da resposta e para o moderador</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>Criar testes para o checkbox de marcação de resposta em anonimato</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>Criar testes para a alteração da mensagem para outros usuários</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>Criar testes para o indicador de resposta em anonimato para o autor da resposta e para o moderado</td>
+    <td>1</td>
+  </tr>
+
+  <td rowspan="6">[US4.2] Eu, como membro de uma sala, desejo fazer uma pergunta em anonimato pois não quero que outros membros saibam que realizei tal pergunta</td>
+    <td>Criar checkbox para marcação de resposta em anonimato</td>
+    <td>1</td>
+    <td rowspan="6">6</td>
+    <td rowspan="6">Vítor e Thalisson</td>
+  </tr>
+   <tr>
+    <td>Alterar o autor da mensagem na visualização da mensagem por outros usuários, exceto o moderador de sala e o próprio usuário</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>Mostrar indicador de resposta em anonimato para o autor da resposta e para o moderador</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>Criar testes para o checkbox de marcação de resposta em anonimato</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>Criar testes para a alteração da mensagem para outros usuários</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>Criar testes para o indicador de resposta em anonimato para o autor da resposta e para o moderado</td>
+    <td>1</td>
+  </tr>
 </table>
 
 </body>
