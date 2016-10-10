@@ -62,6 +62,15 @@ O total de pontos planejados para esta sprint é de __20 pontos__.
 A duração desta sprint é de 7 dias, começando no dia __01/10__ e terminando no dia __08/10__.
 
 ## _Burndown Chart_
-_Última atualização: 02/10_
+_Última atualização: 10/10_
 
 ![](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/images/burndown-sprint-0.png)
+
+## Retrospectiva da _Sprint_
+| Pontos Positivos | Pontos Negativos | Pontos de Melhoria |
+| :--------------: | :--------------: | :----------------: |
+| Pareamentos efetivos | Ausência de um dos membros | Não deixar pra última hora | 
+| Conclusão de todas as histórias | Incompatibilidade de horários dos pares | Mais respeito aos horários |
+| Rotatividade do conhecimento | Tamanho da _sprint_ | Mais foco nas reuniões |
+| | _Standup_ diário não tão efetivo | |
+| | Produtividade nas reuniões | |
