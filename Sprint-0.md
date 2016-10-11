@@ -80,7 +80,7 @@ _Última atualização: 10/10_
 
 ## 4. Métricas Coletadas
 
-As métricas coletadas nesta _sprint_ têm como objetivo manter a periodicidade definida no [plano de qualidade](), não objetivando, de fato, uma melhora na qualidade do código. O foco desta _sprint_, como supracitado, é resolver pendências técnicas da primeira, principalmente em relação à documentação do projeto.
+As métricas coletadas nesta _sprint_ têm como objetivo manter a periodicidade definida no [plano de qualidade](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Plano-de-Gerenciamento-de-Qualidade), não objetivando, de fato, uma melhora na qualidade do código. O foco desta _sprint_, como supracitado, é resolver pendências técnicas da primeira, principalmente em relação à documentação do projeto.
 
 Em relação as últimas métricas coletadas, o _score_ do GPA caiu de 3.84 para 3.82. A cobertura de testes subiu de 75% para 76% e o _score_ do _churn vs._ complexidade caiu de 91.13 para 84.55.
 
