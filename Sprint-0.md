@@ -1,3 +1,5 @@
+## 1. _Sprint Backlog_
+
 O foco desta sprint é a refatoração, isto é, a equipe pretende realizar melhorias em tudo que deixou a desejar na primeira parte do projeto. Abaixo se encontram as histórias desta sprint:
 
 <table>
@@ -61,12 +63,13 @@ O total de pontos planejados para esta sprint é de __20 pontos__.
 
 A duração desta sprint é de 7 dias, começando no dia __01/10__ e terminando no dia __08/10__.
 
-## _Burndown Chart_
+## 2. _Burndown Chart_
 _Última atualização: 10/10_
 
 ![](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/images/burndown-sprint-0.png)
 
-## Retrospectiva da _Sprint_
+## 3. Retrospectiva da _Sprint_
+
 | Pontos Positivos | Pontos Negativos | Pontos de Melhoria |
 | :--------------: | :--------------: | :----------------: |
 | Pareamentos efetivos | Ausência de um dos membros | Não deixar pra última hora | 
@@ -74,3 +77,19 @@ _Última atualização: 10/10_
 | Rotatividade do conhecimento | Tamanho da _sprint_ | Mais foco nas reuniões |
 | | _Standup_ diário não tão efetivo | |
 | | Produtividade nas reuniões | |
+
+## 4. Métricas Coletadas
+
+### 4.1. Cobertura de código e GPA
+
+![gpa-cov](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-0/sp0-cov.png)
+
+### 4.2. _Churn_ vs. Complexidade de Código
+
+![churn-vs](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-0/sp0-churn-vs-comp.png)
+
+### 4.3. Complexidade, código duplicado e _churn_
+
+![churn-vs](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-0/sp0-files-1.png)
+
+![churn-vs](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-0/sp0-files-1.png)
