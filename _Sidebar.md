@@ -10,7 +10,7 @@
 * __Sprints__
   * [Sprint 0](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Sprint-0)
   * [Sprint 1](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Sprint-1)
-* [__Quadro de conhecimento__](https://docs.google.com/spreadsheets/d/1p6zt8Wf8qFXx3OYUqzINwP-zrtbzGko3FPzJjhRUY6s/edit#gid=0)
+* [__Quadro de Conhecimento__](https://docs.google.com/spreadsheets/d/1p6zt8Wf8qFXx3OYUqzINwP-zrtbzGko3FPzJjhRUY6s/edit#gid=0)
 * [__Quadro  de Pareamento__](https://docs.google.com/spreadsheets/d/1p6zt8Wf8qFXx3OYUqzINwP-zrtbzGko3FPzJjhRUY6s/edit#gid=369084665)
 * [__Quadro de Presença__](https://docs.google.com/spreadsheets/d/1p6zt8Wf8qFXx3OYUqzINwP-zrtbzGko3FPzJjhRUY6s/edit#gid=711732297)
 * [__Quadro Kanban__](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Quadro-Kanban)
