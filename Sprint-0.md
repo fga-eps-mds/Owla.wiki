@@ -3,6 +3,7 @@
 O foco desta sprint é a refatoração, isto é, a equipe pretende realizar melhorias em tudo que deixou a desejar na primeira parte do projeto. Abaixo se encontram as histórias desta sprint:
 
 ### Papéis
+
 * _Product Owner_: Luan Guimarães
 * _Scrum Master_: Vitor Barbosa
 
