@@ -33,7 +33,7 @@
 | 14/09/2016 | 2.7 | Correções ortográficas | Matheus Joranhezon |
 | 14/09/2016 | 2.8 | Correções gerais | Matheus Joranhezon |
 | 21/09/2016 | 2.9 | Excluindo tópicos 06 e 07 e incorporando-os no corpo do texto | Matheus Richard |
-
+| 15/10/2016 | 3.0 | Alterando Representação de Arquitetura | Matheus Richard |
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -64,7 +64,7 @@ A estrutura do documento é:
 * Visão Lógica
 
 ### 2. Representação da Arquitetura
-No modelo arquitetural adotado pelo _framework_ _Rails_, no caso MVC (_Model-View-Controller_), existem três partes, ou camadas, que o compõem:
+O modelo arquitetural adotado pelo _framework_ _Rails_, ou seja, MVC, consiste em três partes ou camadas: _Model_, _View_ e _Controller_. Porém, para a utilização da tecnologia de _real time_, algumas outras camadas foram adicionadas e estão explicitadas a seguir.
 
 1. _MODEL_: Contém dados ou Informações sobre a aplicação, além do estado da mesma, juntamente com as regras do negócio, ou seja, representa os dados do sistema a partir de informações abstraídos do mundo real.;
 
@@ -72,9 +72,15 @@ No modelo arquitetural adotado pelo _framework_ _Rails_, no caso MVC (_Model-Vie
 
 3. _CONTROLLER_: Realiza operações ou manipulações nos dados/informações interagindo com a _Model_ e interpretando os eventos realizados na _View_. Dessa maneira, essa camada é responsável por fazer a interação entre o usuário e o sistema.
 	
+4. _RACK_: Interface para o desenvolvimento de aplicações _Web_, controlando as requisições e respostas HTTP. Por um lado, mantêm a conexão entre o _browser_ e as _controllers_ normalmente, através do padrão requisição/resposta HTTP. Por outro lado, abre e mantêm uma conexão persistente com o servidor, para cada instância da aplicação que necessita de atuar em _real time_.
+
+5. _REDIS_: Estrutura de armazenamento de dados _open source_ utilizada como banco de dados, cache e/ou organizador de fluxo de mensagens. Atua aqui como banco de dados à nível de memória, guardando as informações mais voláteis (perguntas e respostas em tempo real), enviando pacotes de dados, de tempos em tempos, para a gravação persistente.
+
+6. _ACTION CABLE_: 
 
 
 [[images/railsmvc.png]]
+
 
 
 ### 3. Metas e Restrições de Arquitetura
