@@ -76,7 +76,7 @@ O modelo arquitetural adotado pelo _framework_ _Rails_, ou seja, MVC, consiste e
 
 5. _REDIS_: Estrutura de armazenamento de dados _open source_ utilizada como banco de dados, cache e/ou organizador de fluxo de mensagens. Atua aqui como banco de dados à nível de memória, guardando as informações mais voláteis (perguntas e respostas em tempo real), enviando pacotes de dados, de tempos em tempos, para a gravação persistente.
 
-6. _ACTION CABLE_: 
+6. _ACTION CABLE CHANNEL_: É o canal onde ocorre a comunicação persistente, que liga o servidor ao usuário utilizando-se do _Rack_ e _Redis_.
 
 
 [[images/railsmvc.png]]
