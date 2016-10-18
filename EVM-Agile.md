@@ -14,7 +14,7 @@
   <tr>
     <td align="center"><strong>BAC</strong></td>
     <td align="center">Orçamento disponível para a segunda <i>release</i></td>
-    <td align="center"></td>
+    <td align="center">R$ 20.332,52</td>
   </tr>
   <tr>
     <td align="center"><strong>L</strong></td>
