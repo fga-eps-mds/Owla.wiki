@@ -28,6 +28,8 @@ A duração desta sprint é de 7 dias, começando no dia __08/10__ e terminando 
 
 ## 2. _Burndown Chart_
 
+![burndown-sprint-1](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/burndown-sprint-1.png)
+
 ## 3. Retrospectiva da _Sprint_
 
 | Pontos Positivos | Pontos Negativos | Pontos de Melhoria |
