@@ -102,3 +102,7 @@ Em relação as últimas métricas coletadas, o _score_ do GPA caiu de 3.84 para
 ![churn-vs](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-0/sp0-files-1.png)
 ![churn-vs](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-0/sp0-files-2.png)
 ![churn-vs](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-0/sp0-files-3.png)
+
+## 5. Quadro de Conhecimento
+
+![conhecimento-sprint-0](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/quadro-conhecimento-sprint-0.png)
