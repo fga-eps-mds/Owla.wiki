@@ -10,6 +10,10 @@
 ![sprint-back-1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sp2-backlog-1.png)
 ![sprint-back-2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sp2-backlog-2.png)
 
+O total de pontos planejados para esta sprint é de __38 pontos__.
+
+A duração desta sprint é de 7 dias, começando no dia __15/10__ e terminando no dia __22/10__.
+
 ### 1.3. Observações
 
 De acordo com os pontos de melhoria apontados na [sprint passada](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Sprint-1#3-retrospectiva-da-sprint), foram feitas as seguintes mudanças para esta _sprint_:
