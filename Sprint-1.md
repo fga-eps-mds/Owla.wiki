@@ -184,3 +184,20 @@ table, th, td {
 </body>
 </html>
 
+## 2. _Burndown Chart_
+
+## 3. Retrospectiva da _Sprint_
+
+| Pontos Positivos | Pontos Negativos | Pontos de Melhoria |
+| :--------------: | :--------------: | :----------------: |
+| Produtividade da equipe | Gerenciamento do tempo | Melhor divisão dos pontos das tasks | 
+| Disposição da equipe | Nova política de _standups_ | Melhorar política de _standups_ |
+| | Atrasos | Melhor divisão das tarefas para a equipe |
+
+## 4. Métricas Coletadas
+
+## 5. Quadro de Conhecimento
+
+![conhecimento-sprint-1](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/quadro-conhecimento-sprint-1.png)
+
+
