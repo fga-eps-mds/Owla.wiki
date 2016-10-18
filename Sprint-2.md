@@ -1,1 +1,33 @@
-# Sprint 2
+## 1. Descrição da _Sprint_
+
+### 1.1. Papéis
+
+* _Product Owner_: Vítor Barbosa
+* _Scrum Master_: Luan Guimarães
+
+### 1.2. _Sprint Backlog_
+
+![sprint-back-1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sp2-backlog-1.png)
+![sprint-back-2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sp2-backlog-2.png)
+
+### 1.3. Observações
+
+De acordo com os pontos de melhoria apontados na [sprint passada](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Sprint-1#3-retrospectiva-da-sprint), foram feitas as seguintes mudanças para esta _sprint_:
+
+* __Nova política de *standups*__: A partir desta sprint, os _standups_ ocorrerão todos os dias, exceto sexta-feira e domingo, por causa da disponibilidade dos integrantes em se reunir presencialmente.
+
+* __Melhor divisão dos pontos das tarefas__: na sprint passada, foi notado pela equipe que algumas tarefas estavam simples demais para serem pontuadas, além de que estava sendo feita a separação de tarefas de criação de funcionalidades e tarefas de testes destas funcionalidades, o que não condizia com o conceito de funcionalidade pronta, proposto pela equipe, que diz que uma funcionalidade pronta tem estar codificada e testada. 
+
+## 2. _Burndown Chart_
+
+_Última atualização: 18/10_
+
+![burndown-sprint-2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/burndown-sprint-2.png)
+
+## 3. Retrospectiva da _Sprint_
+
+## 4. Métricas Coletadas
+
+## 5. Quadro de Conhecimento
+
+
