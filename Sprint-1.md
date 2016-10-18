@@ -16,6 +16,10 @@ Essa sprint tem como o foco:
 ![sp1-backlog-1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sp1-backlog-1.png)
 ![sp1-backlog-2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sp1-backlog-2.png)
 
+O total de pontos planejados para esta sprint é de __39 pontos__.
+
+A duração desta sprint é de 7 dias, começando no dia __08/10__ e terminando no dia __15/10__.
+
 ### 1.3. Observações
 
 * __Mudança no valor de um ponto__: um ponto para a equipe agora significa realizar um CRUD básico sem as views		
