@@ -1,11 +1,13 @@
-## 1. _Sprint Backlog_
+## 1. Descrição da _Sprint_
 
 O foco desta sprint é a refatoração, isto é, a equipe pretende realizar melhorias em tudo que deixou a desejar na primeira parte do projeto. Abaixo se encontram as histórias desta sprint:
 
-### Papéis
+### 1.1. Papéis
 
 * _Product Owner_: Luan Guimarães
 * _Scrum Master_: Vitor Barbosa
+
+### 1.2. _Sprint Backlog_
 
 <table>
   <tr>
