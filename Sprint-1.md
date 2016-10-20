@@ -40,6 +40,22 @@ A duração desta sprint é de 7 dias, começando no dia __08/10__ e terminando 
 
 ## 4. Métricas Coletadas
 
+
+### 4.1. Cobertura de código e GPA
+
+![gpa-cov](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-1/gpa-sprint-1.png)
+
+### 4.2. _Churn_ vs. Complexidade de Código
+
+![churn-vs](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-1/churn-vs-complexity-sprint-1.png)
+
+### 4.3. Complexidade, código duplicado e _churn_
+
+![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-1/general-sprint-1.png)
+![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-1/general-2-sprint-1.png)
+![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-1/general-3-sprint-1.png)
+![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-1/general-4-sprint-1.png)
+
 ## 5. Quadro de Conhecimento
 
 ![conhecimento-sprint-1](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/quadro-conhecimento-sprint-1.png)
