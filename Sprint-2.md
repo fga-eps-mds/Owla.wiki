@@ -30,6 +30,12 @@ _Última atualização: 18/10_
 
 ## 3. Retrospectiva da _Sprint_
 
+| Pontos Positivos | Pontos Negativos | Pontos de Melhoria |
+| :--------------: | :--------------: | :----------------: |
+| Pareamentos físicos mais frequentes | Política de desenvolvimento imatura | Desenvolver cada funcionalidade com seu teste |
+| | Pareamento MDS/MDS não foi efetivo | Evitar ao máximo pareamento MDS-MDS |
+| | _Stand ups_ não efetivos | Desenvolvimento de uma nova política de _stand ups_ |
+
 ## 4. Métricas Coletadas
 
 ## 5. Quadro de Conhecimento
