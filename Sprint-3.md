@@ -1,5 +1,12 @@
 ## 1. Descrição da _Sprint_
 
+Sendo esta a primeira _sprint_ do projeto com duração prolongada (duas semanas), o foco será dado tanto em implementar mais funcionalidades à aplicação quanto melhorar as funcionalidades já implementadas nas _sprints_ anteriores. Pontanto, ficará a cargo de todos os membros da equipe realizar duas atividades (em paralelo com as histórias alocadas para cada dupla): 
+
+* Implementar testes incompletos e melhorar qualidade dos testes já escritos, com o objetivo de levar a cobertura de testes a 90%
+* Mapear e corrigir _bugs_ do sistema de atualização em tempo real
+
+Juntamente com a implementação e melhora de testes, haverá um foco em melhorar a qualidade do código já produzido. Para isso, haverão esforços de refatoração em todo o código com o objetivo de melhorar o valor das métricas coletadas durante o projeto. 
+
 ### 1.1. Papéis
 
 * _Product Owner_: Victor Navarro
