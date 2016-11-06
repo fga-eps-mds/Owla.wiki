@@ -38,6 +38,24 @@ _Última atualização: 18/10_
 
 ## 4. Métricas Coletadas
 
+### 4.1. Cobertura de código e GPA
+
+![gpa-cov](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-2/gpa.png)
+
+### 4.2. _Churn_ vs Complexidade de Código
+
+![churn-vs](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-2/churn_complexity.png)
+
+### 4.3. Complexidade, código duplicado e _churn_
+
+![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-2/all-1.png)
+![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-2/all-2.png)
+![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-2/all-3.png)
+![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-2/all-4.png)
+![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-2/all-5.png)
+![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-2/all-6.png)
+![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-2/all-7.png)
+
 ## 5. Quadro de Conhecimento
 
-
+![conhecimento-sprint-1](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/quadro-conhecimento-sprint-1.png)
