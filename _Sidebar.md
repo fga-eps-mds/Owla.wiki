@@ -8,7 +8,7 @@
 * [__EVM Agile__](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/EVM-Agile)
 * [__Product Backlog__](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Product-Backlog)
 
-* [__Adaptações da Metodologia__](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Adaptacoes)
+* [__Adaptações da Metodologia__](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Adaptações-da-Metodologia)
 
 **_Sprints_**
 
