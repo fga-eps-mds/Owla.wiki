@@ -16,7 +16,7 @@
  * [Planejamento](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Planejamento-Sprint-0)
  * [Resultados](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Sprint-0-Resultados)   
 * **_Sprint_ 1**
- * [Planejamento](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Sprint-1)
+ * [Planejamento](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Planejamento-Sprint-1)
  * [Resultados](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Sprint-1-Resultados)   
 * **_Sprint_ 2**
  * [Planejamento](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Sprint-2)   
