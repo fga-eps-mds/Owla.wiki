@@ -18,9 +18,9 @@
 
 ------
 
-### 1. Relato da _Sprint_
+## 1. Relato da _Sprint_
 
-### 2. Fechamento da _Sprint_
+## 2. Fechamento da _Sprint_
 
 |Histórias|Tarefa|Status|
 | ---- | :----: |:----: |
