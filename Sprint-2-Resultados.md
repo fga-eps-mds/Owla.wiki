@@ -52,7 +52,7 @@ th, td {
   </tr>
 
    <tr>
-    <td>criar dropdown na pergunta e resposta com opção de banir membro</td>
+    <td>Criar dropdown na pergunta e resposta com opção de banir membro</td>
   </tr>
 
  <tr>
