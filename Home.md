@@ -24,3 +24,9 @@ O Owla (lê-se 'aula') é um projeto criado por estudantes do curso de Engenhari
 | Luan Guimarães Lacerda | livreluan@gmail.com | [luanguimaraesla](https://github.com/luanguimaraesla) |
 | Vítor Barbosa de Araujo | vitornga15@gmail.com | [vitorbaraujo](https://github.com/vitorbaraujo) |
 | Victor Matias Navarro | victor.matias.navarro@gmail.com | [matias310396](https://github.com/matias310396) |
+
+##Repositório de Trabalho
+
+De acordo com o [plano de GCS](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software), o desenvolvimento da aplicação ocorrerá em um _fork_, sendo que a cada _release_, o conteúdo do _fork_ será repassado neste repositório.
+
+* [Fork](https://github.com/crabsolutions/2016.2-Owla)
