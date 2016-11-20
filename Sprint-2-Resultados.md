@@ -14,7 +14,15 @@
 
 ------
 
+### 1. Fechamento da _Sprint_
 
+|Histórias|Status|
+|[US2.1]||
+|||
+|||
+
+**Pontos Planejados:** 34
+**Pontos Concluídos:** 34
 ## 2. _Burndown Chart_
 
 _Última atualização: 18/10_
