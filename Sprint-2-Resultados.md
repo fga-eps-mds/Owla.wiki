@@ -25,6 +25,7 @@
 |||
 
 **Pontos Planejados:** 38
+
 **Pontos Concluídos:** 38
 
 
