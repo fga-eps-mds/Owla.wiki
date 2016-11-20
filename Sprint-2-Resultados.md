@@ -1,6 +1,7 @@
 ------
 
 [1. Relato da _Sprint_](#1-relato-da-sprint)
+
 [2. Fechamento da _Sprint_](#1-fechamento-da-sprint)
 
 [3. _Burndown_](#2-burndown)
