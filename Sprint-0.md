@@ -1,110 +1,34 @@
-## 1. Descrição da _Sprint_
+## 1. Planejamento da Sprint 0
 
-O foco desta sprint é a refatoração, isto é, a equipe pretende realizar melhorias em tudo que deixou a desejar na primeira parte do projeto. Abaixo se encontram as histórias desta sprint:
+### 1.1. Objetivo
+O foco desta sprint é realizar melhorias no código e na documentação do projeto.
 
-### 1.1. Papéis
+### 1.2. Papéis
 
-* _Product Owner_: Luan Guimarães
-* _Scrum Master_: Vitor Barbosa
+* __Product Owner__: Luan Guimarães
+* __Scrum Master__: Vitor Barbosa
 
-### 1.2. _Sprint Backlog_
+### 1.3. Tamanho da sprint
 
-<table>
-  <tr>
-    <th>Histórias Técnicas</th>
-    <th>Membros Alocados</th>
-    <th>Pontos</th>
-  </tr>
-  <tr>
-    <td><strong>[TUS01]</strong> Refatorar Plano de Custos e Relatório de Custos</td>
-    <td>- Lucas<br>- Vítor</td>
-    <td align="center">2</td>
-  </tr>
-  <tr>
-    <td><strong>[TUS02]</strong> Refatorar Plano de Qualidade e Relatório de Extração das Métricas</td>
-    <td>- Lucas<br>- Vítor</td>
-    <td align="center">2</td>
-  </tr>
-  <tr>
-    <td><strong>[TUS03]</strong> Refatorar Plano de Aquisições</td>
-    <td>- Álax<br>- Victor</td>
-    <td align="center">1</td>
-  </tr>
-  <tr>
-    <td><strong>[TUS04]</strong> Refatorar Plano de Tempo</td>
-    <td>- Álax<br>- Victor</td>
-    <td align="center">1</td>
-  </tr>
-  <tr>
-    <td><strong>[TUS05]</strong> Refatorar Diagrama de Casos de Uso</td>
-    <td>- Thalisson<br>- M. Joranhezon</td>
-    <td align="center">2</td>
-  </tr>
-  <tr>
-    <td><strong>[TUS06]</strong> Avaliar coerência dos relacionamentos explícitos no Diagrama de Classes com o código produzido na Release 1</td>
-    <td>- Lucas<br>- Vítor</td>
-    <td align="center">1</td>
-  </tr>
-  <tr>
-    <td><strong>[TUS07]</strong> Adicionar testes relacionados à exclusão de entidades</td>
-    <td>- Jéssica<br>- M. Bernardo</td>
-    <td align="center">1</td>
-  </tr>
-  <tr>
-    <td><strong>[TUS08]</strong> Adaptar entidades do sistema com o mecanismo de atualização em tempo real</td>
-    <td>- Luan<br>- M. Richard</td>
-    <td align="center">8</td>
-  </tr>
-  <tr>
-    <td><strong>[TUS09]</strong> Refatorar matriz de rastreabilidades de requisitos</td>
-    <td>- Jéssica<br>- M. Bernardo</td>
-    <td align="center">2</td>
-  </tr>
-  <tr>
-    <td align="center" colspan="2"><strong>TOTAL</strong></td>
-    <td align="center"><strong>20</strong></td>
-  </tr>
-</table>
+* __Data de início__: 01/10
+* __Data de término__: 08/10
+* __Duração__: 7 dias
 
-O total de pontos planejados para esta sprint é de __20 pontos__.
+### 1.4. Sprint Backlog
 
-A duração desta sprint é de 7 dias, começando no dia __01/10__ e terminando no dia __08/10__.
+A _milestone_ correspondente a esta sprint se encontra [aqui](https://github.com/fga-gpp-mds/2016.2-Owla/milestone/1).
 
-## 2. _Burndown Chart_
-_Última atualização: 10/10_
+_Observação_: Os membros alocados e a pontuação da história se encontram na issue correspondente à mesma.
 
-![](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/images/burndown-sprint-0.png)
+* __Histórias Técnicas__
+  * [__[TUS01]__ Refatorar Plano de Custos e Relatório de Custos](https://github.com/fga-gpp-mds/2016.2-Owla/issues/30)
+  * [__[TUS02]__ Refatorar Plano de Qualidade e Relatório de Extração das Métricas](https://github.com/fga-gpp-mds/2016.2-Owla/issues/31)
+  * [__[TUS03]__ Refatorar Plano de Aquisições](https://github.com/fga-gpp-mds/2016.2-Owla/issues/32)
+  * [__[TUS04]__ Refatorar Plano de Tempo](https://github.com/fga-gpp-mds/2016.2-Owla/issues/33)
+  * [__[TUS05]__ Refatorar Diagrama de Casos de Uso](https://github.com/fga-gpp-mds/2016.2-Owla/issues/34)
+  * [__[TUS06]__ Avaliar coerência dos relacionamentos explícitos no Diagrama de Classes com o código produzido na Release 1](https://github.com/fga-gpp-mds/2016.2-Owla/issues/35)
+  * [__[TUS07]__ Adicionar testes relacionados à exclusão de entidades](https://github.com/fga-gpp-mds/2016.2-Owla/issues/36)
+  * [__[TUS08]__ Adaptar entidades do sistema com o mecanismo de atualização em tempo real](https://github.com/fga-gpp-mds/2016.2-Owla/issues/37)
+  * [__[TUS09]__ Refatorar matriz de rastreabilidades de requisitos](https://github.com/fga-gpp-mds/2016.2-Owla/issues/38)
 
-## 3. Retrospectiva da _Sprint_
-
-| Pontos Positivos | Pontos Negativos | Pontos de Melhoria |
-| :--------------: | :--------------: | :----------------: |
-| Pareamentos efetivos | Ausência de um dos membros | Não deixar pra última hora | 
-| Conclusão de todas as histórias | Incompatibilidade de horários dos pares | Mais respeito aos horários |
-| Rotatividade do conhecimento | Tamanho da _sprint_ | Mais foco nas reuniões |
-| | _Standup_ diário não tão efetivo | |
-| | Produtividade nas reuniões | |
-
-## 4. Métricas Coletadas
-
-As métricas coletadas nesta _sprint_ têm como objetivo manter a periodicidade definida no [plano de qualidade](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Plano-de-Gerenciamento-de-Qualidade), não objetivando, de fato, uma melhora na qualidade do código. O foco desta _sprint_, como supracitado, é resolver pendências técnicas da primeira, principalmente em relação à documentação do projeto.
-
-Em relação as últimas métricas coletadas, o _score_ do GPA caiu de 3.84 para 3.82. A cobertura de testes subiu de 75% para 76% e o _score_ do _churn vs._ complexidade caiu de 91.13 para 84.55.
-
-### 4.1. Cobertura de código e GPA
-
-![gpa-cov](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-0/sp0-cov.png)
-
-### 4.2. _Churn_ vs. Complexidade de Código
-
-![churn-vs](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-0/sp0-churn-vs-comp.png)
-
-### 4.3. Complexidade, código duplicado e _churn_
-
-![churn-vs](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-0/sp0-files-1.png)
-![churn-vs](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-0/sp0-files-2.png)
-![churn-vs](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-0/sp0-files-3.png)
-
-## 5. Quadro de Conhecimento
-
-![conhecimento-sprint-0](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/quadro-conhecimento-sprint-0.png)
+__Pontos planejados__: 20 pontos
