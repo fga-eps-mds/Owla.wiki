@@ -21,7 +21,7 @@
 ## 1. Relato da _Sprint_
 
 ## 2. Fechamento da _Sprint_
-<!DOCTYPE html>
+
 <html>
 <head>
 <style>
@@ -37,7 +37,7 @@ th, td {
 </head>
 <body>
 
-<h3>Cell that spans two rows:</h3>
+
 <table style="width:100%">
   <tr>
     <th>História</th>
