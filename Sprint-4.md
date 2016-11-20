@@ -31,12 +31,3 @@ A duração desta sprint é de 14 dias, começando no dia __06/10__ e terminando
 * __Pareamento flexível__: foi definido que os pareamentos dessa sprint serão abertos, isto é, os membros poderão se comunicar e decidir trabalhar em determinada _feature_ sem necessariamente estarem alocados para ela. Logicamente, haverá um trabalho de supervisão do membro que possui um nível técnico maior na tecnologia utilizada para construção ou evolução da funcionalidade. Esta abordagem foi adotada tendo em vista a grande demanda por conhecimento em áreas específicas do desenvolvimento, como Ajax, Javascript e web sockets, por parte de toda a equipe sendo que o prazo final da disciplina não daria a oportunidade de algumas pessoas terem contato com tais recursos.
 
 * __Issues paralelas__: já havia sido adotado um sistema de issues paralelas no repositório oficial da Organização do time. Nesse sistema, issues sobre bugs e melhorias são criadas a qualquer momento e por qualquer pessoa, assim como os membros podem auto assinar ou marcar outro para trabalhar na _issue_. Há um controle de prioridades dessas _issues_ através de tags do próprio Github, como por exemplo, "bug", "critical" ou "layout". A utilização desse sistema será intensificada durante essa _sprint_. Essa estratégia foi adotada em frente a demanda por agilidade na correção de bugs, melhoria do layout e aplicação de técnicas de DevOps necessárias para agilizar os processos dentro do time tendo em vista a aproximação do prazo de entrega. Essas issues podem ser visualizadas [aqui](https://github.com/crabsolutions/2016.2-Owla/issues).
-
-## 2. _Burndown Chart_
-
-## 3. Retrospectiva da _Sprint_
-
-## 4. Métricas Coletadas
-
-## 5. Quadro de Conhecimento
-
