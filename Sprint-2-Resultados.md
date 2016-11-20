@@ -21,7 +21,64 @@
 ## 1. Relato da _Sprint_
 
 ## 2. Fechamento da _Sprint_
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+th, td {
+    padding: 5px;
+    text-align: left;
+}
+</style>
+</head>
+<body>
 
+<h2>Cell that spans two rows:</h2>
+<table style="width:100%">
+  <tr>
+    <th>História</th>
+    <th>Tarefa</th>
+  </tr>
+ 
+ <tr>
+     <th rowspan="5">[US2.1]</th>
+  </tr>
+  <tr>
+    <td>Criar método para banir membro</td>
+  </tr>
+
+   <tr>
+    <td>criar dropdown na pergunta e resposta com opção de banir membro</td>
+  </tr>
+
+ <tr>
+    <td>Criar lista de membros banidos da sala</td>
+  </tr>
+
+  <tr>
+    <td>Criar opção de reintegrar o membro na sala na lista de membros banidos para cada usuário</td>
+  </tr>
+
+ <th rowspan="5">[US3.1]</th>
+  </tr>
+  <tr>
+    <td>Criar botão de favoritar pergunta</td>
+  </tr>
+
+   <tr>
+    <td>Adaptar método para atualizar a lista de perguntas quando o usuário atualizar a página</td>
+  </tr>
+
+
+
+</table>
+
+</body>
+</html>
 
 
 **Pontos Planejados:** 38
