@@ -37,6 +37,109 @@ th, td {
 </head>
 <body>
 
+<h3>Cell that spans two rows:</h3>
+<table style="width:100%">
+  <tr>
+    <th>História</th>
+    <th>Tarefa</th>
+  </tr>
+ 
+ <tr>
+     <th rowspan="5">[US2.1]</th>
+  </tr>
+  <tr>
+    <td>Criar método para banir membro</td>
+  </tr>
+
+   <tr>
+    <td>criar dropdown na pergunta e resposta com opção de banir membro</td>
+  </tr>
+
+ <tr>
+    <td>Criar lista de membros banidos da sala</td>
+  </tr>
+
+  <tr>
+    <td>Criar opção de reintegrar o membro na sala na lista de membros banidos para cada usuário</td>
+  </tr>
+
+ <th rowspan="3">[US3.1]</th>
+  </tr>
+  <tr>
+    <td>Criar botão de favoritar pergunta</td>
+  </tr>
+
+   <tr>
+    <td>Adaptar método para atualizar a lista de perguntas quando o usuário atualizar a página</td>
+  </tr>
+
+<th rowspan="2">[US5.1]</th>
+  </tr>
+  <tr>
+    <td>Criar opção para criação de marcadores em uma pergunta</td>
+  </tr>
+
+<th rowspan="2">[US5.2]</th>
+  </tr>
+  <tr>
+    <td>Criar opção para edição de marcadores</td>
+  </tr>
+
+<th rowspan="2">[US5.3]</th>
+  </tr>
+  <tr>
+    <td>Criar permissão de edição e remoção para o moderador de sala</td>
+  </tr>
+
+ <th rowspan="2">[US5.4]</th>
+  </tr>
+  <tr>
+    <td>Criar opção para remoção de um marcador na lista de marcadores</td>
+  </tr>
+
+ <th rowspan="3">[US8.1]</th>
+  </tr>
+  <tr>
+    <td>Criar opção de denunciar pergunta</td>
+  </tr>
+<tr>
+    <td>Restringir unicidade de denúncia por usuário em uma pergunta</td>
+  </tr>
+
+ <th rowspan="3">[US8.2]</th>
+  </tr>
+  <tr>
+    <td>Criar opção de denunciar resposta</td>
+  </tr>
+<tr>
+    <td>Restringir unicidade de denúncia por usuário em uma resposta</td>
+  </tr>
+
+<th rowspan="2">[TS10.1]</th>
+  </tr>
+  <tr>
+    <td>Configurar ambiente dos membros com o novo banco de dados</td>
+  </tr>
+
+<th rowspan="4">[TS10.2]</th>
+  </tr>
+  <tr>
+    <td>Transferir formulário de criação das perguntas para a show do tópico</td>
+  </tr>
+
+ <tr>
+    <td>Refatorar código do websocket</td>
+  </tr>
+
+ <tr>
+    <td>Editar resposta e pergunta em tempo real</td>
+  </tr>
+
+</table>
+
+</body>
+</html>
+
 <h2>Cell that spans two rows:</h2>
 <table style="width:100%">
   <tr>
