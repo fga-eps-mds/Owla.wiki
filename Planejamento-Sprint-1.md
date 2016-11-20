@@ -25,7 +25,7 @@ Essa sprint tem como foco:
 
 ### 4. Sprint Backlog
 
-A _milestone_ correspondente a esta sprint se encontra [aqui](https://github.com/fga-gpp-mds/2016.2-Owla/milestone/1).
+A _milestone_ correspondente a esta sprint se encontra [aqui](https://github.com/fga-gpp-mds/2016.2-Owla/milestone/2).
 
 _Observação_: Os membros alocados e a pontuação da tarefa se encontram na issue correspondente à mesma.
 
