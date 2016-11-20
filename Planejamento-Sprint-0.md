@@ -1,20 +1,18 @@
-## 1. Planejamento da Sprint 0
-
-### 1.1. Objetivo
+### 1. Objetivo
 O foco desta sprint é realizar melhorias no código e na documentação do projeto.
 
-### 1.2. Papéis
+### 2. Papéis
 
 * __Product Owner__: Luan Guimarães
 * __Scrum Master__: Vitor Barbosa
 
-### 1.3. Tamanho da sprint
+### 3. Tamanho da sprint
 
 * __Data de início__: 01/10
 * __Data de término__: 08/10
 * __Duração__: 7 dias
 
-### 1.4. Sprint Backlog
+### 4. Sprint Backlog
 
 A _milestone_ correspondente a esta sprint se encontra [aqui](https://github.com/fga-gpp-mds/2016.2-Owla/milestone/1).
 
