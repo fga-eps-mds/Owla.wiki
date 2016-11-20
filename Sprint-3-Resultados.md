@@ -6,6 +6,15 @@ _Última atualização: 01/11_
 
 ## 2. Retrospectiva da _Sprint_
 
+| Pontos Positivos | Pontos Negativos | Pontos de Melhoria |
+| :--------------: | :---------------: | :----------------: |
+| TDD efetivo nas funcionalidades | Pareamentos físicos não frequentes | Situação extraordinária, não necessita de melhora |
+| Regularidade dos standups (terças e quintas) | Perda da reunião presencial mais importante da semana devido ao ENEM | Situação extraordinária, não necessita de melhoria |
+| | Falta de pontualidade da equipe com as reuniões | Se ocorrer de o membro se ausentar, avisar com antecedência |
+| | Atraso no fechamento das histórias | Maior planejamento das atividades por parte dos pares |
+
+
+
 ## 3. Métricas Coletadas
 
 ## 4. Quadro de Conhecimento
