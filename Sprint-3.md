@@ -25,16 +25,3 @@ A duração desta sprint é de 14 dias, começando no dia __22/10__ e terminando
 
 * __Pareamento com três integrantes__: o número de funcionalidades definidas para esta _sprint_ não foi igual ao número de duplas do projeto (5 duplas). Isto se deu pelo fato de que as próximas funcionalidades a serem implementadas (e que se encontram no [product backlog](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Product-Backlog)) precisarão que as funcionalidades desta _sprint_ estejam em funcionamento. Com isso, duas funcionalidades desta _sprint_ foram alocadas para três membros.
 
-## 2. _Burndown Chart_
-
-_Última atualização: 01/11_
-
-![burndown-sp3](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/burndown-sp3.png)
-
-## 3. Retrospectiva da _Sprint_
-
-## 4. Métricas Coletadas
-
-## 5. Quadro de Conhecimento
-
-
