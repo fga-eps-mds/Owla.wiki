@@ -13,3 +13,11 @@
 [6. Métricas](#6-métricas)
 
 ------
+
+
+## 2. _Burndown Chart_
+
+_Última atualização: 18/10_
+
+![burndown-sprint-2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/burndown-sprint-2.png)
+
