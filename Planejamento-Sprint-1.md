@@ -88,5 +88,5 @@ __Pontos planejados__: 39 pontos
 * __Mudança no valor de um ponto__: nesta sprint, um ponto para a equipe significa realizar um CRUD básico sem as views		
 * __Mudança na construção das issues__: nesta sprint cada issue estará relacionada a uma tarefa 
 * __Mudança na construção do burndown__: nesta sprint o burndown é relativo a tarefas, e não a histórias		
-* __Nova política de standups__: os standup ocorrerão às terças, quartas e quintas somente, pelo fato da disponibilidade dos membros ser reduzida
+* __Nova política de standups__: os standups ocorrerão às terças, quartas e quintas somente, pelo fato da disponibilidade dos membros ser reduzida
 
