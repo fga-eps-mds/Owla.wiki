@@ -45,7 +45,7 @@ th, td {
   </tr>
  
  <tr>
-     <th rowspan="5">[US2.1](https://github.com/fga-gpp-mds/2016.2-Owla/issues/6)</th>
+     <th rowspan="5">[US2.1]</th> (https://github.com/fga-gpp-mds/2016.2-Owla/issues/6)
   </tr>
   <tr>
     <td>Criar método para banir membro</td>
