@@ -1,16 +1,22 @@
 ### 1. Objetivo
 O foco desta sprint é realizar melhorias no código e na documentação do projeto.
 
+---------
+
 ### 2. Papéis
 
 * __Product Owner__: Luan Guimarães
 * __Scrum Master__: Vitor Barbosa
+
+---------
 
 ### 3. Tamanho da sprint
 
 * __Data de início__: 01/10
 * __Data de término__: 08/10
 * __Duração__: 7 dias
+
+---------
 
 ### 4. Sprint Backlog
 
