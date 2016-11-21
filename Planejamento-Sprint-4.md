@@ -53,8 +53,6 @@ _Observação_: Os membros alocados e a pontuação de cada história se encontr
     * [__[US7.4]__ Eu, como membro de uma sala, desejo responder no feed da página de um slide para sanar determinada dúvida](https://github.com/fga-gpp-mds/2016.2-Owla/issues/108)
     * [__[US7.5]__ Eu, como moderador de uma sala, desejo visualizar as perguntas e respostas mais favoritadas primeiro em cada página da apresentação com o objetivo de sanar as dúvidas mais relevantes](https://github.com/fga-gpp-mds/2016.2-Owla/issues/110)
 
-O total de pontos planejados para esta sprint é de __60 pontos__.
-
 ---------
 
 ### 5. Pontuação da sprint
