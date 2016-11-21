@@ -243,9 +243,13 @@ th, td {
 
 ![gpa-cov](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-1/gpa.png)
 
+De acordo com o [plano de qualidade](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Plano-de-Gerenciamento-de-Qualidade), um resultado de GPA acima de 3 é aceitável. Portanto, temos um bom resultado nesta _sprint_.
+
 #### 6.2. _Churn_ vs. Complexidade de Código
 
 ![churn-vs](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-1/churn-complexity.png)
+
+De acordo com o [plano de qualidade](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Plano-de-Gerenciamento-de-Qualidade), um _score_ acima de 70 é aceitável. Portanto, temos um bom resultado nesta _sprint_.
 
 #### 6.3. Complexidade, código duplicado e _churn_
 
