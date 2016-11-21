@@ -17,7 +17,6 @@ th, td {
 </head>
 <body>
 
-<h2>Refatoração da Release 1</h2>
 <table style="width:100%">
   <tr>
     <th>Histórias</th>
