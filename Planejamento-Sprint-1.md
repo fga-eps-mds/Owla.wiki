@@ -78,11 +78,17 @@ _Observação_: Os membros alocados e a pontuação da tarefa se encontram na is
     * [__[T11.1]__ Configurar integrações com o Github, Travis e CodeClimate](https://github.com/fga-gpp-mds/2016.2-Owla/issues/44)
     * [__[T11.2]__ Criar canais de discussão](https://github.com/fga-gpp-mds/2016.2-Owla/issues/45)
 
-__Pontos planejados__: 39 pontos
+---------
+
+### 5. Pontuação da sprint
+
+* __Pontos adicionados__: 0 pontos
+* __Pontos planejados__: 39 pontos
+* __Pontuação total__: 39 pontos
 
 ---------
 
-### 5. Observações da sprint
+### 6. Observações da sprint
 
 * __Mudança na pontuação das funcionalidades__: nesta sprint serão pontuadas as tarefas de cada história, ao invés da história em si
 * __Mudança no valor de um ponto__: nesta sprint, um ponto para a equipe significa realizar um CRUD básico sem as views		
