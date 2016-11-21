@@ -177,9 +177,13 @@ th, td {
 
 ![gpa-cov](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-2/gpa.png)
 
+De acordo com o [plano de qualidade](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Plano-de-Gerenciamento-de-Qualidade), um resultado de GPA acima de 3 é aceitável. Portanto, temos um bom resultado na terceira _sprint_.
+
 #### 6.2. _Churn_ vs Complexidade de Código
 
 ![churn-vs](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-2/churn-complexity.png)
+
+De acordo com o [plano de qualidade](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Plano-de-Gerenciamento-de-Qualidade), um índice acima de 70 é aceitável. Portanto, temos um bom resultado na terceira _sprint_.
 
 #### 6.3. Complexidade, código duplicado e _churn_
 
@@ -188,10 +192,13 @@ th, td {
 ![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-2/general-metrics-3.png)
 ![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-2/general-metrics-4.png)
 
+- Complexity: Mantendo o desempenho das _sprints_ anteriores, tem-se um bom desempenho aqui com a maioria dos arquivos com índice abaixo de 25.
+
+- Duplication: Mantendo o desempenho das _sprints_ anteriores, tem-se um bom desempenho aqui com a maioria dos arquivos com índice abaixo de 25.
+
 -------------------------
 
 ### 7. Quadro de Conhecimento
 
-![conhecimento-sprint-1](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/quadro-conhecimento-sprint-1.png)
 
 
