@@ -1,7 +1,10 @@
 
-## 1. Relato da _Sprint_
+### 1. Relato da _Sprint_
 
-## 2. Fechamento da _Sprint_
+
+-------------------------
+
+### 2. Fechamento da _Sprint_
 
 <html>
 <head>
@@ -144,16 +147,21 @@ th, td {
 
 **Pontos Concluídos:** 33
 
+-------------------------
 
-## 3. _Burndown Chart_
+### 3. _Burndown Chart_
 
 ![burndown-sprint-2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-2/burndown.png)
 
-## 4. _Velocity_
+-------------------------
+
+### 4. _Velocity_
 
 ![velocity-2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-2/velocity.png)
 
-## 5. Retrospectiva da _Sprint_
+-------------------------
+
+### 5. Retrospectiva da _Sprint_
 
 | Pontos Positivos | Pontos Negativos | Pontos de Melhoria |
 | :--------------: | :--------------: | :----------------: |
@@ -161,24 +169,28 @@ th, td {
 | | Pareamento MDS/MDS não foi efetivo | Evitar ao máximo pareamento MDS-MDS |
 | | _Stand ups_ não efetivos | Desenvolvimento de uma nova política de _stand ups_ |
 
-## 6. Métricas Coletadas
+-------------------------
 
-### 6.1. Cobertura de código e GPA
+### 6. Métricas Coletadas
+
+#### 6.1. Cobertura de código e GPA
 
 ![gpa-cov](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-2/gpa.png)
 
-### 6.2. _Churn_ vs Complexidade de Código
+#### 6.2. _Churn_ vs Complexidade de Código
 
 ![churn-vs](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-2/churn-complexity.png)
 
-### 6.3. Complexidade, código duplicado e _churn_
+#### 6.3. Complexidade, código duplicado e _churn_
 
 ![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-2/general-metrics-1.png)
 ![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-2/general-metrics-2.png)
 ![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-2/general-metrics-3.png)
 ![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-2/general-metrics-4.png)
 
-## 7. Quadro de Conhecimento
+-------------------------
+
+### 7. Quadro de Conhecimento
 
 ![conhecimento-sprint-1](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/quadro-conhecimento-sprint-1.png)
 
