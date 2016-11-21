@@ -2,82 +2,30 @@
 
 ## 2. Fechamento da _Sprint_
 
-<html>
-<head>
-<style>
-table, th, td {
-    border: 1px solid black;
-    border-collapse: collapse;
-}
-th, td {
-    padding: 5px;
-    text-align: left;
-}
-</style>
-</head>
-<body>
+| Histórias | Status |
+| :-------: | :----: |
+| Refatorar Plano de Custos e Relatório de Custos | :white_check_mark: |
+| Refatorar Plano de Qualidade e Relatório de Extração das Métricas | :white_check_mark: |
+| Refatorar Plano de Aquisições | :white_check_mark: |
+| Refatorar Plano de Tempo | :white_check_mark: |
+| Refatorar Diagrama de Casos de Uso | :white_check_mark: |
+| Avaliar coerência dos relacionamentos explícitos no Diagrama de Classes com o código produzido na _release_ 1 | :white_check_mark: |
+| Adicionar testes relacionados à exclusão de entidades | :white_check_mark: |
+| Adaptar entidades do sistema com o mecanismo de atualização em tempo real | :white_check_mark: |
+| Refatorar matriz de rastreabilidade | :white_check_mark: |
 
-<table style="width:100%">
-  <tr>
-    <th>Histórias</th>
-    <th rowspan="1">Status</th>
-  </tr>
-  <tr>
-    <th rowspan="1">Refatorar Plano de Custos e Relatório de Custos</th>
-    <th>Concluído</th>
-  </tr>
-
-<tr>
-    <th rowspan="1">Refatorar Plano de Qualidade e Relatório de Extração das Métricas</th>
-    <th>Concluído</th>
-  </tr>
-
-<tr>
-    <th rowspan="1">Refatorar Plano de Aquisições</th>
-    <th>Concluído</th>
-  </tr>
-
-<tr>
-    <th rowspan="1">Refatorar Plano de Tempo</th>
-    <th>Concluído</th>
-  </tr>
-
-<tr>
-    <th rowspan="1">Refatorar Diagrama de Casos de Uso</th>
-    <th>Concluído</th>
-  </tr>
-
-<tr>
-    <th rowspan="1">Avaliar coerência dos relacionamentos explícitos no Diagrama de Classes com o código produzido na Release 1</th>
-    <th>Concluído</th>
-  </tr>
-
-<tr>
-    <th rowspan="1">Adicionar testes relacionados à exclusão de entidades</th>
-    <th>Concluído</th>
-  </tr>
-
-<tr>
-    <th rowspan="1">Adaptar entidades do sistema com o mecanismo de atualização em tempo real</th>
-    <th>Concluído</th>
-  </tr>
-
-<tr>
-    <th rowspan="1">Refatorar matriz de rastreabilidades de requisitos</th>
-    <th>Concluído</th>
-  </tr>
-  
-</table>
-
-</body>
-</html>
 
 **Pontos Planejados:** 20
 
 **Pontos Concluídos:** 20
+
 ## 3. _Burndown Chart_
 
-## 4. Retrospectiva da _Sprint_
+![burndown-sprint-2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-0/burndown.png)
+
+## 4. Velocity 
+
+## 5. Retrospectiva da _Sprint_
 
 <html>
 <head>
@@ -148,8 +96,22 @@ th, td {
 </body>
 </html>
 
-## 5. Métricas Coletadas
+## 6. Métricas Coletadas
 
-## 6. Quadro de Conhecimento
+### 6.1. Cobertura de Código e GPA
+
+![gpa](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-0/gpa.jpg)
+
+### 6.2. _Churn_ vs Complexidade de Código
+
+![churn](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-0/churn-complexity.png)
+
+### 6.3. Complexidade, Código Duplicado e _Churn_
+ 
+![general-1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-0/general-metrics-1.png)
+![general-2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-0/general-metrics-2.png)
+![general-3](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-0/general-metrics-3.png)
+
+## 7. Quadro de Conhecimento
 
 ![conhecimento-sprint-1](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/quadro-conhecimento-sprint-1.png)
