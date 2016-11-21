@@ -1,6 +1,10 @@
 
 ### 1. Relato da _Sprint_
 
+De modo geral, a sprint foi realizada com sucesso. Dentre as tarefas a serem realizadas, somente uma não foi completada (Configurar ambiente dos membros). Isto se deu pelo fato de que não houve tempo hábil para completar tal tarefa.
+
+Nesta sprint houveram algumas adversidades que proporcionaram dificuldades à equipe, tais como: ausência de membros em reuniões diárias e atrasos em relação as tarefas a serem entregues. Porém isto não impediu a equipe de alcançar os objetivos propostos previamente para esta sprint.
+
 
 -----------
 
