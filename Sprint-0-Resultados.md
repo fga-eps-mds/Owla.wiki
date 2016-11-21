@@ -3,7 +3,7 @@
 ## 2. Fechamento da _Sprint_
 
 | Histórias | Status |
-| :-------: | :----: |
+| ------- | :----: |
 | Refatorar Plano de Custos e Relatório de Custos | :white_check_mark: |
 | Refatorar Plano de Qualidade e Relatório de Extração das Métricas | :white_check_mark: |
 | Refatorar Plano de Aquisições | :white_check_mark: |
