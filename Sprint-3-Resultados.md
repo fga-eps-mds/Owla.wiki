@@ -6,24 +6,37 @@
 
 | História | Status |
 | -------- | :----: |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+| [US1.1] Eu, como membro de uma sala, desejo buscar salas de meu interesse com o objetivo de aumentar meu conhecimento | :white_check_mark: |
+| [US6.1] Eu, como membro de uma sala, desejo anexar um arquivo a uma pergunta com o objetivo de deixar mais claro o que estou perguntando | :white_check_mark: |
+| [US6.2] Eu, como membro de uma sala, desejo anexar um arquivo a uma resposta com o objetivo de deixar mais clara a minha resposta | :white_check_mark: |
+| [TS7.1] Estudar viabilidade de implementação de um modo de apresentação que aceite slides e incorpore todos os recursos do sistema para cada folha do slide carregado | :white_check_mark: |
+| [US9.1] Eu, como moderador de uma sala, desejo ser notificado quando uma pergunta ou resposta for denunciada a fim de manter o controle dos tópicos da sala | :white_check_mark: |
+| [US9.2] Eu, como membro de uma sala, desejo ser notificado quando uma pergunta feita por mim foi respondida com o objetivo de sanar minha dúvida | :white_check_mark: |
+| [US9.3] Eu, como membro de uma sala, desejo ser notificado se uma pergunta ou resposta de minha autoria foi moderada com o objetivo de avaliar minha conduta | :white_check_mark: |
+| [US9.4] Eu, como moderador de uma sala, desejo notificar um membro caso este seja banido de uma determinada sala com o objetivo de informá-lo de sua saída | :white_check_mark: |
 
-**Pontos Planejados:** 51
+| Dívida Técnica | Status |
+| -------------- | :----: |
+| [T10.3] Configurar ambiente dos membros | :white_check_mark: |
 
-**Pontos Concluídos:** 51
+* __Pontuação total__: 51 pontos
+* __Pontos Concluídos__: 51 pontos
 
-## 3. _Burndown Chart_
+--------
 
-_Última atualização: 01/11_
+### 3. _Burndown Chart_
 
-![burndown-sp3](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/burndown-sp3.png)
+![burndown](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-3/burndown.png)
 
-## 4. _Velocity_
+--------
 
-## 5. Retrospectiva da _Sprint_
+### 4. _Velocity_
+
+![velocity](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-3/velocity.png)
+
+--------
+
+### 5. Retrospectiva da _Sprint_
 
 | Pontos Positivos | Pontos Negativos | Pontos de Melhoria |
 | :--------------: | :---------------: | :----------------: |
@@ -32,8 +45,25 @@ _Última atualização: 01/11_
 | | Falta de pontualidade da equipe com as reuniões | Se ocorrer de o membro se ausentar, avisar com antecedência |
 | | Atraso no fechamento das histórias | Maior planejamento das atividades por parte dos pares |
 
+--------
 
+### 6. Métricas Coletadas
 
-## 6. Métricas Coletadas
+#### 6.1. Cobertura de código e GPA
 
-## 7. Quadro de Conhecimento
+![gpa](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-3/gpa.jpg)
+
+#### 6.2. Churn vs. Complexidade de Código
+
+![cvc](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-3/churn-complexity.png)
+
+#### 6.3. Complexidade, código duplicado e churn
+
+![gm1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-3/general-metrics-1.png)
+![gm2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-3/general-metrics-2.png)
+![gm3](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-3/general-metrics-3.png)
+![gm4](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-3/general-metrics-4.png)
+
+--------
+
+### 7. Quadro de Conhecimento
