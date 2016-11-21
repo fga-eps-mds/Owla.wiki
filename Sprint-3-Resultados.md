@@ -137,7 +137,7 @@ th, td {
 </head>
 <body>
 
-
+<h2>Atividade que deve ser realizado por todos:</h2>
 <table style="width:100%">
   <tr>
     <th>História</th>
