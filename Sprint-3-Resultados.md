@@ -150,7 +150,7 @@ th, td {
   </tr>
   <tr>
     <td>Cobertura deve chegar a 90%</td>
-    <th>Concluída</th>
+   
   </tr>
 
 
@@ -159,7 +159,7 @@ th, td {
   </tr>
   <tr>
     <td>A interação com o sistema deve estar mais consistente</td>
-    <th>Concluída</th>
+    
   </tr>
 
 
