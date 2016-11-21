@@ -20,7 +20,7 @@ Juntamente com a implementação e melhora de testes, haverá um foco em melhora
 
 * __Data de início__: 22/10
 * __Data de término__: 05/11
-* __Duração__: 14 dias
+* __Duração__: 15 dias
 
 ---------
 
