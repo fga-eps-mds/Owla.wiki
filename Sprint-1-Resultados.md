@@ -22,6 +22,9 @@
 
 ## 2. Fechamento da _Sprint_
 
+**Pontos Planejados:** 39
+
+**Pontos Concluídos:** 39
 
 ## 3. _Burndown Chart_
 
