@@ -205,7 +205,7 @@ th, td {
 
 **Pontos Planejados:** 39
 
-**Pontos Concluídos:** 39
+**Pontos Concluídos:** 34
 
 ## 3. _Burndown Chart_
 
