@@ -108,7 +108,7 @@ O resultado dessa comparação pode ser apresentado em formato de tabela em um p
 * iv. Quadrante inferior esquerda: baixa complexidade e baixo churn
 
 ####Resultados aceitáveis
-Permanecer sempre que for possível nos quadrantes inferiores.
+Permanecer sempre que for possível nos quadrantes inferiores, sendo que o aceitável é um _score_ acima de 70.
 
 ####Melhorias sugeridas
 * i. refatoração visando melhorar a manutenibilidade
