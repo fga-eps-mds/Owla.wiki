@@ -109,7 +109,32 @@ th, td {
     <td>Se um membro for banido de uma sala, ele deve ser notificado do ocorrido</td>
     <th>Concluída</th>
   </tr>
+</table>
 
+</body>
+</html>
+<html>
+<head>
+<style>
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+th, td {
+    padding: 5px;
+    text-align: left;
+}
+</style>
+</head>
+<body>
+
+<h2>Dívida Técnica:</h2>
+<table style="width:100%">
+  <tr>
+    <th>História</th>
+    <th>Tarefa</th>
+    <th>Status</th>
+  </tr>
 <th rowspan="2">[TS10.1]</th> 
   </tr>
   <tr>
@@ -117,11 +142,9 @@ th, td {
     <th>Concluída</th>
   </tr>
 
-</table>
 
 </body>
 </html>
-
 <html>
 <head>
 <style>
