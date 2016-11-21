@@ -261,5 +261,3 @@ De acordo com o [plano de qualidade](https://github.com/fga-gpp-mds/2016.2-Owla/
 
 ### 7. Quadro de Conhecimento
 
-![conhecimento-sprint-1](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/quadro-conhecimento-sprint-1.png)
-
