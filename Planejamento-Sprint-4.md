@@ -24,7 +24,7 @@ OS esforços de refatoração em todo o código com o objetivo de melhorar o val
 
 * __Data de início__: 05/11
 * __Data de término__: 19/11
-* __Duração__: 14 dias
+* __Duração__: 15 dias
 
 ---------
 
