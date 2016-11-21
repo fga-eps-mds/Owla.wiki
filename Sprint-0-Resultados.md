@@ -99,7 +99,7 @@ th, td {
 <table style="width:100%">
   <tr>
     <th>Pontos Positivos</th>
-    <th>TPontos Negativos</th>
+    <th>Pontos Negativos</th>
     <th>Pontos de Melhoria</th>
   </tr>
  
@@ -128,6 +128,14 @@ th, td {
   </tr>
 
 
+
+<tr>
+     <th rowspan="2"></th> 
+  </tr>
+  <tr>
+    <td>Standup diário não tão efetivo </td>
+    <th></th>
+  </tr>
 
 <tr>
      <th rowspan="2">Produtividade nas reuniões</th> 
