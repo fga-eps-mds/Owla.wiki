@@ -173,10 +173,6 @@ th, td {
 </body>
 </html>
 
-
-
-
-
 **Pontos Planejados:** 51
 
 **Pontos Concluídos:** 51
