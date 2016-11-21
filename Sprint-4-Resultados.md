@@ -1,7 +1,9 @@
 
-## 1. Relato da _Sprint_
+### 1. Relato da _Sprint_
 
-## 2. Fechamento da _Sprint_
+-------------------------
+
+### 2. Fechamento da _Sprint_
 
 | Histórias | Status |
 | ------- | :----: |
@@ -14,10 +16,51 @@
 | __[US7.4]__ Eu, como membro de uma sala, desejo responder no feed da página de um slide para sanar determinada dúvida | :white_check_mark: |
 | __[US7.5]__ Eu, como moderador de uma sala, desejo visualizar as perguntas e respostas mais favoritadas primeiro em cada página da apresentação com o objetivo de sanar as dúvidas mais relevantes | :x: |
 
-## 3. _Burndown Chart_
+----------------------------------------
 
-## 4. Retrospectiva da _Sprint_
+### 3. _Burndown Chart_
 
-## 5. Métricas Coletadas
+![burndown-sprint-2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-4/burndown.png)
 
-## 6. Quadro de Conhecimento
+-------------------------
+
+### 4. _Velocity_
+
+![velocity-4](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-4/velocity.png)
+
+-------------------------
+
+### 5. Retrospectiva da _Sprint_
+
+| Pontos Positivos | Pontos Negativos | Pontos de Melhoria |
+| :--------------: | :--------------: | :----------------: |
+| | | |
+| | | |
+| | | |
+
+-------------------------
+
+### 6. Métricas Coletadas
+
+#### 6.1. Cobertura de código e GPA
+
+![gpa-cov](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-4/gpa.png)
+
+#### 6.2. _Churn_ vs Complexidade de Código
+
+![churn-vs](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-4/churn-complexity.png)
+
+#### 6.3. Complexidade, código duplicado e _churn_
+
+![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-4/general-metrics-1.png)
+![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-4/general-metrics-2.png)
+![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-4/general-metrics-3.png)
+![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-4/general-metrics-4.png)
+![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-4/general-metrics-5.png)
+
+-------------------------
+
+### 7. Quadro de Conhecimento
+
+
+
