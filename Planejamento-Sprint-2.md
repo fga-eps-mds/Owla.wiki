@@ -94,12 +94,17 @@ _Observação_: Os membros alocados e a pontuação da tarefa se encontram na is
     * [__[T12.2]__ Refatorar código do websocket](https://github.com/fga-gpp-mds/2016.2-Owla/issues/90)
     * [__[T12.3]__ Editar resposta e pergunta em tempo real](https://github.com/fga-gpp-mds/2016.2-Owla/issues/91)
 
+---------
 
-__Pontos planejados__: 38 pontos
+### 5. Pontuação da sprint
+
+* __Pontos adicionados__: 5 pontos
+* __Pontos planejados__: 33 pontos
+* __Pontuação total__: 38 pontos
 
 ---------
 
-### 5. Observações da sprint
+### 6. Observações da sprint
 
 De acordo com os pontos de melhoria apontados na [sprint passada](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Sprint-1-Resultados#5-retrospectiva-da-sprint), foram feitas as seguintes mudanças para esta _sprint_:
 
