@@ -25,6 +25,7 @@ A _milestone_ correspondente a esta sprint se encontra [aqui](https://github.com
 _Observação_: Os membros alocados e a pontuação da história se encontram na issue correspondente à mesma.
 
 * __Histórias Técnicas__
+
   * [__[TUS01]__ Refatorar Plano de Custos e Relatório de Custos](https://github.com/fga-gpp-mds/2016.2-Owla/issues/30)
   * [__[TUS02]__ Refatorar Plano de Qualidade e Relatório de Extração das Métricas](https://github.com/fga-gpp-mds/2016.2-Owla/issues/31)
   * [__[TUS03]__ Refatorar Plano de Aquisições](https://github.com/fga-gpp-mds/2016.2-Owla/issues/32)
@@ -35,4 +36,10 @@ _Observação_: Os membros alocados e a pontuação da história se encontram na
   * [__[TUS08]__ Adaptar entidades do sistema com o mecanismo de atualização em tempo real](https://github.com/fga-gpp-mds/2016.2-Owla/issues/37)
   * [__[TUS09]__ Refatorar matriz de rastreabilidades de requisitos](https://github.com/fga-gpp-mds/2016.2-Owla/issues/38)
 
-__Pontos planejados__: 20 pontos
+---------
+
+### 5. Pontuação da sprint
+
+* __Pontos adicionados__: 0 pontos
+* __Pontos planejados__: 20 pontos
+* __Pontuação total__: 20 pontos
