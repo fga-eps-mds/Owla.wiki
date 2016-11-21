@@ -140,7 +140,8 @@ th, td {
 </body>
 </html>
 
-** Pontos da _Sprint_**: 38
+**Pontos da _Sprint_:** 38
+
 **Pontos Concluídos:** 33
 
 
