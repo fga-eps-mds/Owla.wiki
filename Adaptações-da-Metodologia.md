@@ -4,7 +4,7 @@ Para constante melhoria do projeto, certos aspectos da metodologia foram adaptad
 
 Após o tempo necessário de permanência de duração de _sprint_ de 1 semana pela disciplina, a duração foi alterada para 2 semanas. A equipe sentiu que com 1 semana, o trabalho não era tão produtivo e que não havia incrementos significativos a serem entregues, devido à complexidade dos mesmos.
 
-# Frequências dos _StandUps_
+# Frequências dos _Standups_
 
 A frequência dos _standups_ foi reduzida. A sensação da equipe era a de que não haviam avanços diários impactantes o suficiente que justificassem um encontro de todos os membros. Porém, é uma prática de valor inestimável. O que significa que a realização da mesma continuou sendo feita, apenas com menor frequência. 
 
