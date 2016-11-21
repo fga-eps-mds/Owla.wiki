@@ -80,6 +80,67 @@ th, td {
 
 ## 4. Retrospectiva da _Sprint_
 
+<html>
+<head>
+<style>
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+th, td {
+    padding: 5px;
+    text-align: left;
+}
+</style>
+</head>
+<body>
+
+
+<table style="width:100%">
+  <tr>
+    <th>Pontos Positivos</th>
+    <th>TPontos Negativos</th>
+    <th>Pontos de Melhoria</th>
+  </tr>
+ 
+ <tr>
+     <th rowspan="2">Pareamentos efetivos</th> 
+  </tr>
+  <tr>
+    <td>Ausência de um dos membros</td>
+    <th>Não deixar pra última hora</th>
+  </tr>
+
+ <tr>
+     <th rowspan="2">Conclusão de todas as histórias</th> 
+  </tr>
+  <tr>
+    <td>Incompatibilidade de horários dos pares</td>
+    <th>Mais respeito aos horários</th>
+  </tr>
+
+<tr>
+     <th rowspan="2">Rotatividade do conhecimento</th> 
+  </tr>
+  <tr>
+    <td>Tamanho da sprint</td>
+    <th>Mais foco nas reuniões</th>
+  </tr>
+
+
+
+<tr>
+     <th rowspan="2">Produtividade nas reuniões</th> 
+  </tr>
+  <tr>
+    <td></td>
+    <th></th>
+  </tr>
+
+</table>
+</body>
+</html>
+
 ## 5. Métricas Coletadas
 
 ## 6. Quadro de Conhecimento
