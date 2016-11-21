@@ -1,6 +1,9 @@
-## 1. Relato da _Sprint_
+### 1. Relato da _Sprint_
 
-## 2. Fechamento da _Sprint_
+
+------------
+
+### 2. Fechamento da _Sprint_
 
 | Histórias | Status |
 | ------- | :----: |
@@ -14,16 +17,20 @@
 | Adaptar entidades do sistema com o mecanismo de atualização em tempo real | :white_check_mark: |
 | Refatorar matriz de rastreabilidade | :white_check_mark: |
 
+* __Pontuação total:__ 20 pontos
+* __Pontos Concluídos:__ 20 pontos
 
-**Pontos Planejados:** 20
-
-**Pontos Concluídos:** 20
+-------------
 
 ## 3. _Burndown Chart_
 
 ![burndown-sprint-2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-0/burndown.png)
 
 ## 4. Velocity 
+
+![burndown-sprint-2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-0/velocity.png)
+
+-------------
 
 ## 5. Retrospectiva da _Sprint_
 
@@ -42,59 +49,12 @@ th, td {
 </head>
 <body>
 
-
-<table style="width:100%">
-  <tr>
-    <th>Pontos Positivos</th>
-    <th>Pontos Negativos</th>
-    <th>Pontos de Melhoria</th>
-  </tr>
- 
- <tr>
-     <th rowspan="2">Pareamentos efetivos</th> 
-  </tr>
-  <tr>
-    <td>Ausência de um dos membros</td>
-    <th>Não deixar pra última hora</th>
-  </tr>
-
- <tr>
-     <th rowspan="2">Conclusão de todas as histórias</th> 
-  </tr>
-  <tr>
-    <td>Incompatibilidade de horários dos pares</td>
-    <th>Mais respeito aos horários</th>
-  </tr>
-
-<tr>
-     <th rowspan="2">Rotatividade do conhecimento</th> 
-  </tr>
-  <tr>
-    <td>Tamanho da sprint</td>
-    <th>Mais foco nas reuniões</th>
-  </tr>
-
-
-
-<tr>
-     <th rowspan="2"></th> 
-  </tr>
-  <tr>
-    <td>Standup diário não tão efetivo </td>
-    <th></th>
-  </tr>
-
-<tr>
-     <th rowspan="2">Produtividade nas reuniões</th> 
-  </tr>
-  <tr>
-    <td></td>
-    <th></th>
-  </tr>
-
-</table>
-</body>
-</html>
+| Pontos Positivos | Pontos Negativos | Pontos de melhoria |
+| :----: | :----: | :-----: |
+| Pareamentos efetivos | Ausência de um dos membros | Não deixar pra última hora |
+| Conclusão de todas as histórias | Incompatibilidade de horários dos pares | Mais respeito aos horários |
+| Rotatividade do conhecimento | Tamanho da sprint | Mais foco nas reuniões |
+| Produtividade nas reuniões | Standup diário não tão efetivo |  |
 
 ## 6. Métricas Coletadas
 
