@@ -1,4 +1,4 @@
-## 1. Descrição da _Sprint_
+### 1. Objetivo
 
 Esta é a segunda _sprint_ de duração prolongada (15 dias). O foco será mantido no desenvolvimento de funcionalidades essênciais para o sucesso da aplicação e agora também na correção de bugs e normalização da interface de usuário.
 
@@ -13,20 +13,59 @@ As atividades dessa _sprint_ são:
 
 OS esforços de refatoração em todo o código com o objetivo de melhorar o valor das métricas coletadas durante o projeto continuarão vigorando durante essa _sprint_. 
 
-### 1.1. Papéis
+---------
 
-* _Product Owner_: 
-* _Scrum Master_: 
-
-### 1.2. _Sprint Backlog_
+### 2. Papéis
 
 
+---------
+
+### 3. Tamanho da sprint
+
+* __Data de início__: 06/11
+* __Data de término__: 19/11
+* __Duração__: 14 dias
+
+---------
+
+### 4. Sprint Backlog
+
+A _milestone_ correspondente a esta sprint se encontra [aqui](https://github.com/fga-gpp-mds/2016.2-Owla/milestone/5).
+
+_Observação_: Os membros alocados e a pontuação de cada história se encontra na sua respectiva issue.
+
+* __Histórias de Usuário__
+
+  * __[FT01]__ Realizar Busca
+
+    * [__[US1.3]__ Eu, como membro de uma sala, desejo buscar questões com o objetivo de sanar determinada dúvida](https://github.com/fga-gpp-mds/2016.2-Owla/issues/103)
+    * [__[US1.4]__ Eu, como membro de uma sala, desejo buscar perguntas baseado em marcadores com o objetivo de achar itens de forma mais rápida](https://github.com/fga-gpp-mds/2016.2-Owla/issues/104)
+
+  * __[FT04]__ Modo Anônimo
+
+    * [__[US4.3]__ Eu, como membro, desejo ativar o modo anônimo na aplicação com o objetivo de não revelar minha identidade](https://github.com/fga-gpp-mds/2016.2-Owla/issues/109)
+
+  * __[FT07]__ Modo apresentação
+
+    * [__[US7.1]__ Eu, como moderador de uma sala, desejo iniciar o modo apresentação para que a interação entre membros da tópico possa ser iniciada](https://github.com/fga-gpp-mds/2016.2-Owla/issues/105)
+    * [__[US7.2]__ Eu, como membro de uma sala, desejo acompanhar uma apresentação de slides ao vivo para assimilar o conteúdo mais facilmente](https://github.com/fga-gpp-mds/2016.2-Owla/issues/106)
+    * [__[US7.3]__ Eu, como membro de uma sala, desejo perguntar no feed da página de um slide pois tenho duvida nesse determinado conteúdo](https://github.com/fga-gpp-mds/2016.2-Owla/issues/107)
+    * [__[US7.4]__ Eu, como membro de uma sala, desejo responder no feed da página de um slide para sanar determinada dúvida](https://github.com/fga-gpp-mds/2016.2-Owla/issues/108)
+    * [__[US7.5]__ Eu, como moderador de uma sala, desejo visualizar as perguntas e respostas mais favoritadas primeiro em cada página da apresentação com o objetivo de sanar as dúvidas mais relevantes](https://github.com/fga-gpp-mds/2016.2-Owla/issues/110)
 
 O total de pontos planejados para esta sprint é de __60 pontos__.
 
-A duração desta sprint é de 14 dias, começando no dia __06/10__ e terminando no dia __20/11__.
+---------
 
-### 1.3. Observações
+### 5. Pontuação da sprint
+
+* __Pontos adicionados__: 0 pontos
+* __Pontos planejados__: 60 pontos
+* __Pontuação total__: 60 pontos
+
+---------
+
+### 6. Observações da sprint
 
 * __Pareamento flexível__: foi definido que os pareamentos dessa sprint serão abertos, isto é, os membros poderão se comunicar e decidir trabalhar em determinada _feature_ sem necessariamente estarem alocados para ela. Logicamente, haverá um trabalho de supervisão do membro que possui um nível técnico maior na tecnologia utilizada para construção ou evolução da funcionalidade. Esta abordagem foi adotada tendo em vista a grande demanda por conhecimento em áreas específicas do desenvolvimento, como Ajax, Javascript e web sockets, por parte de toda a equipe sendo que o prazo final da disciplina não daria a oportunidade de algumas pessoas terem contato com tais recursos.
 
