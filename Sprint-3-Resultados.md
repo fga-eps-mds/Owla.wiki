@@ -110,7 +110,7 @@ th, td {
     <th>Concluída</th>
   </tr>
 
-<th rowspan="2">[US10.1]</th> 
+<th rowspan="2">[TS10.1]</th> 
   </tr>
   <tr>
     <td>O ambiente deve estar funcional para incorporar o sistema de atualização em tempo real</td>
