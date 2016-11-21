@@ -31,108 +31,108 @@ th, td {
   </tr>
   <tr>
     <td>Criar método para banir membro</td>
-    <th>Concluída</th>
+    <th>:white_check_mark:</th>
   </tr>
 
    <tr>
     <td>Criar dropdown na pergunta e resposta com opção de banir membro</td>
-    <th>Concluída</th>
+    <th>:white_check_mark:</th>
   </tr>
 
  <tr>
     <td>Criar lista de membros banidos da sala</td>
-    <th>Concluída</th>
+    <th>:white_check_mark:</th>
   </tr>
 
   <tr>
     <td>Criar opção de reintegrar o membro na sala na lista de membros banidos para cada usuário</td>
-    <th>Concluída</th>
+    <th>:white_check_mark:</th>
   </tr>
 
  <th rowspan="3">[US3.1]</th>
   </tr>
   <tr>
     <td>Criar botão de favoritar pergunta</td>
-    <th>Concluída</th>
+    <th>:white_check_mark:</th>
   </tr>
 
    <tr>
     <td>Adaptar método para atualizar a lista de perguntas quando o usuário atualizar a página</td>
-    <th>Concluída</th>
+    <th>:white_check_mark:</th>
   </tr>
 
 <th rowspan="2">[US5.1]</th>
   </tr>
   <tr>
     <td>Criar opção para criação de marcadores em uma pergunta</td>
-     <th>Concluída</th>
+     <th>:white_check_mark:</th>
   </tr>
 
 <th rowspan="2">[US5.2]</th>
   </tr>
   <tr>
     <td>Criar opção para edição de marcadores</td>
-    <th>Concluída</th>
+    <th>:white_check_mark:</th>
   </tr>
 
 <th rowspan="2">[US5.3]</th>
   </tr>
   <tr>
     <td>Criar permissão de edição e remoção para o moderador de sala</td>
-    <th>Concluída</th>
+    <th>:white_check_mark:</th>
   </tr>
 
  <th rowspan="2">[US5.4]</th>
   </tr>
   <tr>
     <td>Criar opção para remoção de um marcador na lista de marcadores</td>
-    <th>Concluída</th>
+    <th>:white_check_mark:</th>
   </tr>
 
  <th rowspan="3">[US8.1]</th>
   </tr>
   <tr>
     <td>Criar opção de denunciar pergunta</td>
-    <th>Concluída</th>
+    <th>:white_check_mark:</th>
   </tr>
 <tr>
     <td>Restringir unicidade de denúncia por usuário em uma pergunta</td>
-    <th>Concluída</th>
+    <th>:white_check_mark:</th>
   </tr>
 
  <th rowspan="3">[US8.2]</th>
   </tr>
   <tr>
     <td>Criar opção de denunciar resposta</td>
-    <th>Concluída</th>
+    <th>:white_check_mark:</th>
   </tr>
 <tr>
     <td>Restringir unicidade de denúncia por usuário em uma resposta</td>
-    <th>Concluída</th>
+    <th>:white_check_mark:</th>
   </tr>
 
 <th rowspan="2">[TS10.1]</th>
   </tr>
   <tr>
     <td>Configurar ambiente dos membros com o novo banco de dados</td>
-    <th>Concluída</th>
+    <th>:x:</th>
   </tr>
 
 <th rowspan="4">[TS10.2]</th>
   </tr>
   <tr>
     <td>Transferir formulário de criação das perguntas para a show do tópico</td>
-    <th>Concluída</th>
+    <th>:white_check_mark:</th>
   </tr>
 
  <tr>
     <td>Refatorar código do websocket</td>
-    <th>Concluída</th>
+    <th>:white_check_mark:</th>
   </tr>
 
  <tr>
     <td>Editar resposta e pergunta em tempo real</td>
-    <th>Concluída</th>
+    <th>:white_check_mark:</th>
   </tr>
 
 </table>
@@ -140,10 +140,8 @@ th, td {
 </body>
 </html>
 
-
-**Pontos Planejados:** 38
-
-**Pontos Concluídos:** 38
+** Pontos da _Sprint_**: 38
+**Pontos Concluídos:** 33
 
 
 ## 3. _Burndown Chart_
