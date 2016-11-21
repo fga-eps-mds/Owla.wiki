@@ -128,19 +128,34 @@ th, td {
 </head>
 <body>
 
-<h2>Dívida Técnica:</h2>
+<h2>Atividade que deve ser realizado por todos:</h2>
 <table style="width:100%">
   <tr>
     <th>História</th>
     <th>Tarefa</th>
     <th>Status</th>
   </tr>
-<th rowspan="2">[TS10.1]</th> 
+ 
+ <tr>
+     <th rowspan="2">[TS1.1]</th> 
   </tr>
   <tr>
-    <td>O ambiente deve estar funcional para incorporar o sistema de atualização em tempo real</td>
-    <th>Concluída</th>
+    <td>Cobertura deve chegar a 90%</td>
+   
   </tr>
+
+
+ <tr>
+     <th rowspan="2">[TS1.2]</th> 
+  </tr>
+  <tr>
+    <td>A interação com o sistema deve estar mais consistente</td>
+    
+  </tr>
+</table>
+</body>
+</html>
+
 
 
 </body>
@@ -184,10 +199,7 @@ th, td {
     <td>A interação com o sistema deve estar mais consistente</td>
     
   </tr>
-
-
 </table>
-
 </body>
 </html>
 
