@@ -110,9 +110,9 @@ th, td {
     <th>Concluída</th>
   </tr>
 </table>
-
 </body>
 </html>
+
 <html>
 <head>
 <style>
@@ -155,6 +155,43 @@ th, td {
 </table>
 </body>
 </html>
+
+<html>
+<head>
+<style>
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+th, td {
+    padding: 5px;
+    text-align: left;
+}
+</style>
+</head>
+<body>
+
+<h2>Dívida Técnica</h2>
+<table style="width:100%">
+  <tr>
+    <th>História</th>
+    <th>Tarefa</th>
+    <th>Status</th>
+  </tr>
+  
+ <tr>
+     <th rowspan="2">[TS10.1]</th> 
+  </tr>
+  <tr>
+    <td>O ambiente deve estar funcional para incorporar o sistema de atualização em tempo real
+    <th>Concluída</th>
+</td>
+    
+  </tr>
+</table>
+</body>
+</html>
+
 
 
 
