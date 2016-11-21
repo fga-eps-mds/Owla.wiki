@@ -27,78 +27,78 @@ th, td {
   </tr>
  
  <tr>
-     <th rowspan="6">[TS10.1]</th> 
+     <th rowspan="6">[TUS10]</th> 
   </tr>
   <tr>
     <td>Configurar novo banco de dados com o Postgres</td>
-    <th>Concluída</th>
+    <th> :white_check_mark: </th>
   </tr>
 
    <tr>
     <td>Configurar Redis com o objetivo de adaptar a arquitetura de banco de dados</td>
-    <th>Concluída</th>
+    <th> :white_check_mark: </th>
   </tr>
 
  <tr>
     <td>Configurar ambiente dos membros com o novo banco de dados</td>
-    <th>Concluída</th>
+    <th> :x: </th>
   </tr>
 
   <tr>
     <td>Refatorar o documento de arquitetura</td>
-    <th>Concluída</th>
+    <th> :white_check_mark: </th>
   </tr>
 
   <tr>
     <td>Refatorar código para adaptar o sistema para a atualização em tempo real</td>
-    <th>Concluída</th>
+    <th> :white_check_mark: </th>
   </tr>
 
 
  <tr>
-     <th rowspan="3">[TS10.3]</th> 
+     <th rowspan="3">[TUS11]</th> 
   </tr>
   <tr>
     <td>Configurar integrações com o Github, Travis e Code Climate</td>
-    <th>Concluída</th>
+    <th> :white_check_mark: </th>
   </tr>
 
    <tr>
     <td>Criar canais de discussão</td>
-    <th>Concluída</th>
+    <th> :white_check_mark: </th>
   </tr>
 
 <th rowspan="7">[US2.2]</th>
   </tr>
   <tr>
     <td>Criar botão para moderar resposta</td>
-     <th>Concluída</th>
+     <th> :white_check_mark: </th>
   </tr>
 
   <tr>
     <td>Criar permissão de visualização do botão de moderação somente para o moderador de sala</td>
-     <th>Concluída</th>
+     <th> :white_check_mark: </th>
   </tr>
 
 
 <tr>
     <td>Substituir conteúdo da resposta por uma mensagem de aviso para os integrantes</td>
-     <th>Concluída</th>
+     <th> :white_check_mark: </th>
   </tr>
 
   <tr>
     <td>Criar testes para a permissão de visualização do botão</td>
-     <th>Concluída</th>
+     <th> :white_check_mark: </th>
   </tr>
 
   <tr>
     <td>Criar testes para o botão de moderação de resposta</td>
-     <th>Concluída</th>
+     <th> :white_check_mark: </th>
   </tr>
 
   <tr>
     <td>Criar testes para a substituição do conteúdo da resposta</td>
-     <th>Concluída</th>
+     <th> :white_check_mark: </th>
   </tr>
 
 <tr>
@@ -106,32 +106,32 @@ th, td {
   </tr>
   <tr>
     <td>Criar botão para moderar pergunta</td>
-    <th>Concluída</th>
+    <th> :white_check_mark: </th>
   </tr>
 
    <tr>
     <td>Criar permissão de visualização do botão de moderação somente para o moderador de sala</td>
-    <th>Concluída</th>
+    <th> :white_check_mark: </th>
   </tr>
 
  <tr>
     <td>Substituir conteúdo da pergunta por uma mensagem de aviso para os integrantes </td>
-    <th>Concluída</th>
+    <th> :white_check_mark: </th>
   </tr>
 
   <tr>
     <td>Criar testes para a permissão de visualização do botão</td>
-    <th>Concluída</th>
+    <th> :white_check_mark: </th>
   </tr>
 
   <tr>
     <td> Criar testes para o botão de moderação de pergunta</td>
-    <th>Concluída</th>
+    <th> :white_check_mark: </th>
   </tr>
 
 <tr>
     <td> Criar testes para a substituição do conteúdo da pergunta</td>
-    <th>Concluída</th>
+    <th> :white_check_mark: </th>
   </tr>
 
 <tr>
@@ -139,27 +139,27 @@ th, td {
   </tr>
   <tr>
     <td>Alterar o autor da mensagem na visualização da mensagem por outros usuários, exceto o moderador de sala e o próprio usuário</td>
-    <th>Concluída</th>
+    <th> :white_check_mark: </th>
   </tr>
 
  <tr>
     <td>Mostrar indicador de resposta em anonimato para o autor da resposta e para o moderador </td>
-    <th>Concluída</th>
+    <th> :white_check_mark: </th>
   </tr>
 
   <tr>
     <td>Criar testes para o checkbox de marcação de resposta em anonimato</td>
-    <th>Concluída</th>
+    <th> :white_check_mark: </th>
   </tr>
 
   <tr>
     <td> Criar testes para a alteração da mensagem para outros usuários</td>
-    <th>Concluída</th>
+    <th> :white_check_mark: </th>
   </tr>
 
 <tr>
     <td> Criar testes para o indicador de resposta em anonimato para o autor da resposta e para o moderador  </td>
-    <th>Concluída</th>
+    <th> :white_check_mark: </th>
   </tr>
 
 
@@ -168,32 +168,32 @@ th, td {
   </tr>
   <tr>
     <td>Criar checkbox para marcação de pergunta em anonimato</td>
-    <th>Concluída</th>
+    <th> :white_check_mark: </th>
   </tr>
 
    <tr>
     <td>Alterar o autor da mensagem na visualização da mensagem por outros usuários, exceto o moderador de sala e o próprio usuário</td>
-    <th>Concluída</th>
+    <th> :white_check_mark: </th>
   </tr>
 
  <tr>
     <td>Criar testes para o checkbox de marcação de pergunta em anonimato </td>
-    <th>Concluída</th>
+    <th> :white_check_mark: </th>
   </tr>
 
   <tr>
     <td>Criar testes para a alteração da mensagem para outros usuários</td>
-    <th>Concluída</th>
+    <th> :white_check_mark: </th>
   </tr>
 
   <tr>
     <td> Mostrar indicador de pergunta em anonimato para o autor da pergunta e para o moderador</td>
-    <th>Concluída</th>
+    <th> :white_check_mark: </th>
   </tr>
 
 <tr>
     <td> Testar indicador de pergunta em anonimato para o autor da pergunta e para o moderador  </td>
-    <th>Concluída</th>
+    <th> :white_check_mark: </th>
   </tr>
 
 
