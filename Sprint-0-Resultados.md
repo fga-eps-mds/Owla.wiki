@@ -22,32 +22,19 @@
 
 -------------
 
-## 3. _Burndown Chart_
+### 3. _Burndown Chart_
 
 ![burndown-sprint-2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-0/burndown.png)
 
-## 4. Velocity 
+---------------
+
+### 4. Velocity 
 
 ![burndown-sprint-2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-0/velocity.png)
 
 -------------
 
-## 5. Retrospectiva da _Sprint_
-
-<html>
-<head>
-<style>
-table, th, td {
-    border: 1px solid black;
-    border-collapse: collapse;
-}
-th, td {
-    padding: 5px;
-    text-align: left;
-}
-</style>
-</head>
-<body>
+### 5. Retrospectiva da _Sprint_
 
 | Pontos Positivos | Pontos Negativos | Pontos de melhoria |
 | :----: | :----: | :-----: |
@@ -56,22 +43,26 @@ th, td {
 | Rotatividade do conhecimento | Tamanho da sprint | Mais foco nas reuniões |
 | Produtividade nas reuniões | Standup diário não tão efetivo |  |
 
-## 6. Métricas Coletadas
+----------------
 
-### 6.1. Cobertura de Código e GPA
+### 6. Métricas Coletadas
+
+#### 6.1. Cobertura de Código e GPA
 
 ![gpa](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-0/gpa.jpg)
 
-### 6.2. _Churn_ vs Complexidade de Código
+#### 6.2. _Churn_ vs Complexidade de Código
 
 ![churn](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-0/churn-complexity.png)
 
-### 6.3. Complexidade, Código Duplicado e _Churn_
+#### 6.3. Complexidade, Código Duplicado e _Churn_
  
 ![general-1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-0/general-metrics-1.png)
 ![general-2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-0/general-metrics-2.png)
 ![general-3](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-0/general-metrics-3.png)
 
-## 7. Quadro de Conhecimento
+------------
+
+### 7. Quadro de Conhecimento
 
 ![conhecimento-sprint-1](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/quadro-conhecimento-sprint-1.png)
