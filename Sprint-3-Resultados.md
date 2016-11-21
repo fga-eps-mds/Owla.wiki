@@ -1,10 +1,140 @@
-## 1. _Burndown Chart_
+------
+
+[1. Relato da _Sprint_](#1-relato-da-sprint)
+
+[2. Fechamento da _Sprint_](#1-fechamento-da-sprint)
+
+[3. _Burndown_](#2-burndown)
+
+[4. _Velocity_](#3-velocity)
+
+[5. Retrospectiva](#4-retrospectiva)
+
+[6. Métricas](#6-métricas)
+
+[7. Quadro de Conhecimento](#5-quadro-de-conhecimento)
+
+
+
+------
+
+## 1. Relato da _Sprint_
+
+## 2. Fechamento da _Sprint_
+
+<html>
+<head>
+<style>
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+th, td {
+    padding: 5px;
+    text-align: left;
+}
+</style>
+</head>
+<body>
+
+
+<table style="width:100%">
+  <tr>
+    <th>História</th>
+    <th>Tarefa</th>
+    <th>Status</th>
+  </tr>
+ 
+ <tr>
+     <th rowspan="2">[US1.1]</th> 
+  </tr>
+  <tr>
+    <td>O usuário deve poder buscar uma sala e ter o retorno das que atendem ao filtro especificado por ele</td>
+    <th>Concluída</th>
+  </tr>
+
+
+ <tr>
+     <th rowspan="2">[US6.1]</th> 
+  </tr>
+  <tr>
+    <td>Deve haver um arquivo anexado em uma pergunta que pode ser baixado</td>
+    <th>Concluída</th>
+  </tr>
+
+
+<tr>
+     <th rowspan="2">[US6.2]</th> 
+  </tr>
+  <tr>
+    <td>Deve haver um arquivo anexado em uma resposta que pode ser baixado</td>
+    <th>Concluída</th>
+  </tr>
+
+<tr>
+     <th rowspan="2">[US7.1]</th> 
+  </tr>
+  <tr>
+    <td>Deve-se ter conhecimento de como será realizada a implementação do modo apresentação</td>
+    <th>Concluída</th>
+  </tr>
+
+<tr>
+     <th rowspan="2">[US9.1]</th> 
+  </tr>
+  <tr>
+    <td>Para cada denúncia, deve haver uma notificação para o moderador</td>
+    <th>Concluída</th>
+  </tr>
+
+<tr>
+     <th rowspan="2">[US9.2]</th> 
+  </tr>
+  <tr>
+    <td>Deve haver uma notificação ao autor de uma pergunta para cada resposta dada à pergunta</td>
+    <th>Concluída</th>
+  </tr>
+
+<tr>
+     <th rowspan="2">[US9.3]</th> 
+  </tr>
+  <tr>
+    <td>Deve haver uma notificação ao autor de uma pergunta ou resposta se a mesma foi moderada</td>
+    <th>Concluída</th>
+  </tr>
+
+   <th rowspan="2">[US9.4]</th> 
+  </tr>
+  <tr>
+    <td>Se um membro for banido de uma sala, ele deve ser notificado do ocorrido</td>
+    <th>Concluída</th>
+  </tr>
+
+<th rowspan="2">[US10.1]</th> 
+  </tr>
+  <tr>
+    <td>O ambiente deve estar funcional para incorporar o sistema de atualização em tempo real</td>
+    <th>Concluída</th>
+  </tr>
+
+</table>
+
+</body>
+</html>
+
+**Pontos Planejados:** 51
+
+**Pontos Concluídos:** 51
+
+## 3. _Burndown Chart_
 
 _Última atualização: 01/11_
 
 ![burndown-sp3](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/burndown-sp3.png)
 
-## 2. Retrospectiva da _Sprint_
+## 4. _Velocity_
+
+## 5. Retrospectiva da _Sprint_
 
 | Pontos Positivos | Pontos Negativos | Pontos de Melhoria |
 | :--------------: | :---------------: | :----------------: |
@@ -15,6 +145,6 @@ _Última atualização: 01/11_
 
 
 
-## 3. Métricas Coletadas
+## 6. Métricas Coletadas
 
-## 4. Quadro de Conhecimento
+## 7. Quadro de Conhecimento
