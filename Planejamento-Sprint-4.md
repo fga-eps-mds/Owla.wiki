@@ -11,7 +11,7 @@ As atividades dessa _sprint_ são:
 * Criar funcionalidades para o modo de apresentação de slides
 * Mapear e corrigir possíveis erros de exibição na interface de usuário
 
-OS esforços de refatoração em todo o código com o objetivo de melhorar o valor das métricas coletadas durante o projeto continuarão vigorando durante essa _sprint_. 
+Os esforços de refatoração em todo o código com o objetivo de melhorar o valor das métricas coletadas durante o projeto continuarão vigorando durante essa _sprint_. 
 
 ---------
 
