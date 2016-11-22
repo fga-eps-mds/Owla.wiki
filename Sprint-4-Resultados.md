@@ -27,6 +27,9 @@ Além das funcionalidades propostas no _sprint backlog_, foi adotado um novo [si
 | __[US7.4]__ Eu, como membro de uma sala, desejo responder no feed da página de um slide para sanar determinada dúvida | :white_check_mark: |
 | __[US7.5]__ Eu, como moderador de uma sala, desejo visualizar as perguntas e respostas mais favoritadas primeiro em cada página da apresentação com o objetivo de sanar as dúvidas mais relevantes | :x: |
 
+
+* __Pontuação total:__ 60 pontos
+* __Pontos Concluídos:__ 36 pontos
 ----------------------------------------
 
 ### 3. _Burndown Chart_
