@@ -83,5 +83,4 @@ Devido a esforços de refatoração feitos nesta sprint, os métodos de denúnci
 
 ### 7. Quadro de Conhecimento
 
-
-
+![conhecimento](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-4/conhecimento.png)
