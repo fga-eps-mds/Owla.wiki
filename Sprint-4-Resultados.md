@@ -51,7 +51,7 @@ Além das funcionalidades propostas no _sprint backlog_, foi adotado um novo [si
 
 | Pontos Positivos | Pontos Negativos | Pontos de Melhoria |
 | :--------------: | :--------------: | :----------------: |
-| Pareamento flexível | O Luan foi pra Espanha |  |
+| Pareamento flexível | O Luan foi para Espanha |  |
 | Alocação flexível de histórias | Issues complexas demais |  |
 | Amadurecimento do time |  |  |
 
