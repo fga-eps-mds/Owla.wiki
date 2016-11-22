@@ -251,11 +251,20 @@ De acordo com o [plano de qualidade](https://github.com/fga-gpp-mds/2016.2-Owla/
 
 De acordo com o [plano de qualidade](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Plano-de-Gerenciamento-de-Qualidade), um _score_ acima de 70 é aceitável. Portanto, temos um bom resultado nesta _sprint_.
 
-#### 6.3. Complexidade, código duplicado e _churn_
+#### 6.3. Código duplicado e _Churn_
 
 ![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-1/general-metrics-1.png)
 ![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-1/general-metrics-2.png)
-![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-1/general-metrics-3.png)
+
+Nesta sprint temos um bom resultado, visto que a maioria dos arquivos não possui nenhuma duplicação de código. Os arquivos que possuem um score de duplicação acima de 25 são arquivos de _controller_. Seguindo o princípio do _framework Rails_ de convenção sobre configuração, estes arquivos contém uma estrutura básica, não indicando, assim, um mal resultado da métrica.
+
+
+#### 6.4. Complexidade
+
+![flog-1](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-1/flog-1.png)
+![flog-2](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-1/flog-2.png)
+
+Seguindo o exemplo da sprint passada, nenhum arquivo possui métodos com complexidade maior que 25, indicando um ótimo resultado.
 
 --------
 
