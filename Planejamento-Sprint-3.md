@@ -24,7 +24,13 @@ Juntamente com a implementação e melhora de testes, haverá um foco em melhora
 
 ---------
 
-### 4. Sprint Backlog
+### 4. Pareamento
+
+![par](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/images/sprint-3/pareamento.png)
+
+---------
+
+### 5. Sprint Backlog
 
 A _milestone_ correspondente a esta sprint se encontra [aqui](https://github.com/fga-gpp-mds/2016.2-Owla/milestone/4).
 
@@ -57,7 +63,7 @@ _Observação_: Os membros alocados e a pontuação de cada história se encontr
 
 ---------
 
-### 5. Pontuação da sprint
+### 6. Pontuação da sprint
 
 * __Pontos adicionados__: 8 pontos
 * __Pontos planejados__: 43 pontos
@@ -65,7 +71,7 @@ _Observação_: Os membros alocados e a pontuação de cada história se encontr
 
 ---------
 
-### 6. Observações da sprint
+### 7. Observações da sprint
 
 * __Pontuação de histórias__: De acordo com os pontos de melhoria identificados na [retrospectiva da sprint passada](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Sprint-2-Resultados#5-retrospectiva-da-sprint), a partir desta sprint (até o final do projeto) serão pontuadas as histórias de usuário, ao invés de pontuar as tarefas (como estava sendo feito nas últimas duas sprints). Optou-se por voltar a pontuar as histórias pelo fato de que o esforço gerado para construir e pontuar as tarefas não agregava tanto ao projeto. 
 
