@@ -1,6 +1,6 @@
 ### 1. Relato da _Sprint_
 
-A _sprint_ 0 começou após a apresentação da primeira _release_. Por isso, seu foco principal foi em refatorar a documentação de acordo com o _feedback_ dado no encontro. Porém, ainda assim houveram histórias relacionadas à código e programação, como a adaptação das entidades do sistema com o mecanismo de tempo real e a elaboração de testes de exclusão das próprias entidades.
+A _sprint_ 0 começou após a apresentação da primeira _release_. Por isso, seu foco principal foi em refatorar a documentação de acordo com o _feedback_ dado no encontro. Porém, ainda assim houveram histórias relacionadas à código e programação, como a adaptação das entidades do sistema com o mecanismo de tempo real e a elaboração de testes de exclusão destas entidades.
 
 Além disso, por ser a primeira _sprint_, foi um momento em que dojos foram elaborados para explicar aos membros de MDS o que significava a metodologia ágil e suas diferenças em relação à forma tradicional de desenvolvimento. Assim sendo, foi uma transição para os membros se adaptarem aos novos eventos e formas de desenvolvimento de _software_.
 
@@ -44,7 +44,7 @@ Além disso, por ser a primeira _sprint_, foi um momento em que dojos foram elab
 | Pareamentos efetivos | Ausência de um dos membros | Não deixar pra última hora |
 | Conclusão de todas as histórias | Incompatibilidade de horários dos pares | Mais respeito aos horários |
 | Rotatividade do conhecimento | Tamanho da sprint | Mais foco nas reuniões |
-| Produtividade nas reuniões | Standup diário não tão efetivo |  |
+| | Standup diário não tão efetivo |  |
 
 ----------------
 
@@ -78,4 +78,3 @@ Nessas métricas, deve-se estabelecer uma análise mais cuidadosa. Para isso, ca
 
 ### 7. Quadro de Conhecimento
 
-![conhecimento-sprint-1](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/quadro-conhecimento-sprint-1.png)
