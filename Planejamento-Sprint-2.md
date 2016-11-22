@@ -24,7 +24,13 @@ Essa sprint tem como foco:
 
 ---------
 
-### 4. Sprint Backlog
+### 4. Pareamento
+
+![par](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/images/sprint-2/pareamento.png)
+
+---------
+
+### 5. Sprint Backlog
 
 A _milestone_ correspondente a esta sprint se encontra [aqui](https://github.com/fga-gpp-mds/2016.2-Owla/milestone/3).
 
@@ -96,7 +102,7 @@ _Observação_: Os membros alocados e a pontuação da tarefa se encontram na is
 
 ---------
 
-### 5. Pontuação da sprint
+### 6. Pontuação da sprint
 
 * __Pontos adicionados__: 5 pontos
 * __Pontos planejados__: 33 pontos
@@ -104,7 +110,7 @@ _Observação_: Os membros alocados e a pontuação da tarefa se encontram na is
 
 ---------
 
-### 6. Observações da sprint
+### 7. Observações da sprint
 
 De acordo com os pontos de melhoria apontados na [sprint passada](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Sprint-1-Resultados#5-retrospectiva-da-sprint), foram feitas as seguintes mudanças para esta _sprint_:
 
