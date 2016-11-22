@@ -78,3 +78,5 @@ Nessas métricas, deve-se estabelecer uma análise mais cuidadosa. Para isso, ca
 
 ### 7. Quadro de Conhecimento
 
+![conhecimento](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-0/conhecimento.png)
+
