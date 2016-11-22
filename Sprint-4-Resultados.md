@@ -33,6 +33,8 @@ Além das funcionalidades propostas no _sprint backlog_, foi adotado um novo sis
 
 ![burndown-sprint-2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-4/burndown.png)
 
+É interessante notar que os pontos pararam de ser queimados aproximadamente no meio da _sprint_, pois representa as funcionalidades que a equipe não decidiu implementar e não conseguiu terminar. Porém, isso não significa que a equipe parou de trabalhar na aplicação. Como supracitado no relato, implementamos um novo [sistema de _issues_](https://github.com/crabsolutions/2016.2-owla/issues) para resolver _bugs_ que não foram mapeados no planejamento, não refletindo no _burndown_ portanto.
+
 -------------------------
 
 ### 4. _Velocity_
