@@ -14,6 +14,7 @@ Foi também realizado o teste TDD (Test Driven Development), no qual buscou test
 - Sistema de notificações
 
 Com a aplicação do TDD percebeu-se bons resultados, no qual teve-se um _feedback_ mais rápido das funcionalidades que foram implementadas, um código mais limpo, onde esse estava mais visível para se encontrar os erros, fácil refatoração, pois vê o que estar afetando o sistema é mais acessível e por fim, um código mais flexível, já que ao escrever os testes foram separados em pequenos "pedaços", fazendo que o código esteja menos acoplado.
+
 ---------
 
 ### 2. Papéis
