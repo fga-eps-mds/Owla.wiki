@@ -208,5 +208,4 @@ Nesta sprint, tem-se um bom resultado geral. Percebe-se o aumento da complexidad
 
 ### 7. Quadro de Conhecimento
 
-
-
+![conhecimento](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-2/conhecimento.png)
