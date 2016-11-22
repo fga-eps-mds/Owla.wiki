@@ -10,7 +10,7 @@ Houve uma funcionalidade extra que a equipe sentiu ser interessante implementar 
 
 Além dessa acima, outras duas funcionalidades não foram implementadas na _sprint_, relacionadas ao modo apresentação. É interessante notar que o modo apresentação consiste na apresentação de slides apenas em tela cheia. A apresentação de slides dentro da aplicação foi implementada e funciona normalmente. 
 
-Além das funcionalidades propostas no _sprint backlog_, foi adotado um novo sistema de _issues_, onde foram catalogados todos os _bugs_ e inconsistências encontrados na aplicação por qualquer um dos membros. Esse sistema foi bastante efetivo por permitir que os membros escolhessem quais problemas desejavam responder e com quem queriam parear, ou mesmo se não queriam parear. O ótimo resultado dessa prática pôde ser visto no fato de que 28 _issues_ já foram resolvidas. 
+Além das funcionalidades propostas no _sprint backlog_, foi adotado um novo [sistema de _issues_](https://github.com/crabsolutions/2016.2-owla/issues), onde foram catalogados todos os _bugs_ e inconsistências encontrados na aplicação por qualquer um dos membros. Esse sistema foi bastante efetivo por permitir que os membros escolhessem quais problemas desejavam responder e com quem queriam parear, ou mesmo se não queriam parear. O ótimo resultado dessa prática pôde ser visto no fato de que 28 _issues_ já foram resolvidas. 
 
 -------------------------
 
