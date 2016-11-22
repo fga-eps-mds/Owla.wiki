@@ -62,17 +62,21 @@ De acordo com o [plano de qualidade](https://github.com/fga-gpp-mds/2016.2-Owla/
 
 De acordo com o [plano de qualidade](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Plano-de-Gerenciamento-de-Qualidade), um _score_ acima de 70 é aceitável. Portanto, temos um bom resultado na primeira _sprint_.
 
-#### 6.3. Complexidade, Código Duplicado e _Churn_
+#### 6.3. Código Duplicado e _Churn_
  
 ![general-1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-0/general-metrics-1.png)
 ![general-2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-0/general-metrics-2.png)
-![general-3](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-0/general-metrics-3.png)
 
 Nessas métricas, deve-se estabelecer uma análise mais cuidadosa. Para isso, cada métrica vai ser avaliada individualmente. Antes, porém, deve-se comentar que as métricas de _churn_ deve ser avaliada indivualmente de acordo com o sentimento da equipe em relação ao arquivo em questão. Isso porque, quantidade de vezes que um arquivo foi alterado PODE identificar uma lógica mal-escrita, porém pode ser apenas parte natural do processo de desenvolvimento. Por conta disso, no plano não foram definidos valores exatos para aceitar essa métrica e a equipe deve debater sobre os arquivos para analisar se o mesmo está mal escrito ou apenas sendo incrementado.
 
-- Complexity: De acordo com o plano, a complexidade deve ter um índice menor que 25. Tirando os arquivos de teste, que não são avaliados no CodeClimate, tem-se um bom resultado nessa _sprint_. Poucos arquivos superam o índice de 25. 
+- Duplication: Um índice aceitável para a duplicação é um valor menor que 25. A maioria dos arquivos contém um valor inferior ao que é definido como aceitável, consistindo em um bom resultado.
 
-- Duplication: De forma análoga à métrica acima, um índice aceitável para a duplicação é um menor que 25. Tirando os arquivos de teste, que não são avaliados no CodeClimate, nessa _sprint_ temos bons resultados. A maioria dos arquivos contém um valor inferior ao que é definido como aceitável.
+#### 6.4. Complexidade
+
+![flog-1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-0/flog-1.png)
+![flog-2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-0/flog-2.png)
+
+Como visto no resultado acima, nenhum arquivo supera o índice de 25 pontos de complexidade, sendo um excelente resultado. 
 
 ------------
 
