@@ -1,6 +1,9 @@
 
 ### 1. Relato da _Sprint_
 
+Essa sprint foi marcada pela adição de features que tinham como objetivo a interação entre usuários, além das perguntas e respostas. Isso consistiu de adicionar a opção de favoritar uma pergunta ou resposta, denunciar uma pergunta ou resposta e até mesmo remover um membro de uma sala por comportamento inadequado.
+
+Além disso, houve a dívida técnica da sprint 1 de configurar o ambiente dos membros com o novo banco de dados que será utilizado para adotar a tecnologia realtime. Porém, mesmo nessa sprint, não foi alcançado o fechamento desta dívida, sendo repassada para a próxima sprint.
 
 -------------------------
 
@@ -179,22 +182,27 @@ th, td {
 
 De acordo com o [plano de qualidade](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Plano-de-Gerenciamento-de-Qualidade), um resultado de GPA acima de 3 é aceitável. Portanto, temos um bom resultado na terceira _sprint_.
 
+Além disso, houve o aumento de 2% na cobertura de código desde a sprint passada, consistindo um sólido avanço.
+
 #### 6.2. _Churn_ vs Complexidade de Código
 
 ![churn-vs](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-2/churn-complexity.png)
 
 De acordo com o [plano de qualidade](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Plano-de-Gerenciamento-de-Qualidade), um índice acima de 70 é aceitável. Portanto, temos um bom resultado na terceira _sprint_.
 
-#### 6.3. Complexidade, código duplicado e _churn_
+#### 6.3. Código duplicado e _Churn_
 
-![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-2/general-metrics-1.png)
-![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-2/general-metrics-2.png)
-![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-2/general-metrics-3.png)
-![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-2/general-metrics-4.png)
+![c-d-c-1](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-2/general-metrics-1.png)
+![c-d-c-2](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-2/general-metrics-2.png)
 
-- Complexity: Mantendo o desempenho das _sprints_ anteriores, tem-se um bom desempenho aqui com a maioria dos arquivos com índice abaixo de 25.
+Nesta _sprint_ temos um bom resultado, visto que a maioria dos arquivos não possui nenhuma duplicação de código. Os arquivos que possuem um score de duplicação acima de 25 são arquivos de controller. Seguindo o princípio do framework Rails de convenção sobre configuração, estes arquivos contém uma estrutura básica, não indicando, assim, um mal resultado da métrica.
 
-- Duplication: Mantendo o desempenho das _sprints_ anteriores, tem-se um bom desempenho aqui com a maioria dos arquivos com índice abaixo de 25.
+#### 6.4. Complexidade
+
+![flog-1](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-2/flog-1.png)
+![flog-2](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-2/flog-2.png)
+
+Nesta sprint, tem-se um bom resultado geral. Percebe-se o aumento da complexidade de 2 arquivos que ultrapassa o valor aceitável definido no plano de qualidade. Isso os torna, portanto, centro de futuras refatorações para que voltem a ter um valor aceitável.
 
 -------------------------
 
