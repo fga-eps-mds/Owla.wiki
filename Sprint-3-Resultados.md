@@ -1,5 +1,14 @@
 ### 1. Relato da _Sprint_
 
+Sendo essa a primeira sprint de duas semanas do projeto, o resultado final foi bastante proveitoso. Utilizando o TDD (_Test Driven Development_), três features foram implementadas, sendo essas:
+- Realizar Busca
+- Administrar arquivos
+- Sistema de notificações
+
+Além disso, foi realizado um estudo de viabilidade para a implementação do modo de apresentação de slides que incorporasse todos os recursos do sistema para cada página do slide.
+
+Todas as funcionalidades propostas para esta sprint foram implementadas, exceto a dívida técnica de "Configurar ambiente dos membros", pois houveram impedimentos que impossibilitaram a configuração do ambiente de todos os membros para o novo modelo de arquitetura do projeto.
+
 --------
 
 ### 2. Fechamento da _Sprint_
@@ -57,12 +66,19 @@
 
 ![cvc](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-3/churn-complexity.png)
 
-#### 6.3. Complexidade, código duplicado e churn
+#### 6.3. Código duplicado e Churn
 
 ![gm1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-3/general-metrics-1.png)
 ![gm2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-3/general-metrics-2.png)
-![gm3](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-3/general-metrics-3.png)
-![gm4](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-3/general-metrics-4.png)
+
+Seguindo o exemplo da sprint passada, somente os arquivos de _controller_ manteram um índice acima de 25, indicando que, de forma geral, a complexidade do código está em um nível aceitável. 
+
+#### 6.4. Complexidade
+
+![flog-1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-3/flog-1.png)
+![flog-2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Owla/images/sprint-3/flog-2.png)
+
+Nesta sprint temos um aumento de complexidade em alguns métodos, visto que as funcionalidades existentes foram incrementadas, e, portanto, ficaram mais complexas. Esses métodos serão alvos de refatoração na sprint seguinte.
 
 --------
 
