@@ -30,6 +30,7 @@ Além das funcionalidades propostas no _sprint backlog_, foi adotado um novo [si
 
 * __Pontuação total:__ 60 pontos
 * __Pontos Concluídos:__ 36 pontos
+
 ----------------------------------------
 
 ### 3. _Burndown Chart_
