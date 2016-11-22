@@ -23,7 +23,13 @@ Essa sprint tem como foco:
 
 ---------
 
-### 4. Sprint Backlog
+### 4. Pareamento
+
+![par](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/images/sprint-1/pareamento.png)
+
+---------
+
+### 5. Sprint Backlog
 
 A _milestone_ correspondente a esta sprint se encontra [aqui](https://github.com/fga-gpp-mds/2016.2-Owla/milestone/2).
 
@@ -80,7 +86,7 @@ _Observação_: Os membros alocados e a pontuação da tarefa se encontram na is
 
 ---------
 
-### 5. Pontuação da sprint
+### 6. Pontuação da sprint
 
 * __Pontos adicionados__: 0 pontos
 * __Pontos planejados__: 39 pontos
@@ -88,9 +94,9 @@ _Observação_: Os membros alocados e a pontuação da tarefa se encontram na is
 
 ---------
 
-### 6. Mudanças nesta sprint
+### 7. Mudanças nesta sprint
 
-#### 6.1. Processo
+#### 7.1. Processo
 
 * __Mudança na pontuação das funcionalidades__: nesta sprint serão pontuadas as tarefas de cada história, ao invés da história em si
 * __Mudança no valor de um ponto__: nesta sprint, um ponto para a equipe significa realizar um CRUD básico sem as views		
@@ -98,6 +104,6 @@ _Observação_: Os membros alocados e a pontuação da tarefa se encontram na is
 * __Mudança na construção do burndown__: nesta sprint o burndown é relativo a tarefas, e não a histórias		
 * __Nova política de standups__: os standups ocorrerão às terças, quartas e quintas somente, pelo fato da disponibilidade dos membros ser reduzida
 
-#### 6.2. Produto
+#### 7.2. Produto
 
 * Não houveram mudanças em relação ao escopo do produto a ser desenvolvido
