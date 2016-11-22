@@ -34,9 +34,9 @@
 
 | Pontos Positivos | Pontos Negativos | Pontos de Melhoria |
 | :--------------: | :--------------: | :----------------: |
-| | | |
-| | | |
-| | | |
+| Pareamento flexível | O Luan foi pra Espanha |  |
+| Alocação flexível de histórias | Issues complexas demais |  |
+| Amadurecimento do time |  |  |
 
 -------------------------
 
@@ -55,8 +55,6 @@
 ![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-4/general-metrics-1.png)
 ![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-4/general-metrics-2.png)
 ![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-4/general-metrics-3.png)
-![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-4/general-metrics-4.png)
-![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-4/general-metrics-5.png)
 
 -------------------------
 
