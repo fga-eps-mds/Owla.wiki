@@ -270,3 +270,5 @@ Seguindo o exemplo da sprint passada, nenhum arquivo possui métodos com complex
 
 ### 7. Quadro de Conhecimento
 
+![conhecimento](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-1/conhecimento.png)
+
