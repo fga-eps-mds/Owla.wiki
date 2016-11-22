@@ -50,11 +50,21 @@
 
 ![churn-vs](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-4/churn-complexity.png)
 
-#### 6.3. Complexidade, código duplicado e _churn_
+#### 6.3. Código duplicado e _Churn_
 
 ![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-4/general-metrics-1.png)
 ![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-4/general-metrics-2.png)
 ![c-d-c](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-4/general-metrics-3.png)
+
+Devido a esforços de refatoração feitos nesta sprint, os arquivos de _controller_ tiveram uma redução de duplicação significativa, sendo que alguns destes arquivos entraram no nível aceitável definido no [plano de qualidade](https://github.com/fga-gpp-mds/2016.2-Time03-Owla/wiki/Plano-de-Gerenciamento-de-Qualidade).
+
+### 6.4. Complexidade
+
+![flog-1](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-4/flog-1.png)
+![flog-2](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-4/flog-2.png)
+![flog-3](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/sprint-4/flog-3.png)
+
+Devido a esforços de refatoração feitos nesta sprint, os métodos de denúncia de questão e resposta tiveram seus scores diminuídos, de forma a levar seus valores a níveis aceitáveis. Além disso, outros três métodos permaneceram a níveis pouco acima do aceitável. De forma geral, a complexidade do código está excelente.
 
 -------------------------
 
