@@ -32,7 +32,7 @@ Os esforços de refatoração em todo o código com o objetivo de melhorar o val
 
 A _milestone_ correspondente a esta sprint se encontra [aqui](https://github.com/fga-gpp-mds/2016.2-Owla/milestone/5).
 
-_Observação_: Os membros alocados e a pontuação de cada história se encontra na sua respectiva issue.
+_Observação_: A pontuação de cada história se encontra na sua respectiva issue.
 
 * __Histórias de Usuário__
 
