@@ -188,4 +188,4 @@ De acordo com o planejamento abaixo, o número de Pontos Planejados para a segun
 
 ##  __Planejamento Final__
 
-Após as devidas repontuações das histórias contidas no _Product Backlog_ em cada _sprint_, tem-se o total de 161 pontos.
+Após as devidas repontuações das histórias contidas no _Product Backlog_ em cada _sprint_, tem-se o total de __161 pontos__.
