@@ -3,7 +3,7 @@
 
 Sendo esta última sprint do projeto, as últimas funcionalidades descritas no _product backlog_ foram realizadas. Sendo estas:
 
-- Realizar busca de questões (por palavras-chave e por marcadores)
+- Realizar busca de questões (por palavras-chave e por marcadores) e tópicos
 - Modo apresentação (em parte)
 
 Houve uma funcionalidade extra que a equipe sentiu ser interessante implementar nesta última _sprint_ (modo anônimo geral). Porém, no decorrer da mesma, a equipe percebeu que haviam questões mais prioritárias e essa funcionalidade já está presente na aplicação, de certa forma. 
