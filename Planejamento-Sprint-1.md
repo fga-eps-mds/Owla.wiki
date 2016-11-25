@@ -74,13 +74,13 @@ _Observação_: Os membros alocados e a pontuação da tarefa se encontram na is
 
 * __Histórias Técnicas__
 
-  * __[TUS10]__ Adaptar entidades com o mecanismo de atualização em tempo real
+  * (História adicionada) __[TUS10]__ Adaptar entidades com o mecanismo de atualização em tempo real
     * [__[T10.1]__ Configurar banco de dados com o Postgres](https://github.com/fga-gpp-mds/2016.2-Owla/issues/39)
     * [__[T10.2]__ Configurar Redis](https://github.com/fga-gpp-mds/2016.2-Owla/issues/40)
     * [__[T10.3]__ Configurar ambiente dos membros](https://github.com/fga-gpp-mds/2016.2-Owla/issues/41)
     * [__[T10.4]__ Refatorar o documento de arquitetura](https://github.com/fga-gpp-mds/2016.2-Owla/issues/42)
     * [__[T10.5]__ Refatorar código para adaptar o sistema](https://github.com/fga-gpp-mds/2016.2-Owla/issues/43)
-  * __[TUS11]__ Configurar Slack
+  * (História adicionada) __[TUS11]__ Configurar Slack
     * [__[T11.1]__ Configurar integrações com o Github, Travis e CodeClimate](https://github.com/fga-gpp-mds/2016.2-Owla/issues/44)
     * [__[T11.2]__ Criar canais de discussão](https://github.com/fga-gpp-mds/2016.2-Owla/issues/45)
 
@@ -88,8 +88,9 @@ _Observação_: Os membros alocados e a pontuação da tarefa se encontram na is
 
 ### 6. Pontuação da sprint
 
-* __Pontos adicionados__: 0 pontos
-* __Pontos planejados__: 39 pontos
+* __Pontos de dívida técnica__: 0 pontos
+* __Pontos adicionados__: 15 pontos
+* __Pontos planejados__: 24 pontos
 * __Pontuação total__: 39 pontos
 
 ---------
