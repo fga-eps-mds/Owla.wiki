@@ -17,6 +17,8 @@ Os esforços de refatoração em todo o código com o objetivo de melhorar o val
 
 ### 2. Papéis
 
+* __Product Owner__: Vitor Barbosa
+* __Scrum Master__: Victor Navarro
 
 ---------
 
