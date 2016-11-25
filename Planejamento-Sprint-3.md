@@ -7,7 +7,7 @@ Sendo esta a primeira _sprint_ do projeto com duração prolongada (duas semanas
 
 Juntamente com a implementação e melhora de testes, haverá um foco em melhorar a qualidade do código já produzido. Para isso, haverão esforços de refatoração em todo o código com o objetivo de melhorar o valor das métricas coletadas durante o projeto.
 
-Nesta _sprint_ utilizamos a técnica de _test driven development_, em que os testes devem ser feitos antes de implementar a funcionalidade. Isso permite que uma funcionalidade atenda, desde sua origem, todos os critérios de aceitação impostos pelo cliente, visto que os mesmos são incorporados à aplicação em forma de testes, que restringem a funcionalidade a ser criada. Além do mais, outro benefício é a cobertura de testes de 100% das funcionalidades implementadas, visto que a mesma é escrita de forma a atender os testes. As histórias escolhidas para a _sprint_ foram:
+Nesta _sprint_ será utilizada a técnica de _test driven development_, em que os testes devem ser feitos antes de implementar a funcionalidade. Isso permite que uma funcionalidade atenda, desde sua origem, todos os critérios de aceitação impostos pelo cliente, visto que os mesmos são incorporados à aplicação em forma de testes, que restringem a funcionalidade a ser criada. Além do mais, outro benefício é a cobertura de testes de 100% das funcionalidades implementadas, visto que a mesma é escrita de forma a atender os testes. As histórias escolhidas para a _sprint_ foram:
 
 - Realizar Busca
 - Administrar arquivos
