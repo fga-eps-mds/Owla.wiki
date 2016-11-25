@@ -44,7 +44,7 @@ _Observação_: A pontuação de cada história se encontra na sua respectiva is
 
   * __[FT04]__ Modo Anônimo
 
-    * [__[US4.3]__ Eu, como membro, desejo ativar o modo anônimo na aplicação com o objetivo de não revelar minha identidade](https://github.com/fga-gpp-mds/2016.2-Owla/issues/109)
+    * (História adicionada) [__[US4.3]__ Eu, como membro, desejo ativar o modo anônimo na aplicação com o objetivo de não revelar minha identidade](https://github.com/fga-gpp-mds/2016.2-Owla/issues/109)
 
   * __[FT07]__ Modo apresentação
 
@@ -58,6 +58,7 @@ _Observação_: A pontuação de cada história se encontra na sua respectiva is
 
 ### 5. Pontuação da sprint
 
+* __Pontos de dívida técnica__: 0 pontos
 * __Pontos adicionados__: 3 pontos
 * __Pontos planejados__: 62 pontos
 * __Pontuação total__: 65 pontos
