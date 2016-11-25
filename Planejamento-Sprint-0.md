@@ -46,6 +46,7 @@ _Observação_: Os membros alocados e a pontuação da história se encontram na
 
 ### 6. Pontuação da sprint
 
+* __Pontos de dívida técnica__: 0 pontos
 * __Pontos adicionados__: 0 pontos
 * __Pontos planejados__: 20 pontos
 * __Pontuação total__: 20 pontos
