@@ -5,6 +5,8 @@ Sendo essa a primeira sprint de duas semanas do projeto, o resultado final foi b
 - Administrar arquivos
 - Sistema de notificações
 
+É importante notar que as mesmas foram realizadas com todos os benefícios da técnica descritos na [página de planejamento](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Planejamento-Sprint-3). Isto é, essas funcionalidades apresentam 100% de cobertura de testes, por exemplo. Outra vantagem a ser comentada é que a implementação corresponde exatamente ao esperado pela equipe, visto que os critérios de aceitação foram a base para a criação do código.
+
 Além disso, foi realizado um estudo de viabilidade para a implementação do modo de apresentação de slides que incorporasse todos os recursos do sistema para cada página do slide.
 
 Todas as funcionalidades propostas para esta sprint foram implementadas, exceto a dívida técnica de "Configurar ambiente dos membros", pois houveram impedimentos que impossibilitaram a configuração do ambiente de todos os membros para o novo modelo de arquitetura do projeto.
