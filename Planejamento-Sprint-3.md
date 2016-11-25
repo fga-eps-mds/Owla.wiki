@@ -73,9 +73,9 @@ _Observação_: Os membros alocados e a pontuação de cada história se encontr
 
 ### 6. Pontuação da sprint
 
-* __Pontos adicionados__: 8 pontos
+* __Pontos adicionados__: 5 pontos
 * __Pontos planejados__: 43 pontos
-* __Pontuação total__: 51 pontos
+* __Pontuação total__: 48 pontos
 
 ---------
 
