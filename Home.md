@@ -31,4 +31,4 @@ De acordo com o [plano de GCS](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/P
 
 * [Fork](https://github.com/crabsolutions/2016.2-Owla)
 
-## [Link para a Aplicação no Ar](https://owla.lappis.rocks)
+## [Link da aplicação](https://owla.lappis.rocks)
