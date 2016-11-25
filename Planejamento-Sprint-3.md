@@ -78,11 +78,18 @@ _Observação_: Os membros alocados e a pontuação de cada história se encontr
 
 ---------
 
-### 7. Observações da sprint
+### 7. Mudanças nesta sprint
 
-* __Pontuação de histórias__: De acordo com os pontos de melhoria identificados na [retrospectiva da sprint passada](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Sprint-2-Resultados#5-retrospectiva-da-sprint), a partir desta sprint (até o final do projeto) serão pontuadas as histórias de usuário, ao invés de pontuar as tarefas (como estava sendo feito nas últimas duas sprints). Optou-se por voltar a pontuar as histórias pelo fato de que o esforço gerado para construir e pontuar as tarefas não agregava tanto ao projeto. 
+#### 7.1. Em relação ao Processo
+
+* __Pontuação de histórias__: De acordo com os pontos de melhoria identificados na [retrospectiva da sprint passada](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Sprint-2-Resultados#5-retrospectiva-da-sprint), a partir desta sprint (até o final do projeto) serão pontuadas as histórias de usuário, ao invés de pontuar as tarefas (como estava sendo feito nas últimas duas sprints). Optou-se por voltar a pontuar as histórias pelo fato de que o esforço gerado para construir e pontuar as tarefas não agregava tanto ao projeto.
 
 * __Pareamento com três integrantes__: o número de funcionalidades definidas para esta _sprint_ não foi igual ao número de duplas do projeto (5 duplas). Isto se deu pelo fato de que as próximas funcionalidades a serem implementadas (e que se encontram no [product backlog](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Product-Backlog)) precisarão que as funcionalidades desta _sprint_ estejam em funcionamento. Com isso, duas funcionalidades desta _sprint_ foram alocadas para três membros.
 
+#### 7.2. Em relação ao Produto
 
+* Não houve nenhuma mudança em relação ao escopo da aplicação.
 
+#### 7.3. Em relação as Métricas
+
+* Nesta sprint haverá um esforço para refatorar a funcionalidade de denúncia, pois dois métodos desta funcionalidade apresentaram valores de complexidade acima do aceitável. Além disso, o esforço para melhora da cobertura de código da aplicação continuará a ser aplicado.
