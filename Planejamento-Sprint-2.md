@@ -111,11 +111,19 @@ _Observação_: Os membros alocados e a pontuação da tarefa se encontram na is
 
 ---------
 
-### 7. Observações da sprint
+### 7. Mudanças nesta _sprint_
 
-De acordo com os pontos de melhoria apontados na [sprint passada](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Sprint-1-Resultados#5-retrospectiva-da-sprint), foram feitas as seguintes mudanças para esta _sprint_:
+#### 7.1. Em relação ao Processo
 
-* __Mudança na política de standups__: A partir desta sprint, os standups ocorrerão todos os dias, exceto sexta-feira e domingo, por causa da disponibilidade dos integrantes em se reunir presencialmente
+* __Melhor divisão dos pontos das tasks__: Anteriormente, as tarefas estavam sendo divididas entre tarefas de implementação e testes. A equipe percebeu que isso estava errado, visto que uma funcionalidade e seu teste são indissociáveis. Dessa forma, a pontuação para uma tarefa já inclui o esforço relativo ao seu teste.
 
-* __Melhor divisão dos pontos das tarefas__: na sprint passada, foi notado pela equipe que algumas tarefas estavam simples demais para serem pontuadas, além de que estava sendo feita a separação de tarefas de criação de funcionalidades e tarefas de testes destas funcionalidades, o que não condizia com o conceito de funcionalidade pronta, proposto pela equipe, que diz que uma funcionalidade pronta tem estar codificada e testada.
+* __Melhorar política de _standups___: Os _standups_ foram reduzidos à quantidade de três por semana, ocorrendo nas terças, quintas e sábados. Isso está relacionado à falta de efetividade dos _standups_.
+
+#### 7.2. Em relação ao Produto
+
+* Não houve nenhuma mudança em relação ao escopo da aplicação.
+
+#### 7.3. Em relação as Métricas
+
+* Nesta sprint o único esforço relacionado a metricas será o aumento da cobertura de testes, pois os resultados coletados das outras métricas esta satisfatório.
 
