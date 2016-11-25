@@ -18,6 +18,7 @@ Além das funcionalidades propostas no _sprint backlog_, foi adotado um novo [si
 
 | Histórias | Status |
 | ------- | :----: |
+| __[US1.2]__ Eu, como membro de uma sala, desejo buscar tópicos de meu interesse com o objetivo de contribuir com uma discussão  | :white_check_mark: |
 | __[US1.3]__ Eu, como membro de uma sala, desejo buscar questões com o objetivo de sanar determinada dúvida | :white_check_mark: |
 | __[US1.4]__ Eu, como membro de uma sala, desejo buscar perguntas baseado em marcadores com o objetivo de achar itens de forma mais rápida | :white_check_mark: |
 | __[US4.3]__ Eu, como membro, desejo ativar o modo anônimo na aplicação com o objetivo de não revelar minha identidade | :x: |
@@ -28,8 +29,8 @@ Além das funcionalidades propostas no _sprint backlog_, foi adotado um novo [si
 | __[US7.5]__ Eu, como moderador de uma sala, desejo visualizar as perguntas e respostas mais favoritadas primeiro em cada página da apresentação com o objetivo de sanar as dúvidas mais relevantes | :x: |
 
 
-* __Pontuação total:__ 60 pontos
-* __Pontos Concluídos:__ 36 pontos
+* __Pontuação total:__ 65 pontos
+* __Pontos Concluídos:__ 41 pontos
 
 ----------------------------------------
 
