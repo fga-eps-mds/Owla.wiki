@@ -38,6 +38,7 @@ _Observação_: Os membros alocados e a pontuação de cada história se encontr
 
   * __[FT01]__ Realizar Busca
 
+    * [__[US1.2]__ Eu, como membro de uma sala, desejo buscar tópicos de meu interesse com o objetivo de contribuir com uma discussão](https://github.com/fga-gpp-mds/2016.2-Owla/issues/114)
     * [__[US1.3]__ Eu, como membro de uma sala, desejo buscar questões com o objetivo de sanar determinada dúvida](https://github.com/fga-gpp-mds/2016.2-Owla/issues/103)
     * [__[US1.4]__ Eu, como membro de uma sala, desejo buscar perguntas baseado em marcadores com o objetivo de achar itens de forma mais rápida](https://github.com/fga-gpp-mds/2016.2-Owla/issues/104)
 
@@ -58,8 +59,8 @@ _Observação_: Os membros alocados e a pontuação de cada história se encontr
 ### 5. Pontuação da sprint
 
 * __Pontos adicionados__: 3 pontos
-* __Pontos planejados__: 57 pontos
-* __Pontuação total__: 60 pontos
+* __Pontos planejados__: 62 pontos
+* __Pontuação total__: 65 pontos
 
 ---------
 
