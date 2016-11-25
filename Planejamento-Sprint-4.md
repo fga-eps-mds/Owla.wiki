@@ -67,8 +67,18 @@ _Observação_: A pontuação de cada história se encontra na sua respectiva is
 
 ---------
 
-### 6. Observações da sprint
+### 6. Mudanças nesta _sprint_
 
-* __Pareamento flexível__: foi definido que os pareamentos dessa sprint serão abertos, isto é, os membros poderão se comunicar e decidir trabalhar em determinada _feature_ sem necessariamente estarem alocados para ela. Logicamente, haverá um trabalho de supervisão do membro que possui um nível técnico maior na tecnologia utilizada para construção ou evolução da funcionalidade. Esta abordagem foi adotada tendo em vista a grande demanda por conhecimento em áreas específicas do desenvolvimento, como Ajax, Javascript e web sockets, por parte de toda a equipe sendo que o prazo final da disciplina não daria a oportunidade de algumas pessoas terem contato com tais recursos.
+#### 6.1. Em relação ao Processo
 
-* __Issues paralelas__: já havia sido adotado um sistema de issues paralelas no repositório oficial da Organização do time. Nesse sistema, issues sobre bugs e melhorias são criadas a qualquer momento e por qualquer pessoa, assim como os membros podem auto assinar ou marcar outro para trabalhar na _issue_. Há um controle de prioridades dessas _issues_ através de tags do próprio Github, como por exemplo, "bug", "critical" ou "layout". A utilização desse sistema será intensificada durante essa _sprint_. Essa estratégia foi adotada em frente a demanda por agilidade na correção de bugs, melhoria do layout e aplicação de técnicas de DevOps necessárias para agilizar os processos dentro do time tendo em vista a aproximação do prazo de entrega. Essas issues podem ser visualizadas [aqui](https://github.com/crabsolutions/2016.2-Owla/issues).
+* __Pareamento flexível__: foi definido que os pareamentos dessa sprint serão abertos, isto é, os membros poderão se comunicar e decidir trabalhar em determinada feature sem necessariamente estarem alocados para ela. Logicamente, haverá um trabalho de supervisão do membro que possui um nível técnico maior na tecnologia utilizada para construção ou evolução da funcionalidade. Esta abordagem foi adotada tendo em vista a grande demanda por conhecimento em áreas específicas do desenvolvimento, como Ajax, Javascript e web sockets, por parte de toda a equipe sendo que o prazo final da disciplina não daria a oportunidade de algumas pessoas terem contato com tais recursos.
+
+* __Issues paralelas__: já havia sido adotado um sistema de issues paralelas no repositório oficial da Organização do time. Nesse sistema, issues sobre bugs e melhorias são criadas a qualquer momento e por qualquer pessoa, assim como os membros podem auto assinar ou marcar outro para trabalhar na issue. Há um controle de prioridades dessas issues através de tags do próprio Github, como por exemplo, "bug", "critical" ou "layout". A utilização desse sistema será intensificada durante essa sprint. Essa estratégia foi adotada em frente a demanda por agilidade na correção de bugs, melhoria do layout e aplicação de técnicas de DevOps necessárias para agilizar os processos dentro do time tendo em vista a aproximação do prazo de entrega. Essas issues podem ser visualizadas aqui.
+
+#### 6.2. Em relação ao Produto
+
+* Foi adicionada uma história relacionada ao modo anônimo geral da aplicação. Essa funcionalidade tem como objetivo permitir que o usuário configure apenas uma vez o anonimato em suas perguntas e respostas.
+
+#### 6.3. Em relação as Métricas
+
+* O esforço para refatoração da funcionalidade de denúncia continuará, além do esforço para aumentar a cobertura de testes. Nas _controllers_, será objetivada a redução de duplicação de código.
