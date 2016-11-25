@@ -80,6 +80,6 @@ Sobre o resultado dos índices, é possível perceber que, na primeira sprint, o
 
 ![evm-geral](https://github.com/fga-gpp-mds/2016.2-owla/wiki/images/evm/cv-sv.png)
 
-É possível observar no gráfico acima que a variação do custo (CV) e a variação do prazo (SV) coincidem pois a variação do custo é a subtração entre o valor agregado e o valor real e a variação do prazo é a subtração entre o valor agregado e o valor planejado. Como o valor planejado e o valor real coincidem durante toda a release, os índices também coincidem.
+É possível observar no gráfico acima que a variação do custo (CV) e a variação do prazo (SV) coincidem pois a variação do custo (CV) é a subtração entre o valor agregado e o valor real e a variação do prazo (SV) é a subtração entre o valor agregado e o valor planejado. Como o valor planejado e o valor real coincidem durante toda a release, os índices também coincidem.
 
-Sobre o resultado deste índice, é possível perceber que a variação do custo é negativa na primeira _sprint_, já que o valor agregado terminou abaixo do valor real. Porém nas outras _sprints_ o índice fica positivo, indicando que o valor agregado terminou acima do valor real. De forma análoga, a variação do custo termina negativa na primeira _sprint_ e positiva nas _sprints_ seguintes.
+Sobre o resultado deste índice, é possível perceber que a variação do custo (CV) é negativa na primeira _sprint_, já que o valor agregado terminou abaixo do valor real. Porém nas outras _sprints_ o índice fica positivo, indicando que o valor agregado terminou acima do valor real. De forma análoga, a variação do prazo (SV) termina negativa na primeira _sprint_ e positiva nas _sprints_ seguintes.
