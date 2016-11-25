@@ -7,13 +7,11 @@ Sendo esta a primeira _sprint_ do projeto com duração prolongada (duas semanas
 
 Juntamente com a implementação e melhora de testes, haverá um foco em melhorar a qualidade do código já produzido. Para isso, haverão esforços de refatoração em todo o código com o objetivo de melhorar o valor das métricas coletadas durante o projeto.
 
-Foi também realizado o teste TDD (Test Driven Development), no qual buscou testar as funcionalidades antes que elas fossem implementadas. O TDD tem como objetivo permitir que o _software_ tenha um código mais limpo, coeso e menos acoplado, sendo que para que se possa obter essas práticas, aplica-se "boas práticas" quando estar desenvolvendo o sistema. Essa atividade na seguintes _features_:
+Nesta _sprint_ utilizamos a técnica de _test driven development_, em que os testes devem ser feitos antes de implementar a funcionalidade. Isso permite que uma funcionalidade atenda, desde sua origem, todos os critérios de aceitação impostos pelo cliente, visto que os mesmos são incorporados à aplicação em forma de testes, que restringem a funcionalidade a ser criada. Além do mais, outro benefício é a cobertura de testes de 100% das funcionalidades implementadas, visto que a mesma é escrita de forma a atender os testes. As histórias escolhidas para a _sprint_ foram:
 
 - Realizar Busca
 - Administrar arquivos
 - Sistema de notificações
-
-Com a aplicação do TDD percebeu-se bons resultados, no qual teve-se um _feedback_ mais rápido das funcionalidades que foram implementadas, um código mais limpo, onde esse estava mais visível para se encontrar os erros, fácil refatoração, pois vê o que estar afetando o sistema é mais acessível e por fim, um código mais flexível, já que ao escrever os testes foram separados em pequenos "pedaços", fazendo que o código esteja menos acoplado.
 
 ---------
 
