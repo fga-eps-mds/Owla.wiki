@@ -94,7 +94,7 @@ _Observação_: Os membros alocados e a pontuação da tarefa se encontram na is
 
     * [__[T10.3]__ Configurar ambiente dos membros](https://github.com/fga-gpp-mds/2016.2-Owla/issues/88)
 
-  * __[TUS12]__ Redefinir sistema de perguntas e respostas com o Websocket
+  * (História adicionada) __[TUS12]__ Redefinir sistema de perguntas e respostas com o Websocket
 
     * [__[T12.1]__ Transferir formulário de criação das perguntas para a show do tópico](https://github.com/fga-gpp-mds/2016.2-Owla/issues/89)
     * [__[T12.2]__ Refatorar código do websocket](https://github.com/fga-gpp-mds/2016.2-Owla/issues/90)
@@ -104,8 +104,9 @@ _Observação_: Os membros alocados e a pontuação da tarefa se encontram na is
 
 ### 6. Pontuação da sprint
 
-* __Pontos adicionados__: 5 pontos
-* __Pontos planejados__: 33 pontos
+* __Pontos de dívida técnica__: 5 pontos
+* __Pontos adicionados__: 13 pontos
+* __Pontos planejados__: 20 pontos
 * __Pontuação total__: 38 pontos
 
 ---------
