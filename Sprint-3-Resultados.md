@@ -28,8 +28,8 @@ Todas as funcionalidades propostas para esta sprint foram implementadas, exceto 
 | -------------- | :----: |
 | [T10.3] Configurar ambiente dos membros | :white_check_mark: |
 
-* __Pontuação total__: 51 pontos
-* __Pontos Concluídos__: 51 pontos
+* __Pontuação total__: 48 pontos
+* __Pontos Concluídos__: 48 pontos
 
 --------
 
