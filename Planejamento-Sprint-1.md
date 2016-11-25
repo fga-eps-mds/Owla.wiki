@@ -95,16 +95,21 @@ _Observação_: Os membros alocados e a pontuação da tarefa se encontram na is
 
 ---------
 
-### 7. Mudanças nesta sprint
+### 7. Mudanças nesta _sprint_
 
-#### 7.1. Processo
+#### 7.1. Em relação ao Processo
 
 * __Mudança na pontuação das funcionalidades__: nesta sprint serão pontuadas as tarefas de cada história, ao invés da história em si
 * __Mudança no valor de um ponto__: nesta sprint, um ponto para a equipe significa realizar um CRUD básico sem as views		
 * __Mudança na construção das issues__: nesta sprint cada issue estará relacionada a uma tarefa 
 * __Mudança na construção do burndown__: nesta sprint o burndown é relativo a tarefas, e não a histórias		
 * __Nova política de standups__: os standups ocorrerão às terças, quartas e quintas somente, pelo fato da disponibilidade dos membros ser reduzida
+* __Mudança na ferramenta de comunicação__: A partir da sprint o _Rocket.Chat_ será trocado pelo __*Slack*__ como a ferramenta principal de comunicação da equipe. Foi decidido isso pelo fato de que o aplicativo do _Rocket.Chat_ para celular ainda estava em desenvolvimento, apresentava lentidão e não exibia as novas mensagens recebidas. Por causa dessa mudança, foi adicionada à esta _sprint_ a história técnica "__[TUS11]__ Configurar Slack".
 
-#### 7.2. Produto
+#### 7.2. Em relação ao Produto
 
-* Não houveram mudanças em relação ao escopo do produto a ser desenvolvido
+* Não houveram mudanças em relação ao escopo do produto a ser desenvolvido nesta sprint
+
+#### 7.3.Em relação as métricas
+
+* Nesta _sprint_ o único esforço relacionado a metricas será o aumento da cobertura de testes, pois os resultados coletados das outras métricas esta satisfatório. 
