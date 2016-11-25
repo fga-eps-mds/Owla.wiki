@@ -55,7 +55,7 @@ _Observação_: Os membros alocados e a pontuação de cada história se encontr
     * [__[US6.2]__ Eu, como membro de uma sala, desejo anexar um arquivo a uma resposta com o objetivo de deixar mais clara a minha resposta](https://github.com/fga-gpp-mds/2016.2-Owla/issues/97)
 
   * __[FT07]__ Modo apresentação
-    * [__[TS7.1]__ Estudar viabilidade de implementação de um modo de apresentação que aceite slides e incorpore todos os recursos do sistema para cada folha do slide carregado](https://github.com/fga-gpp-mds/2016.2-Owla/issues/98)
+    * (História adicionada) [__[TS7.1]__ Estudar viabilidade de implementação de um modo de apresentação que aceite slides e incorpore todos os recursos do sistema para cada folha do slide carregado](https://github.com/fga-gpp-mds/2016.2-Owla/issues/98)
 
   * __[FT09]__ Notificações
     * [__[US9.1]__ Eu, como moderador de uma sala, desejo ser notificado quando uma pergunta ou resposta for denunciada a fim de manter o controle dos tópicos da sala](https://github.com/fga-gpp-mds/2016.2-Owla/issues/99)
@@ -73,8 +73,9 @@ _Observação_: Os membros alocados e a pontuação de cada história se encontr
 
 ### 6. Pontuação da sprint
 
-* __Pontos adicionados__: 5 pontos
-* __Pontos planejados__: 43 pontos
+* __Pontos de dívida técnica__: 5 pontos
+* __Pontos adicionados__: 8 pontos
+* __Pontos planejados__: 35 pontos
 * __Pontuação total__: 48 pontos
 
 ---------
