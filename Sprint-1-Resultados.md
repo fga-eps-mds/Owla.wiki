@@ -233,7 +233,8 @@ th, td {
 | :--------------: | :--------------: | :----------------: |
 | Produtividade da equipe | Gerenciamento do tempo | Melhor divisão dos pontos das tasks | 
 | Disposição da equipe | Nova política de _standups_ | Melhorar política de _standups_ |
-| | Atrasos | Melhor divisão das tarefas para a equipe |
+|  | Atrasos | Melhor divisão das tarefas para a equipe |
+|  | Juarez foi pros EUA |  |
 
 --------
 
