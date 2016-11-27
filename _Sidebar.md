@@ -1,3 +1,9 @@
+------------------
+
+### [Vídeo de apresentação](https://www.youtube.com/watch?v=vbBW4pc8C9s)
+
+-----------------
+
 # Release 1
 * [__Artefatos de Desenvolvimento__](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Release-1----Artefatos-de-Desenvolvimento)
 * [__Artefatos de Gerenciamento__](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Release-1----Artefatos-de-Gerenciamento)
