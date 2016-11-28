@@ -12,6 +12,8 @@
 
 # Release 2
 
+* [__Apresentação__](https://docs.google.com/presentation/d/1yfzUU7bz_Pos3B2WJ8FbPDCR6nT8T-nr5dZWuxyk9R4/edit?usp=sharing)
+
 * [__EVM Agile__](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/EVM-Agile)
 * [__Product Backlog__](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Product-Backlog)
 
