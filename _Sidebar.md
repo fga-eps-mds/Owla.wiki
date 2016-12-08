@@ -18,6 +18,8 @@
 * [__Product Backlog__](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Product-Backlog)
 
 * [__Adaptações da Metodologia__](https://github.com/fga-gpp-mds/2016.2-Owla/wiki/Adaptações-da-Metodologia)
+* [*__Postmortem__*](https://github.com/fga-gpp-mds/2016.2-owla/wiki/postmortem-r2)
+* [*__Release Notes__*](https://github.com/fga-gpp-mds/2016.2-owla/wiki/release-notes)
 
 **_Sprints_**
 
