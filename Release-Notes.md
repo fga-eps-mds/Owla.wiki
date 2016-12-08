@@ -12,3 +12,13 @@ Esse documento objetiva apresentar alguns tópicos sobre o escopo e modificaçõ
 * Marcadores
 * Notificações
 * Denúncia de usuários
+
+## 3. Modificações em relação à Release 1
+
+
+* Foram refatorados os seguintes artefatos:
+  * Plano de gerenciamento de qualidade
+  * Plano de gerenciamento de custos
+  * Plano de gerenciamento de tempo
+  * Plano de gerenciamento de aquisições
+  * Matriz de rastreabilidade de requisitos
