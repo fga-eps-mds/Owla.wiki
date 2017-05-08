@@ -14,9 +14,9 @@ O Owla (lê-se 'aula') é um projeto criado por estudantes do curso de Engenhari
 | Matheus de Sousa Bernardo | matheussbernardo@gmail.com | [matheussbernardo](https://github.com/matheussbernardo) |
 | Matheus Richard Torres Gomes de Melo | matheusrichardt@gmail.com | [MatheusRich](https://github.com/MatheusRich) |
 | Matheus Vitor Costa Joranhezon | mjoranhezon@gmail.com | [Joranhezon](https://github.com/Joranhezon) |
-| Thalisson Barreta de Melo Silva | talissonmelo@hotmail.com | [ThalissonMelo](https://github.com/ThalissonMelo) |
+| Thalisson Barreto de Melo Silva | talissonmelo@hotmail.com | [ThalissonMelo](https://github.com/ThalissonMelo) |
 
-##Equipe de Gerenciamento
+## Equipe de Gerenciamento
 
 | Membros | E-mail | Github |
 | :-----: | :----: | :----: |
